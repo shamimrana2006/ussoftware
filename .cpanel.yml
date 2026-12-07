@@ -2,7 +2,7 @@
 deployment:
   tasks:
     - find . -mindepth 1 -maxdepth 1 ! -name .git ! -name .cpanel.yml -exec cp -R {} /home/ussoftwareltd/ussoftwareltd/ \;
-    - cd /home/ussoftwareltd/ussoftwareltd && npm ci --include=dev
-    - cd /home/ussoftwareltd/ussoftwareltd && npm run build
+    - . /home/ussoftwareltd/nodevenv/ussoftwareltd/22/bin/activate && cd /home/ussoftwareltd/ussoftwareltd && npm ci --include=dev
+    - . /home/ussoftwareltd/nodevenv/ussoftwareltd/22/bin/activate && cd /home/ussoftwareltd/ussoftwareltd && npm run build
     - mkdir -p /home/ussoftwareltd/ussoftwareltd/tmp
     - touch /home/ussoftwareltd/ussoftwareltd/tmp/restart.txt
