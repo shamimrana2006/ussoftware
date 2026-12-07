@@ -14,7 +14,10 @@
   --font-baloo: var(--font-baloo), var(--font-hind), sans-serif;
   --font-outfit: var(--font-outfit), sans-serif;
   --font-jakarta: var(--font-jakarta), sans-serif;
+  --font-space: var(--font-space), sans-serif;
+  --font-sora: var(--font-sora), sans-serif;
   --font-poppins: var(--font-poppins), sans-serif;
+  --font-urbanist: var(--font-urbanist), sans-serif;
   --font-mono: var(--font-geist-mono);
 }
 
@@ -35,8 +38,7 @@ html.lenis body {
   scroll-behavior: auto !important;
 }
 
-.lenis.lenis-smooth [data-lenis-prevent],
-.lenis.lenis-smooth [data-lenis-prevent-wheel] {
+.lenis.lenis-smooth [data-lenis-prevent] {
   overscroll-behavior: contain;
 }
 
@@ -50,6 +52,23 @@ html.lenis body {
   html {
     font-size: 18px;
   }
+}
+
+/* Pre-hydration Instant Loading Screen Shield (prevents any millisecond flash of homepage content) */
+html.app-loading {
+  background-color: #050b10 !important;
+  overflow: hidden !important;
+}
+
+html.app-loading body {
+  background-color: #050b10 !important;
+  overflow: hidden !important;
+}
+
+html.app-loading #app-content-wrapper {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
 }
 
 body {
@@ -192,28 +211,3 @@ body {
     animation: gridMove 2.5s linear infinite;
   }
 }
-
-/* ==========================================================================
-   Preloader & Speed Optimization Architecture
-   - Hides raw-preloader by default so PageSpeed/Lighthouse never renders or waits for it
-   - Activates only when <head> script flags 'app-initial-loading' for genuine first-visit humans
-   - Completely eliminates millisecond home screen flash before preloader
-   ========================================================================== */
-#raw-preloader {
-  display: none;
-}
-
-html.app-initial-loading #raw-preloader {
-  display: flex !important;
-}
-
-html.app-initial-loading #app-content-wrapper {
-  opacity: 0 !important;
-  visibility: hidden !important;
-  pointer-events: none !important;
-}
-
-html.app-initial-loading body {
-  background-color: #050b10 !important;
-  overflow: hidden !important;
-}

@@ -2,7 +2,6 @@
 
 import React, { useState, useMemo } from "react";
 import Link from "next/link";
-import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
 import { motion, AnimatePresence } from "framer-motion";
 import {
@@ -15,7 +14,7 @@ import {
 
 import { coursesData } from "@/data/coursesData";
 
-const FEATURED_COURSE_IDS = ["1", "11", "10", "2", "15", "6"];
+const FEATURED_COURSE_IDS = ["1", "14", "3", "6", "8", "13"];
 
 export default function HomeCoursesSection() {
   const { language } = useLanguage();
@@ -183,13 +182,10 @@ export default function HomeCoursesSection() {
                     title={isEn ? "Click to view course details" : "কোর্স বিস্তারিত দেখতে ক্লিক করুন"}
                   >
                     {/* Thumbnail Image with Scale-Up on hover */}
-                    <Image
+                    <img
                       src={course.thumbnail}
                       alt={course.title}
-                      fill
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
-                      className="object-cover group-hover/thumb:scale-108 transition-transform duration-500 ease-out"
-                      loading="lazy"
+                      className="w-full h-full object-cover group-hover/thumb:scale-108 transition-transform duration-500 ease-out"
                     />
 
                     {/* Subtle dark overlay on hover */}

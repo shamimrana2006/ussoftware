@@ -7,21 +7,10 @@ import { ShieldCheck, Cpu, Wifi, Zap, Activity } from "lucide-react";
 export const LoadingContext = createContext<{ isLoaded: boolean }>({ isLoaded: true });
 export const useLoading = () => useContext(LoadingContext);
 
-const isBotOrLighthouse = () => {
-  if (typeof window === "undefined" || typeof navigator === "undefined") return false;
-  const ua = (navigator.userAgent || "").toLowerCase();
-  return (
-    /bot|crawler|spider|lighthouse|pagespeed|headlesschrome|ptst|pingdom|gtmetrix|inspect/i.test(ua) ||
-    Boolean((navigator as any).webdriver) ||
-    Boolean((window as any).__lighthouse) ||
-    Boolean((window as any).__PAGE_SPEED_INSIGHTS)
-  );
-};
-
 export default function LoadingScreen({ children }: { children?: React.ReactNode }) {
-  const [isClient, setIsClient] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
-  const [isFinishedLoading, setIsFinishedLoading] = useState(true);
+  const [isFinishedLoading, setIsFinishedLoading] = useState(false);
+  const [isClient, setIsClient] = useState(false);
   const [progress, setProgress] = useState(0);
   const [statusIndex, setStatusIndex] = useState(0);
 
@@ -40,57 +29,60 @@ export default function LoadingScreen({ children }: { children?: React.ReactNode
   const infinityPath = "M 120,60 C 150,15 210,15 210,60 C 210,105 150,105 120,60 C 90,15 30,15 30,60 C 30,105 90,105 120,60 Z";
 
   useEffect(() => {
-    setIsClient(true);
-
-    // Bypass loader immediately for search engine crawlers and PageSpeed / Lighthouse audits
-    if (isBotOrLighthouse()) {
-      setIsLoading(false);
-      setIsFinishedLoading(true);
-      document.documentElement.classList.remove("app-initial-loading");
-      return;
-    }
-
     let hasLoaded = false;
     try {
       hasLoaded = !!sessionStorage.getItem("us_software_initial_loaded");
     } catch {}
 
     if (hasLoaded) {
-      setIsLoading(false);
-      setIsFinishedLoading(true);
-      document.documentElement.classList.remove("app-initial-loading");
-      return;
+      const timer = setTimeout(() => {
+        setIsClient(true);
+        setIsLoading(false);
+        setIsFinishedLoading(true);
+        document.documentElement.classList.remove("app-loading");
+      }, 0);
+      return () => clearTimeout(timer);
     }
 
-    setIsLoading(true);
-    setIsFinishedLoading(false);
+    const initTimer = setTimeout(() => {
+      setIsClient(true);
+      setIsLoading(true);
+    }, 0);
+    document.body.style.overflow = "hidden";
 
     let animationFrameId: number;
-    let startTime: number | null = null;
-    const duration = 850; // Snappy 850ms duration for high-speed feel and great user experience
+    const startTime = performance.now();
+    const duration = 1800; // 1.8s optimal duration
 
-    const updateProgress = (timestamp: number) => {
-      const currentTime = typeof timestamp === "number" && !isNaN(timestamp) ? timestamp : performance.now();
-      if (startTime === null) {
-        startTime = currentTime;
+    const updateProgress = (currentTime: number) => {
+      const elapsed = currentTime - startTime;
+      const rawProgress = Math.min(elapsed / duration, 1);
+
+      // Multi-stage fluid progression for natural pacing
+      let curvedProgress: number;
+      if (rawProgress < 0.3) {
+        curvedProgress = (rawProgress / 0.3) * 0.38;
+      } else if (rawProgress < 0.7) {
+        curvedProgress = 0.38 + ((rawProgress - 0.3) / 0.4) * 0.38;
+      } else if (rawProgress < 0.92) {
+        curvedProgress = 0.76 + ((rawProgress - 0.7) / 0.22) * 0.19;
+      } else {
+        curvedProgress = 0.95 + ((rawProgress - 0.92) / 0.08) * 0.05;
       }
-      const elapsed = Math.max(0, currentTime - startTime);
-      const rawProgress = Math.min(Math.max(0, elapsed / duration), 1);
 
-      const curvedProgress = Math.min(1, Math.max(0, Math.pow(rawProgress, 0.85)));
-      const currentPercent = Math.min(Math.max(0, Math.round(curvedProgress * 100)), 100);
-      const safePercent = Number.isFinite(currentPercent) ? currentPercent : 0;
-      setProgress(safePercent);
+      const currentPercent = Math.min(Math.round(curvedProgress * 100), 100);
+      setProgress(currentPercent);
 
-      if (safePercent < 22) {
+      // Update status message dynamically
+      if (currentPercent < 22) {
         setStatusIndex(0);
-      } else if (safePercent < 45) {
+      } else if (currentPercent < 45) {
         setStatusIndex(1);
-      } else if (safePercent < 70) {
+      } else if (currentPercent < 70) {
         setStatusIndex(2);
-      } else if (safePercent < 90) {
+      } else if (currentPercent < 90) {
         setStatusIndex(3);
-      } else if (safePercent < 100) {
+      } else if (currentPercent < 100) {
         setStatusIndex(4);
       } else {
         setStatusIndex(5);
@@ -102,22 +94,25 @@ export default function LoadingScreen({ children }: { children?: React.ReactNode
         setTimeout(() => {
           setIsLoading(false);
           setIsFinishedLoading(true);
-          document.documentElement.classList.remove("app-initial-loading");
+          document.documentElement.classList.remove("app-loading");
+          document.body.style.overflow = "";
           try {
             sessionStorage.setItem("us_software_initial_loaded", "true");
           } catch {}
           if (typeof window !== "undefined" && window.__lenis) {
             window.__lenis.resize();
           }
-        }, 120);
+        }, 260);
       }
     };
 
     animationFrameId = requestAnimationFrame(updateProgress);
 
     return () => {
+      clearTimeout(initTimer);
       if (animationFrameId) cancelAnimationFrame(animationFrameId);
-      document.documentElement.classList.remove("app-initial-loading");
+      document.documentElement.classList.remove("app-loading");
+      document.body.style.overflow = "";
     };
   }, []);
 
@@ -133,7 +128,7 @@ export default function LoadingScreen({ children }: { children?: React.ReactNode
             exit={{
               opacity: 0,
               y: -20,
-              transition: { duration: 0.5, ease: [0.76, 0, 0.24, 1] },
+              transition: { duration: 0.6, ease: [0.76, 0, 0.24, 1] },
             }}
             className="fixed inset-0 z-[99999] flex flex-col items-center justify-center bg-[#050b10] select-none overflow-hidden p-6"
           >
@@ -184,18 +179,18 @@ export default function LoadingScreen({ children }: { children?: React.ReactNode
 
             {/* MAIN CENTER CONTAINER */}
             <div className="relative z-10 flex flex-col items-center justify-center max-w-lg w-full">
-              {/* Clean Logo Card with White Background for Dark PNG Text */}
+              {/* Clean Logo Card */}
               <motion.div
                 initial={{ scale: 0.9, opacity: 0 }}
                 animate={{ scale: 1, opacity: 1 }}
                 transition={{ duration: 0.5 }}
                 className="flex items-center justify-center mb-6"
               >
-                <div className="bg-white px-7 py-3 rounded-2xl border border-white/60 shadow-[0_0_35px_rgba(255,255,255,0.35),0_10px_25px_rgba(0,0,0,0.5)] flex items-center justify-center">
+                <div className="bg-[#081520]/80 backdrop-blur-xl px-7 py-3 rounded-2xl border border-white/10 shadow-[0_0_30px_rgba(0,135,68,0.25)]">
                   <img
                     src="/logo/logo.png"
                     alt="US Software Logo"
-                    className="w-[160px] sm:w-[190px] h-auto object-contain"
+                    className="w-[160px] sm:w-[190px] h-auto object-contain drop-shadow-[0_2px_10px_rgba(0,135,68,0.4)]"
                   />
                 </div>
               </motion.div>
@@ -287,6 +282,8 @@ export default function LoadingScreen({ children }: { children?: React.ReactNode
                       path={infinityPath}
                       dur="2.2s"
                       repeatCount="indefinite"
+                      keyPoints="0;1"
+                      keyTimes="0;1"
                       calcMode="linear"
                     />
                   </circle>
@@ -297,7 +294,8 @@ export default function LoadingScreen({ children }: { children?: React.ReactNode
                       path={infinityPath}
                       dur="2.2s"
                       repeatCount="indefinite"
-                      begin="-1.1s"
+                      keyPoints="0.5;1;0.5"
+                      keyTimes="0;0.5;1"
                       calcMode="linear"
                     />
                   </circle>
@@ -309,7 +307,7 @@ export default function LoadingScreen({ children }: { children?: React.ReactNode
                 <motion.span
                   className="text-5xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-slate-100 to-slate-400 font-mono"
                 >
-                  {Number.isFinite(progress) ? progress : 0}
+                  {progress}
                 </motion.span>
                 <span className="text-xl sm:text-2xl font-mono text-[#008744] font-bold">
                   %
@@ -322,7 +320,7 @@ export default function LoadingScreen({ children }: { children?: React.ReactNode
                   {/* Progress Track */}
                   <motion.div
                     className="h-full bg-gradient-to-r from-[#DE1F26] via-rose-500 to-[#008744] rounded-full relative"
-                    style={{ width: `${Number.isFinite(progress) ? progress : 0}%` }}
+                    style={{ width: `${progress}%` }}
                     transition={{ ease: "easeOut", duration: 0.1 }}
                   >
                     {/* Glowing Laser Scan on top of the bar */}
@@ -354,7 +352,7 @@ export default function LoadingScreen({ children }: { children?: React.ReactNode
       <LoadingContext.Provider value={{ isLoaded: isFinishedLoading }}>
         <div 
           id="app-content-wrapper" 
-          className={`flex-1 flex flex-col min-h-screen transition-opacity duration-500 ease-out ${
+          className={`flex-1 flex flex-col min-h-screen transition-opacity duration-500 ${
             !isFinishedLoading ? "opacity-0 pointer-events-none" : "opacity-100"
           }`}
         >

@@ -19,7 +19,6 @@ import {
 } from "lucide-react";
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import Link from "next/link";
-import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { FaWhatsapp } from "react-icons/fa";
 
@@ -136,12 +135,9 @@ export default function Footer() {
           {/* Column 1: Brand Logo, Description & Magnetic Social Icons (4 cols on lg) */}
           <div className="lg:col-span-4 space-y-4">
             <Link href="/" onClick={handleHomeClick} className="inline-flex items-center space-x-2 group">
-              <Image
+              <img
                 src="/logo/logo.png"
                 alt="US Software LTD"
-                width={240}
-                height={55}
-                loading="lazy"
                 className="h-11 sm:h-13 lg:h-14 xl:h-[60px] w-auto object-contain transition-transform duration-200 group-hover:scale-105"
               />
             </Link>
@@ -282,10 +278,10 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2.5 text-xs sm:text-sm text-slate-600">
               {[
-                { name: isEn ? "Help Center" : "হেল্প সেন্টার", href: "/contact-us" },
+                { name: isEn ? "Help Center" : "হেল্প সেন্টার", href: "/contact" },
                 { name: isEn ? "Full-Stack Web" : "ফুল-স্ট্যাক ওয়েব", href: "/courses" },
                 { name: isEn ? "AI & Agents" : "এআই ও এজেন্টস", href: "/courses" },
-                { name: isEn ? "Feedback" : "ফিডব্যাক", href: "/contact-us" },
+                { name: isEn ? "Feedback" : "ফিডব্যাক", href: "/contact" },
               ].map((item, idx) => (
                 <li key={idx}>
                   <Link
@@ -312,6 +308,7 @@ export default function Footer() {
                 { name: isEn ? "Events & Workshops" : "ইভেন্টস ও ওয়ার্কশপ", href: "/events" },
                 { name: isEn ? "Courses" : "সকল কোর্স", href: "/courses" },
                 { name: isEn ? "Verification" : "সার্টিফিকেট যাচাই", href: "/certification" },
+                { name: isEn ? "3D Canvas" : "৩ডি ক্যানভাস", href: "/canvas" },
               ].map((item, idx) => (
                 <li key={idx}>
                   <Link
@@ -368,8 +365,8 @@ export default function Footer() {
                   title={isEn ? "View on Google Maps" : "গুগল ম্যাপে দেখুন"}
                 >
                   {isEn
-                    ? "US Software Ltd., Metro Shopping Mall, Level-05, 12/A, Mirpur Rd, Dhaka 1209, Bangladesh."
-                    : "ইউএস সফটওয়্যার লিমিটেড, মেট্রো শপিং মল, লেভেল-০৫, ১২/এ, মিরপুর রোড, ঢাকা ১২০৯, বাংলাদেশ।"}
+                    ? "US Software Ltd., Metro Shopping Mall, Road- 31, Level- 05, Dhanmondi, Dhaka-1207, Bangladesh."
+                    : "ইউএস সফটওয়্যার লিমিটেড, মেট্রো শপিং মল, রোড- ৩১, লেভেল- ০৫, ধানমন্ডি, ঢাকা-১২০৭, বাংলাদেশ।"}
                 </a>
               </li>
             </ul>
