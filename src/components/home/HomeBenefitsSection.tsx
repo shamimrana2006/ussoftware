@@ -87,7 +87,7 @@ export default function HomeBenefitsSection() {
             className="inline-flex items-center gap-1.5 bg-slate-900 text-white px-3.5 py-1.5 rounded-full text-[11px] font-bold tracking-wider uppercase mb-3.5 shadow-xs"
           >
             <ShieldCheck size={13} className="text-[#008744]" />
-            <span>{isEn ? "THE US SOFTWARE ADVANTAGE" : "আমাদের বিশেষত্ব ও সুবিধা"}</span>
+            <span>{isEn ? "THE U S SOFTWARE ADVANTAGE" : "আমাদের বিশেষত্ব ও সুবিধা"}</span>
           </motion.div>
 
           <motion.h2 
@@ -99,7 +99,7 @@ export default function HomeBenefitsSection() {
           >
             {isEn ? (
               <>
-                Why Choose <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#008744] via-emerald-600 to-[#DE1F26]">US Software</span>
+                Why Choose <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#008744] via-emerald-600 to-[#DE1F26]">U S Software</span>
               </>
             ) : (
               <>

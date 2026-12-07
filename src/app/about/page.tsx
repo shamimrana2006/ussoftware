@@ -357,7 +357,7 @@ export default function AboutPage() {
                     transition={{ duration: 0.5, delay: 0.4 }}
                     className="text-xl sm:text-2xl lg:text-[26px] font-bold text-slate-800 tracking-tight flex items-center gap-2 flex-wrap"
                   >
-                    <span>{isEn ? "with US Software" : "ইউএস সফটওয়্যার লিমিটেড-এ"}</span>
+                    <span>{isEn ? "with U S Software" : "ইউএস সফটওয়্যার লিমিটেড-এ"}</span>
                     <motion.div 
                       animate={{ y: [0, -3, 0] }}
                       transition={{ repeat: Infinity, duration: 3.5, ease: "easeInOut" }}
@@ -387,7 +387,7 @@ export default function AboutPage() {
                   className="text-sm sm:text-base text-slate-600 font-normal leading-relaxed max-w-lg pt-1"
                 >
                   {isEn
-                    ? "US Software Ltd. is a technology-focused organization dedicated to empowering people through digital skills, innovation and industry-relevant expertise. We create opportunities that help individuals build confidence, develop capabilities and succeed in today’s evolving digital world."
+                    ? "U S Software Ltd is a technology-focused organization dedicated to empowering people through digital skills, innovation and industry-relevant expertise. We create opportunities that help individuals build confidence, develop capabilities and succeed in today’s evolving digital world."
                     : "ইউএস সফটওয়্যার লিমিটেড একটি প্রযুক্তি-ভিত্তিক প্রতিষ্ঠান যা ডিজিটাল স্কিল, উদ্ভাবন এবং ইন্ডাস্ট্রির বাস্তবভিত্তিক অভিজ্ঞতার মাধ্যমে মানুষকে দক্ষ ও স্বাবলম্বী করে তুলতে নিবেদিত। আমরা এমন সব সুযোগ তৈরি করি যা শিক্ষার্থীদের আত্মবিশ্বাস বৃদ্ধি, সক্ষমতা উন্নয়ন এবং বর্তমানের দ্রুত পরিবর্তনশীল ডিজিটাল বিশ্বে সফল ক্যারিয়ার গড়তে সহায়তা করে।"}
                 </motion.p>
 
@@ -471,7 +471,7 @@ export default function AboutPage() {
                   >
                     <img
                       src="/images/about/about-students-1.png"
-                      alt="US Software Students and Mentors"
+                      alt="U S Software Students and Mentors"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                   </motion.div>
@@ -484,7 +484,7 @@ export default function AboutPage() {
                   >
                     <img
                       src="/images/about/about-lab-session.png"
-                      alt="US Software Live Lab Session"
+                      alt="U S Software Live Lab Session"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                   </motion.div>
@@ -498,7 +498,7 @@ export default function AboutPage() {
                 >
                   <img
                     src="/images/about/about-mentors-focus.png"
-                    alt="US Software Leadership & Mentors"
+                    alt="U S Software Leadership & Mentors"
                     className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                   />
                 </motion.div>
@@ -922,7 +922,7 @@ export default function AboutPage() {
               {isEn ? "26-YEAR HISTORIC TIMELINE" : "২০০০ সাল থেকে ঐতিহাসিক অগ্রযাত্রা"}
             </span>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 tracking-tight">
-              {isEn ? "The US Software Journey (2000 - 2026)" : "২৬ বছরের গৌরবময় মাইলফলক"}
+              {isEn ? "The U S Software Journey (2000 - 2026)" : "২৬ বছরের গৌরবময় মাইলফলক"}
             </h2>
           </div>
 
@@ -1008,7 +1008,7 @@ export default function AboutPage() {
         </section>
 
         {/* ========================================================================= */}
-        {/* 7. BOTTOM CTA: JOIN US SOFTWARE                                           */}
+        {/* 7. BOTTOM CTA: JOIN U S SOFTWARE                                           */}
         {/* ========================================================================= */}
         <section className="max-w-[96rem] mx-auto px-4 sm:px-6 lg:px-10 py-16">
           <div className="bg-gradient-to-r from-[#eef9f5] via-[#f5fbf8] to-[#eef9f5] border border-[#bce8d9] rounded-3xl p-8 sm:p-12 text-center relative overflow-hidden shadow-sm">

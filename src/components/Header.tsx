@@ -451,7 +451,7 @@ export default function Header() {
           {/* Left: Logo (Responsive: Compact on mobile, balanced on tablet & desktop) */}
           <div className="flex items-center flex-shrink-0">
             <Link href="/" onClick={handleHomeClick} className="flex items-center cursor-pointer">
-              <img src="/logo/logo.png" alt="US Software LTD" className="h-7 sm:h-9 md:h-10 lg:h-11 xl:h-12 max-w-[130px] sm:max-w-none w-auto object-contain transition-transform duration-200 hover:scale-105" />
+              <img src="/logo/logo.png" alt="U S Software Ltd" className="h-7 sm:h-9 md:h-10 lg:h-11 xl:h-12 max-w-[130px] sm:max-w-none w-auto object-contain transition-transform duration-200 hover:scale-105" />
             </Link>
           </div>
 

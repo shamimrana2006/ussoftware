@@ -161,7 +161,7 @@ export default function SectionDivider() {
                     <span>{isEn ? "Included" : "অন্তর্ভুক্ত"}</span>
                   </span>
                   <span className="font-mono text-[10px] text-slate-400 font-semibold tracking-wider group-hover:text-slate-600 transition-colors duration-150">
-                    US SOFTWARE
+                    U S SOFTWARE
                   </span>
                 </div>
               </motion.div>

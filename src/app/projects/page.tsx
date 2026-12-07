@@ -171,7 +171,7 @@ export default function ProjectsPage() {
       avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200",
       rating: 5,
       feedback: isEn 
-        ? "The project-based curriculum at US Software was the turning point of my career. Building real-world distributed architectures and 1-on-1 code reviews with mentors helped me crack technical interviews effortlessly." 
+        ? "The project-based curriculum at U S Software was the turning point of my career. Building real-world distributed architectures and 1-on-1 code reviews with mentors helped me crack technical interviews effortlessly." 
         : "ইউএস সফটওয়্যারের প্রজেক্ট-ভিত্তিক ট্রেনিং আমার ক্যারিয়ারের মোড় ঘুরিয়ে দিয়েছে। ১-অন-১ কোড রিভিউ ও রিয়েল-ওয়ার্ল্ড প্রজেক্ট করার কারণে ইন্টারভিউতে সহজেই সাফল্য পেয়েছি।",
       badge: isEn ? "Placed at Therap BD" : "থেরাপ বিডিতে কর্মরত"
     },
@@ -291,7 +291,7 @@ export default function ProjectsPage() {
               className="text-slate-600 text-xs sm:text-sm md:text-base leading-relaxed max-w-2xl mx-auto font-normal"
             >
               {isEn
-                ? "At US Software Limited, our students gain more than just skills — they gain opportunities. Through real client project-based training, they graduate fully prepared for real-world challenges."
+                ? "At U S Software Ltd, our students gain more than just skills — they gain opportunities. Through real client project-based training, they graduate fully prepared for real-world challenges."
                 : "ইউএস সফটওয়্যার লিমিটেডে শিক্ষার্থীরা শুধু দক্ষতাই অর্জন করেন না, তাদের জন্য তৈরি হয় উজ্জ্বল ভবিষ্যৎ। রিয়েল ক্লায়েন্ট প্রজেক্টভিত্তিক প্রশিক্ষণের মাধ্যমে তারা বাস্তব চ্যালেঞ্জের জন্য সম্পূর্ণ প্রস্তুত হয়ে গ্র্যাজুয়েশন সম্পন্ন করেন।"}
             </motion.p>
 

@@ -503,7 +503,7 @@ export default function GalleryPage() {
               <div className="lg:col-span-7 space-y-4">
                 <span className="px-3.5 py-1.5 rounded-full bg-emerald-400/15 border border-emerald-400/30 text-emerald-300 text-xs font-extrabold uppercase tracking-wider inline-flex items-center gap-1.5">
                   <Users size={14} />
-                  {isBn ? "ইউএস সফটওয়্যার কমিউনিটি" : "US Software Community"}
+                  {isBn ? "ইউএস সফটওয়্যার কমিউনিটি" : "U S Software Community"}
                 </span>
 
                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight">

@@ -20,7 +20,7 @@
   "hero": {
     "badge": "Step Into The Industry",
     "title1": "Empower Your Future",
-    "title2": "US Software LTD",
+    "title2": "U S Software Ltd",
     "subtitle": "Don't just learn—build production-grade applications. Work alongside industry experts and gain the practical experience needed to thrive in the global software market.",
     "ourServices": "Explore Programs",
     "contactUs": "Join Now",
@@ -126,7 +126,7 @@
     "becomeMentorDesc": "Join our elite engineering mentorship community."
   },
   "aboutPage": {
-    "badge": "ABOUT US SOFTWARE LTD",
+    "badge": "ABOUT U S SOFTWARE LTD",
     "title": "Empowering Future Tech Leaders",
     "subtitle": "We bridge the gap between academic theory and real-world software engineering with immersive learning and elite development services.",
     "ourStory": "Our Journey",
@@ -151,7 +151,7 @@
   "certPage": {
     "badge": "OFFICIAL CREDENTIAL VERIFICATION PORTAL",
     "title": "Verify Student Certificates",
-    "subtitle": "Instant verification of credentials, skill badges and ISO 9001:2015 course certifications issued by US Software LTD.",
+    "subtitle": "Instant verification of credentials, skill badges and ISO 9001:2015 course certifications issued by U S Software Ltd.",
     "searchPromptCert": "Enter Certificate ID (e.g. USL-2025-0587)",
     "searchPromptEmail": "Enter Student Email (e.g. shamim@gmail.com)",
     "searchPromptPhone": "Enter Student Phone Number (e.g. 01712345678)",
@@ -189,7 +189,7 @@
   },
   "loginPage": {
     "title": "Sign in with email",
-    "subtitle": "Access your US Software LTD learning dashboard, 1-on-1 mentorship and course certificates.",
+    "subtitle": "Access your U S Software Ltd learning dashboard, 1-on-1 mentorship and course certificates.",
     "emailLabel": "Email",
     "emailPlaceholder": "Enter your email address",
     "passwordLabel": "Password",
@@ -203,7 +203,7 @@
   },
   "registerPage": {
     "title": "Create your account",
-    "subtitle": "Join 5,800+ engineers and start your IT career journey with US Software LTD.",
+    "subtitle": "Join 5,800+ engineers and start your IT career journey with U S Software Ltd.",
     "nameLabel": "Full Name",
     "namePlaceholder": "Enter your full name",
     "emailLabel": "Email Address",
@@ -212,7 +212,7 @@
     "phonePlaceholder": "Enter your phone number",
     "passwordLabel": "Password",
     "passwordPlaceholder": "Create a strong password",
-    "termsAgree": "I agree to US Software LTD Terms of Service and Privacy Policy.",
+    "termsAgree": "I agree to U S Software Ltd Terms of Service and Privacy Policy.",
     "submitBtn": "Create Account",
     "orRegisterWith": "Or register with",
     "alreadyHaveAccount": "Already have an account?",

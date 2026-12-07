@@ -74,7 +74,7 @@ export default function EventsPage() {
     {
       qEn: "Will I get a verified Certificate of Participation?",
       qBn: "অংশগ্রহণ করার পর কি ভেরিফায়েড সার্টিফিকেট প্রদান করা হবে?",
-      aEn: "Yes, every registered attendee who completes the live workshop and coding tasks will receive an official verifiable digital certificate from US Software LTD.",
+      aEn: "Yes, every registered attendee who completes the live workshop and coding tasks will receive an official verifiable digital certificate from U S Software Ltd.",
       aBn: "হ্যাঁ, লাইভ ওয়ার্কশপ ও ট্যাক্স সম্পন্নকারী প্রত্যেক অংশগ্রহণকারীকে ইউএস সফটওয়্যার লিমিটেডের পক্ষ থেকে ভেরিফায়েড ডিজিটাল সার্টিফিকেট দেওয়া হয়।",
     },
     {

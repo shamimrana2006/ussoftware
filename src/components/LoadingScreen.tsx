@@ -20,7 +20,7 @@ export default function LoadingScreen({ children }: { children?: React.ReactNode
       { text: "PRELOADING 3D ENGINE & SHADERS...", icon: Zap },
       { text: "ESTABLISHING SECURE PROTOCOLS...", icon: ShieldCheck },
       { text: "OPTIMIZING GRAPHICS PIPELINE...", icon: Activity },
-      { text: "LAUNCHING US SOFTWARE EXPERIENCE...", icon: Wifi },
+      { text: "LAUNCHING U S SOFTWARE EXPERIENCE...", icon: Wifi },
       { text: "SYSTEM READY. WELCOME.", icon: Zap },
     ],
     []
@@ -189,7 +189,7 @@ export default function LoadingScreen({ children }: { children?: React.ReactNode
                 <div className="bg-[#081520]/80 backdrop-blur-xl px-7 py-3 rounded-2xl border border-white/10 shadow-[0_0_30px_rgba(0,135,68,0.25)]">
                   <img
                     src="/logo/logo.png"
-                    alt="US Software Logo"
+                    alt="U S Software Logo"
                     className="w-[160px] sm:w-[190px] h-auto object-contain drop-shadow-[0_2px_10px_rgba(0,135,68,0.4)]"
                   />
                 </div>

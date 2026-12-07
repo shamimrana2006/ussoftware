@@ -80,13 +80,13 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: {
-    default: "US Software LTD | Your Complete IT & Tech Education Partner",
-    template: "%s | US Software LTD",
+    default: "U S Software Ltd | Your Complete IT & Tech Education Partner",
+    template: "%s | U S Software Ltd",
   },
   description:
     "Empowering engineers and businesses with enterprise software engineering, scalable cloud systems and industry-grade IT academy programs.",
   keywords: [
-    "US Software LTD",
+    "U S Software Ltd",
     "Software Engineering Bangladesh",
     "Full-Stack Development",
     "Next.js",
@@ -95,9 +95,9 @@ export const metadata: Metadata = {
     "IT Training Dhaka",
     "DevOps Cloud",
   ],
-  authors: [{ name: "US Software LTD" }],
-  creator: "US Software LTD",
-  publisher: "US Software LTD",
+  authors: [{ name: "U S Software Ltd" }],
+  creator: "U S Software Ltd",
+  publisher: "U S Software Ltd",
   formatDetection: {
     email: false,
     address: false,
@@ -109,17 +109,17 @@ export const metadata: Metadata = {
     apple: "/logo/us software logo.png",
   },
   openGraph: {
-    title: "US Software LTD | Your Complete IT Partner",
+    title: "U S Software Ltd | Your Complete IT Partner",
     description:
       "Enterprise software solutions & premier tech academy. Build production-grade skills with 1-on-1 industry mentorship.",
     url: "https://ussoftwareltd.com",
-    siteName: "US Software LTD",
+    siteName: "U S Software Ltd",
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "US Software LTD | Your Complete IT Partner",
+    title: "U S Software Ltd | Your Complete IT Partner",
     description:
       "We deliver smart, scalable and secure IT solutions and industry-grade training.",
   },

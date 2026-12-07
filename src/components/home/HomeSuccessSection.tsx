@@ -16,7 +16,7 @@ export default function HomeSuccessSection() {
       company: "Brain Station 23",
       track: isEn ? "Next.js & Microservices Track" : "নেক্সট.জেএস ও মাইক্রোসার্ভিসেস",
       story: isEn 
-        ? "Before joining US Software, I struggled with complex backend architecture. The 1-on-1 mentor reviews and live project capstones gave me the exact skills needed to crack the interview at Brain Station 23."
+        ? "Before joining U S Software, I struggled with complex backend architecture. The 1-on-1 mentor reviews and live project capstones gave me the exact skills needed to crack the interview at Brain Station 23."
         : "ইউএস সফটওয়্যারের মাইক্রোসার্ভিসেস ও নেক্সট.জেএস কোর্স এবং মেন্টরদের সরাসরি গাইডলাইনের কারণে আমি ব্রেন স্টেশন ২৩-এ ফুল-স্ট্যাক ইঞ্জিনিয়ার হিসেবে ক্যারিয়ার শুরু করতে পেরেছি।",
       avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200",
       salaryBoost: isEn ? "+140% Salary Boost" : "১৪০% স্যালারি বৃদ্ধি",

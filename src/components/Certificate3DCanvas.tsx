@@ -171,7 +171,7 @@ export default function Certificate3DCanvas({
                 </div>
                 <div>
                   <div className="text-[12px] sm:text-[15px] font-black tracking-tight text-slate-900 leading-tight">
-                    US SOFTWARE LTD.
+                    U S Software Ltd
                   </div>
                   <div className="text-[8px] sm:text-[10px] font-bold tracking-widest text-[#008744] uppercase">
                     Accredited Global Institute
@@ -367,7 +367,7 @@ export default function Certificate3DCanvas({
             <div className="relative z-10 flex items-center justify-between border-t border-slate-800 pt-2 text-[8px] sm:text-[10px] text-slate-400">
               <div className="flex items-center gap-1.5">
                 <Lock size={12} className="text-emerald-400" />
-                <span>Protected by US Software Security Infrastructure</span>
+                <span>Protected by U S Software Security Infrastructure</span>
               </div>
               <div className="font-mono text-emerald-400 font-bold">
                 VERIFIED REGISTRY • 2026

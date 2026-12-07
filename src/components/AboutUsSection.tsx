@@ -14,7 +14,7 @@ export default function AboutUsSection() {
     title1: isEn ? "About" : "আমাদের",
     title2: isEn ? "US" : "সম্পর্কে",
     description: isEn 
-      ? "US Software Ltd. is a technology-focused organization dedicated to empowering people through digital skills, innovation and industry-relevant expertise. We create opportunities that help individuals build confidence, develop capabilities and succeed in today’s evolving digital world."
+      ? "U S Software Ltd is a technology-focused organization dedicated to empowering people through digital skills, innovation and industry-relevant expertise. We create opportunities that help individuals build confidence, develop capabilities and succeed in today’s evolving digital world."
       : "ইউএস সফটওয়্যার লিমিটেড একটি প্রযুক্তি-ভিত্তিক প্রতিষ্ঠান যা ডিজিটাল স্কিল, উদ্ভাবন এবং ইন্ডাস্ট্রির বাস্তবভিত্তিক অভিজ্ঞতার মাধ্যমে মানুষকে দক্ষ ও স্বাবলম্বী করে তুলতে নিবেদিত। আমরা এমন সব সুযোগ তৈরি করি যা শিক্ষার্থীদের আত্মবিশ্বাস বৃদ্ধি, সক্ষমতা উন্নয়ন এবং বর্তমানের দ্রুত পরিবর্তনশীল ডিজিটাল বিশ্বে সফল ক্যারিয়ার গড়তে সহায়তা করে।",
     points: [
       {

@@ -12,7 +12,7 @@ export default function FloatingWhatsApp() {
   const defaultMessage = encodeURIComponent(
     language === "bn"
       ? "হ্যালো ইউএস সফটওয়্যার লিমিটেড, আমি আপনাদের কোর্স এবং ট্রেনিং প্রোগ্রাম সম্পর্কে জানতে চাই।"
-      : "Hello US Software LTD, I would like to know more about your courses and training programs."
+      : "Hello U S Software Ltd, I would like to know more about your courses and training programs."
   );
 
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${defaultMessage}`;

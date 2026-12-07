@@ -137,14 +137,14 @@ export default function Footer() {
             <Link href="/" onClick={handleHomeClick} className="inline-flex items-center space-x-2 group">
               <img
                 src="/logo/logo.png"
-                alt="US Software LTD"
+                alt="U S Software Ltd"
                 className="h-11 sm:h-13 lg:h-14 xl:h-[60px] w-auto object-contain transition-transform duration-200 group-hover:scale-105"
               />
             </Link>
 
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed max-w-sm">
               {isEn
-                ? "US Software LTD is an enterprise software engineering company and premier IT academy delivering smart, scalable and secure software solutions."
+                ? "U S Software Ltd is an enterprise software engineering company and premier IT academy delivering smart, scalable and secure software solutions."
                 : "ইউএস সফটওয়্যার লিমিটেড একটি এন্টারপ্রাইজ সফটওয়্যার ইঞ্জিনিয়ারিং প্রতিষ্ঠান এবং প্রিমিয়ার আইটি একাডেমি, যা বাস্তবমুখী প্রযুক্তি শিক্ষা প্রদান করে।"}
             </p>
 
@@ -365,7 +365,7 @@ export default function Footer() {
                   title={isEn ? "View on Google Maps" : "গুগল ম্যাপে দেখুন"}
                 >
                   {isEn
-                    ? "US Software Ltd., Metro Shopping Mall, Road- 31, Level- 05, Dhanmondi, Dhaka-1207, Bangladesh."
+                    ? "U S Software Ltd, Metro Shopping Mall, Road- 31, Level- 05, Dhanmondi, Dhaka-1207, Bangladesh."
                     : "ইউএস সফটওয়্যার লিমিটেড, মেট্রো শপিং মল, রোড- ৩১, লেভেল- ০৫, ধানমন্ডি, ঢাকা-১২০৭, বাংলাদেশ।"}
                 </a>
               </li>
@@ -379,7 +379,7 @@ export default function Footer() {
           <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-4 text-center sm:text-left">
             <p>
               &copy; {new Date().getFullYear()}{" "}
-              <span className="text-slate-800 font-bold">US Software LTD</span>.{" "}
+              <span className="text-slate-800 font-bold">U S Software Ltd</span>.{" "}
               {isEn ? "All rights reserved." : "সর্বস্বত্ব সংরক্ষিত।"}
             </p>
 

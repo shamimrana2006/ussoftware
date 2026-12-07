@@ -122,7 +122,7 @@ export default function ContactPage() {
               className="inline-flex items-center gap-2 bg-gradient-to-r from-[#008744]/10 to-[#DE1F26]/10 border border-[#008744]/25 px-4 py-1.5 rounded-full text-xs font-extrabold uppercase tracking-widest text-[#08121a] mb-4 shadow-2xs"
             >
               <Sparkles size={13} className="text-[#008744] animate-pulse" />
-              <span>{isEn ? "US SOFTWARE LIMITED • ADMISSIONS & INQUIRY HUB" : "ইউএস সফটওয়্যার লিমিটেড • যোগাযোগ ও তথ্যকেন্দ্র"}</span>
+              <span>{isEn ? "U S SOFTWARE LTD • ADMISSIONS & INQUIRY HUB" : "ইউএস সফটওয়্যার লিমিটেড • যোগাযোগ ও তথ্যকেন্দ্র"}</span>
             </motion.div>
 
             {/* Main Headline */}
@@ -134,7 +134,7 @@ export default function ContactPage() {
             >
               {isEn ? (
                 <>
-                  Connect with <span className="text-[#008744]">US Software</span> & Elevate Your <span className="text-[#DE1F26]">Tech Career</span>
+                  Connect with <span className="text-[#008744]">U S Software</span> & Elevate Your <span className="text-[#DE1F26]">Tech Career</span>
                 </>
               ) : (
                 <>
@@ -422,7 +422,7 @@ export default function ContactPage() {
                       className="font-bold text-slate-800 hover:text-[#008744] transition-colors leading-snug"
                     >
                       {isEn
-                        ? "US Software Ltd., Metro Shopping Mall, Road- 31, Level- 05, Dhanmondi, Dhaka-1207, Bangladesh."
+                        ? "U S Software Ltd, Metro Shopping Mall, Road- 31, Level- 05, Dhanmondi, Dhaka-1207, Bangladesh."
                         : "ইউএস সফটওয়্যার লিমিটেড, মেট্রো শপিং মল, রোড- ৩১, লেভেল- ০৫, ধানমন্ডি, ঢাকা-১২০৭, বাংলাদেশ।"}
                     </a>
                   </div>

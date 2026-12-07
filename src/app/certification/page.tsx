@@ -175,7 +175,7 @@ export default function CertificationPage() {
           issueDate: "15 August 2026",
           grade: isEn ? "Distinction (Grade A+)" : "ডিস্টিংকশন (গ্রেড এ+)",
           credentialHash: "0x" + Array.from({ length: 32 }, () => Math.floor(Math.random() * 16).toString(16)).join("").toUpperCase(),
-          instructor: "US Software Engineering Board",
+          instructor: "U S Software Engineering Board",
           director: "Shafiul Alam",
           status: isEn ? "ACTIVE & VERIFIED" : "সক্রিয় ও ভেরিফাইড",
           skills: ["Software Architecture", "Clean Code", "System Design", "Agile Leadership"],
@@ -266,7 +266,7 @@ export default function CertificationPage() {
               className="text-sm sm:text-base text-slate-600 font-normal leading-relaxed max-w-2xl mx-auto mb-8"
             >
               {isEn 
-                ? "Verify the authenticity of certificates issued by US Software LTD. Enter your details below to search." 
+                ? "Verify the authenticity of certificates issued by U S Software Ltd. Enter your details below to search." 
                 : "ইউএস সফটওয়্যার লিমিটেড কর্তৃক ইস্যুকৃত সকল সনদপত্রের সত্যতা যাচাই করুন। নিচে যেকোনো একটি তথ্য প্রদান করে সার্চ করুন।"}
             </motion.p>
 
@@ -564,11 +564,11 @@ export default function CertificationPage() {
             </div>
 
             <h2 className="text-3xl sm:text-4xl font-black text-slate-900 mb-3 tracking-tight">
-              {isEn ? "Why Employers Trust US Software Credentials" : "কেন আমাদের সনদ আন্তর্জাতিকভাবে সমাদৃত"}
+              {isEn ? "Why Employers Trust U S Software Credentials" : "কেন আমাদের সনদ আন্তর্জাতিকভাবে সমাদৃত"}
             </h2>
             <p className="text-sm text-slate-600 font-normal leading-relaxed">
               {isEn 
-                ? "Every certificate issued by US Software LTD undergoes rigorous project evaluations and cryptographic verification." 
+                ? "Every certificate issued by U S Software Ltd undergoes rigorous project evaluations and cryptographic verification." 
                 : "ইউএস সফটওয়্যার লিমিটেড-এর প্রতিটি সনদপত্র প্রজেক্টভিত্তিক পরীক্ষা ও ক্রিপ্টোগ্রাফিক ভেরিফিকেশনের মাধ্যমে প্রদান করা হয়।"}
             </p>
           </div>
