@@ -1,8 +1,6 @@
 ---
 deployment:
   tasks:
-    - find . -mindepth 1 -maxdepth 1 ! -name .git ! -name .cpanel.yml -exec cp -R {} /home/ussoftwareltd/ussoftwareltd/ \;
-    - . /home/ussoftwareltd/nodevenv/ussoftwareltd/22/bin/activate && cd /home/ussoftwareltd/ussoftwareltd && npm install --include=dev --no-audit --no-fund --maxsockets=1
-    - . /home/ussoftwareltd/nodevenv/ussoftwareltd/22/bin/activate && cd /home/ussoftwareltd/ussoftwareltd && npm run build -- --webpack
+    - find . -mindepth 1 -maxdepth 1 ! -name .git ! -name .github ! -name .cpanel.yml -exec cp -R {} /home/ussoftwareltd/ussoftwareltd/ \;
     - mkdir -p /home/ussoftwareltd/ussoftwareltd/tmp
     - touch /home/ussoftwareltd/ussoftwareltd/tmp/restart.txt

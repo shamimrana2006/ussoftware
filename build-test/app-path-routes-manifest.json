@@ -1,0 +1,19 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/canvas/page": "/canvas",
+  "/certification/page": "/certification",
+  "/contact/page": "/contact",
+  "/courses/[id]/page": "/courses/[id]",
+  "/courses/page": "/courses",
+  "/events/page": "/events",
+  "/gallery/page": "/gallery",
+  "/icon.png/route": "/icon.png",
+  "/login/page": "/login",
+  "/mentors/[id]/page": "/mentors/[id]",
+  "/mentors/page": "/mentors",
+  "/page": "/",
+  "/projects/page": "/projects",
+  "/register/page": "/register"
+}

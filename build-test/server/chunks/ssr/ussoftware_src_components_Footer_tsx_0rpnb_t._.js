@@ -1,0 +1,3 @@
+module.exports=[574,a=>{"use strict";a.s(["default",()=>b]);let b=(0,a.i(58679).registerClientReference)(function(){throw Error("Attempted to call the default export of [project]/ussoftware/src/components/Footer.tsx from the server, but it's on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/ussoftware/src/components/Footer.tsx","default")},50835,a=>{"use strict";var b=a.i(574);a.n(b)},88091,function(a){a.n(a.i(50835))}];
+
+//# sourceMappingURL=ussoftware_src_components_Footer_tsx_0rpnb_t._.js.map
