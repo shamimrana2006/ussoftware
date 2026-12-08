@@ -1,6 +1,7 @@
 {
-  "/_global-error/page": "/_global-error",
   "/_not-found/page": "/_not-found",
+  "/_global-error/page": "/_global-error",
+  "/icon.png/route": "/icon.png",
   "/about/page": "/about",
   "/canvas/page": "/canvas",
   "/certification/page": "/certification",
@@ -9,7 +10,6 @@
   "/courses/page": "/courses",
   "/events/page": "/events",
   "/gallery/page": "/gallery",
-  "/icon.png/route": "/icon.png",
   "/login/page": "/login",
   "/mentors/[id]/page": "/mentors/[id]",
   "/mentors/page": "/mentors",

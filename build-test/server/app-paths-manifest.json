@@ -1,6 +1,7 @@
 {
-  "/_global-error/page": "app/_global-error/page.js",
   "/_not-found/page": "app/_not-found/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/icon.png/route": "app/icon.png/route.js",
   "/about/page": "app/about/page.js",
   "/canvas/page": "app/canvas/page.js",
   "/certification/page": "app/certification/page.js",
@@ -9,7 +10,6 @@
   "/courses/page": "app/courses/page.js",
   "/events/page": "app/events/page.js",
   "/gallery/page": "app/gallery/page.js",
-  "/icon.png/route": "app/icon.png/route.js",
   "/login/page": "app/login/page.js",
   "/mentors/[id]/page": "app/mentors/[id]/page.js",
   "/mentors/page": "app/mentors/page.js",

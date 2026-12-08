@@ -105,7 +105,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "C:\\Users\\Shamim Rana\\Desktop",
+    "outputFileTracingRoot": "/home/runner/work/ussoftware",
     "enablePrerenderSourceMaps": true,
     "cacheComponents": false,
     "cacheLife": {
@@ -321,31 +321,34 @@
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.ts",
     "turbopack": {
-      "root": "C:\\Users\\Shamim Rana\\Desktop"
+      "root": "/home/runner/work/ussoftware"
     },
-    "repoRoot": "C:\\Users\\Shamim Rana\\Desktop\\ussoftware",
-    "distDirRoot": "build-test"
+    "repoRoot": "/home/runner/work/ussoftware/ussoftware",
+    "distDirRoot": "build-test",
+    "supportsImmutableAssets": false
   },
-  "appDir": "C:\\Users\\Shamim Rana\\Desktop\\ussoftware",
+  "appDir": "/home/runner/work/ussoftware/ussoftware",
   "relativeAppDir": "ussoftware",
   "files": [
-    "build-test\\package.json",
-    "build-test\\routes-manifest.json",
-    "build-test\\server\\pages-manifest.json",
-    "build-test\\build-manifest.json",
-    "build-test\\prerender-manifest.json",
-    "build-test\\server\\functions-config-manifest.json",
-    "build-test\\server\\middleware-manifest.json",
-    "build-test\\server\\middleware-build-manifest.js",
-    "build-test\\server\\app-paths-manifest.json",
-    "build-test\\app-path-routes-manifest.json",
-    "build-test\\server\\server-reference-manifest.js",
-    "build-test\\server\\server-reference-manifest.json",
-    "build-test\\server\\prefetch-hints.json",
-    "build-test\\BUILD_ID",
-    "build-test\\server\\next-font-manifest.js",
-    "build-test\\server\\next-font-manifest.json",
-    "build-test\\required-server-files.json"
+    "build-test/package.json",
+    "build-test/routes-manifest.json",
+    "build-test/server/pages-manifest.json",
+    "build-test/build-manifest.json",
+    "build-test/prerender-manifest.json",
+    "build-test/server/functions-config-manifest.json",
+    "build-test/server/middleware-manifest.json",
+    "build-test/server/middleware-build-manifest.js",
+    "build-test/server/middleware-react-loadable-manifest.js",
+    "build-test/react-loadable-manifest.json",
+    "build-test/server/app-paths-manifest.json",
+    "build-test/app-path-routes-manifest.json",
+    "build-test/server/server-reference-manifest.js",
+    "build-test/server/server-reference-manifest.json",
+    "build-test/server/prefetch-hints.json",
+    "build-test/BUILD_ID",
+    "build-test/server/next-font-manifest.js",
+    "build-test/server/next-font-manifest.json",
+    "build-test/required-server-files.json"
   ],
   "ignore": []
 }
