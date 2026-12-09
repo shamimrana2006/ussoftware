@@ -24,6 +24,6 @@
 :HL["/_next/static/media/f8e18c958c99c036-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/ffe82e8670ea94ea-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/css/30856ef675cc8ca1.css","style"]
-:HL["/_next/static/css/3976a45dd5ee817b.css","style"]
+:HL["/_next/static/css/167d3572b89d8152.css","style"]
 :HL["/_next/static/css/226f4571965e8b3e.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"courses","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"Jbtc3NLHMqWKimKAv09tu"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"courses","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"8cSkN1KJ-WEnSCo9ANIYH"}
