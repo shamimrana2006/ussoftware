@@ -71,10 +71,10 @@ export default function HomePaymentSection() {
         
         {/* Centered Heading */}
         <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
-          <div className="inline-flex items-center gap-1.5 bg-slate-900 text-white px-3.5 py-1.5 rounded-full text-[11px] font-bold tracking-wider uppercase mb-3.5 shadow-xs">
+          {/* <div className="inline-flex items-center gap-1.5 bg-slate-900 text-white px-3.5 py-1.5 rounded-full text-[11px] font-bold tracking-wider uppercase mb-3.5 shadow-xs">
             <ShieldCheck size={13} className="text-[#008744]" />
             <span>{isEn ? "OFFICIAL PAYMENT METHODS" : "অফিসিয়াল পেমেন্ট নম্বর"}</span>
-          </div>
+          </div> */}
           <h2 className="text-3xl sm:text-4xl font-black text-[#08121a] tracking-tight leading-tight">
             {isEn ? (
               <>

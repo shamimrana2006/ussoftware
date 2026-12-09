@@ -1,9 +1,11 @@
 "use client";
 
-import React, { useEffect, useState, useRef, useMemo } from "react";
+import React, { useEffect, useState, useMemo } from "react";
+import Image from "next/image";
+import heroBanner from "../../public/video/hero.png";
 import { useLanguage } from "@/context/LanguageContext";
 import { motion, Variants, Transition, TargetAndTransition } from "framer-motion";
-import { ArrowRight, Rocket, Cpu, Users, LineChart, BookOpen, Play } from "lucide-react";
+import { ArrowRight, Rocket, Cpu, Users, LineChart, BookOpen } from "lucide-react";
 import {
   RiCodeSSlashLine,
   RiCpuLine,
@@ -188,16 +190,6 @@ const heroFloatingShapes: FloatingShapeItem[] = [
 export default function HeroSection() {
   const { t } = useLanguage();
 
-  const videoRef = useRef<HTMLVideoElement>(null);
-  const [isPlaying, setIsPlaying] = useState(false);
-
-  const handlePlayVideo = () => {
-    if (videoRef.current) {
-      videoRef.current.play();
-      setIsPlaying(true);
-    }
-  };
-
   const containerVariants: Variants = {
     hidden: { opacity: 0 },
     visible: { opacity: 1, transition: { staggerChildren: 0.15, delayChildren: 0.1 } },
@@ -332,9 +324,9 @@ export default function HeroSection() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-center relative z-10">
 
-        {/* LEFT COMPONENT: AI Video Hub */}
+        {/* LEFT COMPONENT: Hero Visual Banner */}
         <div className="relative w-full flex items-center justify-center order-2 lg:order-1 mt-4 lg:mt-0">
-          <div className="relative w-full max-w-[550px] aspect-video flex items-center justify-center">
+          <div className="relative w-full max-w-[560px] flex items-center justify-center">
             
             <div className="absolute inset-0 flex items-center justify-center pointer-events-none overflow-visible">
               <div className="absolute -top-12 -left-10 w-64 h-64 bg-[#DE1F26]/16 rounded-full blur-[65px] animate-pulse duration-[6000ms] transform-gpu" />
@@ -350,46 +342,23 @@ export default function HeroSection() {
               <RobotCanvas />
             </div>
 
-            {/* Video Player (Local Clean HTML5 Video - Zero Ads & Zero Pause Suggestions) */}
+            {/* Hero Banner Image */}
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 1 }}
-              className="relative z-20 w-full h-full aspect-video bg-black rounded-[20px] sm:rounded-[24px] shadow-[0_25px_50px_-12px_rgba(0,0,0,0.4)] border border-slate-700/60 overflow-hidden flex items-center justify-center transform-gpu group cursor-pointer"
-              onClick={() => {
-                if (!isPlaying) {
-                  handlePlayVideo();
-                }
-              }}
+              className="relative z-20 w-full rounded-[20px] sm:rounded-[24px] bg-[#04241e] shadow-[0_25px_55px_-12px_rgba(4,36,30,0.45)] border border-[#008744]/30 overflow-hidden transform-gpu group"
             >
-              <video
-                ref={videoRef}
-                poster="/video/bannar.jpg"
-                className="w-full h-full object-cover rounded-[20px] sm:rounded-[24px]"
-                controls={isPlaying}
-                playsInline
-                preload="metadata"
-                onPlay={() => setIsPlaying(true)}
-                onPause={() => {
-                  // Keep controls accessible when paused
-                }}
-                onEnded={() => setIsPlaying(false)}
-              >
-                <source src="/video/us%20software.mp4" type="video/mp4" />
-                <source src="/video/us software.mp4" type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
+              <Image
+                src={heroBanner}
+                alt="U S Software এ চলছে ডিসেম্বর জুড়ে Skill এর উৎসব - ৭০% পর্যন্ত নিশ্চিত ছাড়"
+                sizes="(max-width: 640px) 95vw, 560px"
+                loading="eager"
+                fetchPriority="high"
+                className="w-full h-auto block rounded-[20px] sm:rounded-[24px] transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+              />
 
-              {/* Clean Glass Play Button on HD Banner (disappears once playing starts) */}
-              {!isPlaying && (
-                <div className="absolute inset-0 flex items-center justify-center z-10 pointer-events-none">
-                  <div className="w-14 h-14 sm:w-18 sm:h-18 rounded-full bg-white/90 group-hover:bg-[#008744] text-[#008744] group-hover:text-white backdrop-blur-md border border-white/60 shadow-2xl transition-all duration-300 transform scale-95 group-hover:scale-110 flex items-center justify-center pl-0.5">
-                    <Play size={26} className="fill-current" />
-                  </div>
-                </div>
-              )}
-
-              <div className="absolute inset-0 rounded-[20px] sm:rounded-[24px] ring-1 ring-inset ring-white/10 pointer-events-none z-10"></div>
+              <div className="absolute inset-0 rounded-[20px] sm:rounded-[24px] ring-1 ring-inset ring-white/15 pointer-events-none z-10"></div>
             </motion.div>
 
           </div>
@@ -407,7 +376,7 @@ export default function HeroSection() {
           </div>
 
           <motion.div variants={itemVariants} className="inline-flex items-center space-x-2 bg-gradient-to-r from-[#008744]/10 via-[#DE1F26]/10 to-transparent border border-[#008744]/25 rounded-full px-3 py-0.5 shadow-xs">
-            <Rocket size={12} className="text-[#DE1F26]" />
+            {/* <Rocket size={12} className="text-[#DE1F26]" /> */}
             <span className="text-[10px] sm:text-xs font-semibold text-[#08121a] uppercase tracking-wider">{t.hero.badge}</span>
           </motion.div>
 
@@ -443,9 +412,9 @@ export default function HeroSection() {
             <Typewriter words={t.hero.typingWords} />
           </motion.div>
 
-          <motion.p variants={itemVariants} className="text-gray-600 font-normal text-[13px] sm:text-[14px] max-w-lg leading-relaxed">
+          {/* <motion.p variants={itemVariants} className="text-gray-600 font-normal text-[13px] sm:text-[14px] max-w-lg leading-relaxed">
             {t.hero.subtitle}
-          </motion.p>
+          </motion.p> */}
 
           <motion.div variants={itemVariants} className="flex flex-wrap gap-3 pt-0.5">
             <Link href="/courses">

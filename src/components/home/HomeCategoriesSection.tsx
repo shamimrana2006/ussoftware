@@ -137,7 +137,7 @@ export default function HomeCategoriesSection() {
         
         {/* SECTION HEADER: Centered Modern Pill Header with Dual Tone Title */}
         <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
-          <motion.div
+          {/* <motion.div
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -145,7 +145,7 @@ export default function HomeCategoriesSection() {
           >
             <Layers size={13} className="text-[#008744]" />
             <span>{isEn ? "DISCOVER YOUR PATH" : "আপনার পছন্দের ডোমেন বেছে নিন"}</span>
-          </motion.div>
+          </motion.div> */}
 
           <motion.h2 
             initial={{ opacity: 0, y: 14 }}

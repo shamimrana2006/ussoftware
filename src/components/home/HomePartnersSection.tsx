@@ -673,7 +673,7 @@ export default function HomePartnersSection() {
         
         {/* SECTION HEADER: Matched with User Screenshot */}
         <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
-          <motion.div
+          {/* <motion.div
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -681,7 +681,7 @@ export default function HomePartnersSection() {
           >
             <Sparkles size={13} className="text-[#008744]" />
             <span>{isEn ? "TRUSTED BY INDUSTRY LEADERS" : "ইন্ডাস্ট্রি লিডারদের বিশ্বস্ত"}</span>
-          </motion.div>
+          </motion.div> */}
 
           <motion.h2 
             initial={{ opacity: 0, y: 14 }}

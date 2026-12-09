@@ -98,7 +98,7 @@ export default function HomeSuccessSection() {
         
         {/* SECTION HEADER: Testimonial Header with Star Cluster */}
         <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
-          <motion.div
+          {/* <motion.div
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -110,7 +110,7 @@ export default function HomeSuccessSection() {
               ))}
             </div>
             <span>{isEn ? "4.95/5 AVERAGE ALUMNI RATING" : "৪.৯৫/৫ শিক্ষার্থী সন্তুষ্টি"}</span>
-          </motion.div>
+          </motion.div> */}
 
           <motion.h2 
             initial={{ opacity: 0, y: 14 }}

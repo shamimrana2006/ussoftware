@@ -40,7 +40,7 @@ export default function ContactPage() {
   const socialLinks = [
     {
       name: "Facebook",
-      url: "https://www.facebook.com/ussltraining",
+      url: "https://www.facebook.com/ussoftwareltdbd",
       hoverClass: "hover:bg-[#1877F2] hover:text-white text-slate-600",
       icon: (
         <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">

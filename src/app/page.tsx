@@ -5,9 +5,9 @@ import dynamic from "next/dynamic";
 
 // Dynamic Section Imports for Optimum Core Web Vitals & Streaming Performance
 const HomeCoursesSection = dynamic(() => import("@/components/home/HomeCoursesSection"));
-const HomeCategoriesSection = dynamic(() => import("@/components/home/HomeCategoriesSection"));
-const HomeBenefitsSection = dynamic(() => import("@/components/home/HomeBenefitsSection"));
-const HomeTrainingSection = dynamic(() => import("@/components/home/HomeTrainingSection"));
+// const HomeCategoriesSection = dynamic(() => import("@/components/home/HomeCategoriesSection"));
+// const HomeBenefitsSection = dynamic(() => import("@/components/home/HomeBenefitsSection"));
+// const HomeTrainingSection = dynamic(() => import("@/components/home/HomeTrainingSection"));
 const HomePartnersSection = dynamic(() => import("@/components/home/HomePartnersSection"));
 const HomeSuccessSection = dynamic(() => import("@/components/home/HomeSuccessSection"));
 const HomePaymentSection = dynamic(() => import("@/components/home/HomePaymentSection"));
@@ -30,14 +30,14 @@ export default function Home() {
       {/* 2. COURSES SECTION: Featured Courses */}
       <HomeCoursesSection />
 
-      {/* 3. CATEGORIES SECTION: Explore Course Categories */}
-      <HomeCategoriesSection />
+      {/* 3. CATEGORIES SECTION: Explore Course Categories (Hidden) */}
+      {/* <HomeCategoriesSection /> */}
 
-      {/* 4. BENEFITS SECTION: Why Choose Us */}
-      <HomeBenefitsSection />
+      {/* 4. BENEFITS SECTION: Why Choose Us (Hidden) */}
+      {/* <HomeBenefitsSection /> */}
 
-      {/* 5. TRAINING METHODOLOGY SECTION: Our Training Methodology */}
-      <HomeTrainingSection />
+      {/* 5. TRAINING METHODOLOGY SECTION: Our Training Methodology (Hidden) */}
+      {/* <HomeTrainingSection /> */}
 
       {/* 7. PARTNERS SECTION: Our Industry Partners */}
       <HomePartnersSection />

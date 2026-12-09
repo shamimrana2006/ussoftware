@@ -76,7 +76,7 @@ export default function HomeTrainingSection() {
         
         {/* SECTION HEADER: Creative Stepper Badge & Dynamic Title */}
         <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
-          <motion.div
+          {/* <motion.div
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -84,7 +84,7 @@ export default function HomeTrainingSection() {
           >
             <Workflow size={13} className="text-[#008744]" />
             <span>{isEn ? "THE 4-PHASE MASTERY FORMULA" : "আমাদের ৪-ধাপের স্কিল ডেভেলপমেন্ট পদ্ধতি"}</span>
-          </motion.div>
+          </motion.div> */}
 
           <motion.h2 
             initial={{ opacity: 0, y: 14 }}

@@ -76,7 +76,7 @@ export default function HomeCoursesSection() {
 
         {/* 1. TOP ELEGANT HEADER */}
         <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
-          <motion.div
+          {/* <motion.div
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -84,7 +84,7 @@ export default function HomeCoursesSection() {
           >
             <Sparkles size={13} className="text-[#008744]" />
             <span>{isEn ? "FLAGSHIP TECH CURRICULUM" : "শীর্ষস্থানীয় প্রফেশনাল প্রোগ্রামসমূহ"}</span>
-          </motion.div>
+          </motion.div> */}
 
           <motion.h2
             initial={{ opacity: 0, y: 14 }}

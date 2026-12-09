@@ -80,7 +80,7 @@ export default function HomeBenefitsSection() {
         
         {/* SECTION HEADER */}
         <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
-          <motion.div
+          {/* <motion.div
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -88,7 +88,7 @@ export default function HomeBenefitsSection() {
           >
             <ShieldCheck size={13} className="text-[#008744]" />
             <span>{isEn ? "THE U S SOFTWARE ADVANTAGE" : "আমাদের বিশেষত্ব ও সুবিধা"}</span>
-          </motion.div>
+          </motion.div> */}
 
           <motion.h2 
             initial={{ opacity: 0, y: 14 }}

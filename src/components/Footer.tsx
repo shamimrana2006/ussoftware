@@ -142,7 +142,7 @@ export default function Footer() {
               />
             </Link>
 
-            <p className="text-slate-600 text-xs sm:text-sm leading-relaxed max-w-sm">
+            <p className="text-slate-600 text-sm sm:text-[15px] leading-relaxed max-w-sm">
               {isEn
                 ? "U S Software Ltd is an enterprise software engineering company and premier IT academy delivering smart, scalable and secure software solutions."
                 : "ইউএস সফটওয়্যার লিমিটেড একটি এন্টারপ্রাইজ সফটওয়্যার ইঞ্জিনিয়ারিং প্রতিষ্ঠান এবং প্রিমিয়ার আইটি একাডেমি, যা বাস্তবমুখী প্রযুক্তি শিক্ষা প্রদান করে।"}
@@ -154,7 +154,7 @@ export default function Footer() {
                 whileHover={{ y: -4, scale: 1.15 }}
                 whileTap={{ scale: 0.92 }}
                 transition={{ duration: 0.12, ease: "easeOut" }}
-                href="https://www.facebook.com/ussltraining"
+                href="https://www.facebook.com/ussoftwareltdbd"
                 target="_blank"
                 rel="noreferrer"
                 className="w-8 h-8 rounded-full bg-slate-900 hover:bg-[#1877F2] text-white flex items-center justify-center transition-colors duration-150 cursor-pointer shadow-xs hover:shadow-[0_6px_16px_rgba(24,119,242,0.4)]"
@@ -246,11 +246,11 @@ export default function Footer() {
 
           {/* Column 2: Company (2 cols on lg) */}
           <div className="lg:col-span-2 space-y-3.5">
-            <h4 className="text-slate-900 text-sm font-bold tracking-tight flex items-center space-x-1.5">
+            <h4 className="text-slate-900 text-sm sm:text-base font-bold tracking-tight flex items-center space-x-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-[#008744]" />
               <span>{isEn ? "Company" : "কোম্পানি"}</span>
             </h4>
-            <ul className="space-y-2.5 text-xs sm:text-sm text-slate-600">
+            <ul className="space-y-2.5 text-sm sm:text-[15px] text-slate-600">
               {[
                 { name: isEn ? "About Us" : "আমাদের সম্পর্কে", href: "/about" },
                 { name: isEn ? "Services" : "সেবাসমূহ", href: "/courses" },
@@ -272,11 +272,11 @@ export default function Footer() {
 
           {/* Column 3: Support / Programs (2 cols on lg) */}
           <div className="lg:col-span-2 space-y-3.5">
-            <h4 className="text-slate-900 text-sm font-bold tracking-tight flex items-center space-x-1.5">
+            <h4 className="text-slate-900 text-sm sm:text-base font-bold tracking-tight flex items-center space-x-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-[#DE1F26]" />
               <span>{isEn ? "Support" : "প্রোগ্রামসমূহ"}</span>
             </h4>
-            <ul className="space-y-2.5 text-xs sm:text-sm text-slate-600">
+            <ul className="space-y-2.5 text-sm sm:text-[15px] text-slate-600">
               {[
                 { name: isEn ? "Help Center" : "হেল্প সেন্টার", href: "/contact" },
                 { name: isEn ? "Full-Stack Web" : "ফুল-স্ট্যাক ওয়েব", href: "/courses" },
@@ -298,11 +298,11 @@ export default function Footer() {
 
           {/* Column 4: Links (2 cols on lg) */}
           <div className="lg:col-span-2 space-y-3.5">
-            <h4 className="text-slate-900 text-sm font-bold tracking-tight flex items-center space-x-1.5">
+            <h4 className="text-slate-900 text-sm sm:text-base font-bold tracking-tight flex items-center space-x-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-[#008744]" />
               <span>{isEn ? "Links" : "কুইক লিংকস"}</span>
             </h4>
-            <ul className="space-y-2.5 text-xs sm:text-sm text-slate-600">
+            <ul className="space-y-2.5 text-sm sm:text-[15px] text-slate-600">
               {[
                 { name: isEn ? "Photo Gallery" : "ফটো গ্যালারি", href: "/gallery" },
                 { name: isEn ? "Events & Workshops" : "ইভেন্টস ও ওয়ার্কশপ", href: "/events" },
@@ -325,7 +325,7 @@ export default function Footer() {
 
           {/* Column 5: Contact Us with Live Beacon (2 cols on lg) */}
           <div className="lg:col-span-2 space-y-3.5">
-            <h4 className="text-slate-900 text-sm font-bold tracking-tight flex items-center space-x-2">
+            <h4 className="text-slate-900 text-sm sm:text-base font-bold tracking-tight flex items-center space-x-2">
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
@@ -333,7 +333,7 @@ export default function Footer() {
               <span>{isEn ? "Contact Us" : "যোগাযোগ"}</span>
             </h4>
 
-            <ul className="space-y-3 text-xs sm:text-sm text-slate-600">
+            <ul className="space-y-3 text-sm sm:text-[15px] text-slate-600">
               <li className="flex items-center space-x-2">
                 <div className="w-6 h-6 rounded-lg bg-emerald-50 text-[#008744] flex items-center justify-center flex-shrink-0">
                   <Phone size={13} />
@@ -349,14 +349,14 @@ export default function Footer() {
                 </div>
                 <a
                   href="mailto:support@ussoftwareltd.com"
-                  className="hover:text-[#DE1F26] font-semibold transition-colors truncate text-xs"
+                  className="hover:text-[#DE1F26] font-semibold transition-colors break-all"
                 >
                   support@ussoftwareltd.com
                 </a>
               </li>
 
-              <li className="flex items-start space-x-2 pt-1 text-slate-500 text-[11px] leading-relaxed">
-                <MapPin size={13} className="text-slate-400 shrink-0 mt-0.5" />
+              <li className="flex items-start space-x-2 pt-1 text-slate-800 font-medium text-sm sm:text-[15px] leading-relaxed">
+                <MapPin size={15} className="text-slate-700 shrink-0 mt-1" />
                 <a
                   href="https://maps.app.goo.gl/bqfEqEBG6pZpwox38"
                   target="_blank"
@@ -374,7 +374,7 @@ export default function Footer() {
         </div>
 
         {/* 3. BOTTOM MINIMALIST COPYRIGHT & UTILITY BAR */}
-        <div className="pt-8 mt-10 border-t border-slate-200/80 flex flex-col lg:flex-row justify-between items-center gap-5 text-xs text-slate-500 font-medium">
+        <div className="pt-8 mt-10 border-t border-slate-200/80 flex flex-col lg:flex-row justify-between items-center gap-5 text-xs sm:text-sm text-slate-500 font-medium">
           
           <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-4 text-center sm:text-left">
             <p>

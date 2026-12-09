@@ -37,7 +37,7 @@ export default function HomeCTASection() {
 
           <div className="relative z-10 max-w-2xl mx-auto">
             {/* Top Badge */}
-            <motion.div 
+            {/* <motion.div 
               initial={{ opacity: 0, y: 10 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -45,7 +45,7 @@ export default function HomeCTASection() {
             >
               <Rocket size={13} className="text-[#008744]" />
               <span>{isEn ? "NEW BATCH ENROLLMENT OPEN" : "নতুন ব্যাচে সীমিত আসনে ভর্তি চলছে"}</span>
-            </motion.div>
+            </motion.div> */}
 
             {/* SECTION HEADING: Light Theme Heading */}
             <motion.h2 
