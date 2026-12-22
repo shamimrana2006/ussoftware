@@ -51,7 +51,6 @@ export default function HomeCoursesSection() {
       originalFee: course.originalFee || "20,000৳",
       tags: [course.categoryLabel[isEn ? "en" : "bn"], course.mode[isEn ? "en" : "bn"]],
       thumbnail: course.image,
-      videoUrl: course.videoUrl,
       accentColor: course.category === "marketing" ? "#DE1F26" : "#008744"
     }));
   }, [isEn]);

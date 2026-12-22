@@ -43,7 +43,6 @@ module.exports = [
       "bn": "১৫ টি মডিউল"
     },
     "image": "/images/course thumbnail/graphic design.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Sabrina Rahman",
       "designation": {
@@ -478,7 +477,6 @@ module.exports = [
       "bn": "১২ টি মডিউল"
     },
     "image": "/images/course thumbnail/wordpress.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "MD Shamim Rana",
       "designation": {
@@ -859,7 +857,6 @@ module.exports = [
       "bn": "৩০ টি ক্লাস"
     },
     "image": "/images/course thumbnail/android application development.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Zahidul Islam",
       "designation": {
@@ -1114,7 +1111,6 @@ module.exports = [
       "bn": "৭ টি মডিউল"
     },
     "image": "/images/course thumbnail/ui ux design.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Nahid Hasan",
       "designation": {
@@ -1365,12 +1361,12 @@ module.exports = [
     "id": "5",
     "slug": "digital-marketing-with-seo",
     "title": {
-      "en": "Digital Marketing with SEO",
-      "bn": "ডিজিটাল মার্কেটিং উইথ এসইও"
+      "en": "Mastering AI-Driven Digital Marketing & Freelancing",
+      "bn": "মাস্টারিং এআই-ড্রিভেন ডিজিটাল মার্কেটিং ও ফ্রিল্যান্সিং"
     },
     "subtitle": {
-      "en": "Master Meta ads, Google Ads, On-Page & Technical SEO, E-commerce growth, Email marketing & YouTube SEO",
-      "bn": "মেটা অ্যাডস, গুগল অ্যাডস, অন-পেজ ও টেকনিক্যাল এসইও, ইউটিউব ও ই-কমার্স মার্কেটিংয়ে ক্যারিয়ার গড়ুন"
+      "en": "36 Classes • 3 Days per Week • Beginner → Intermediate → Advanced | Digital Marketing, AI, SEO, Social Media, Lead Generation, Paid Ads, WordPress & Global Freelancing",
+      "bn": "৩৬টি ক্লাস • সপ্তাহে ৩ দিন • বিগিনার থেকে অ্যাডভান্সড | ডিজিটাল মার্কেটিং, এআই, এসইও, সোশ্যাল মিডিয়া, লিড জেনারেশন, পেইড অ্যাডস, ওয়ার্ডপ্রেস ও গ্লোবাল ফ্রিল্যান্সিং"
     },
     "category": "marketing",
     "categoryLabel": {
@@ -1397,15 +1393,14 @@ module.exports = [
     "rawFee": 16000,
     "originalFee": "24,000৳",
     "duration": {
-      "en": "90 hrs. (3 Months)",
-      "bn": "৯০ ঘণ্টা (৩ মাস)"
+      "en": "36 Classes (3 Days/Week)",
+      "bn": "৩৬টি ক্লাস (সপ্তাহে ৩ দিন)"
     },
     "classesCount": {
-      "en": "15 Modules",
-      "bn": "১৫ টি মডিউল"
+      "en": "7 Modules • 36 Classes",
+      "bn": "৭টি মডিউল • ৩৬টি ক্লাস"
     },
     "image": "/images/course thumbnail/Digital Marketing.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Tareq Mahmud",
       "designation": {
@@ -1421,361 +1416,929 @@ module.exports = [
       "verified": true
     },
     "overview": {
-      "en": "Master high-ROI digital marketing. Topics include Meta Marketing (Facebook & Instagram Ads), SEO & SEM, On-Page, Off-Page, Technical & Local SEO, E-commerce & YouTube SEO, E-mail Marketing & automation tools, Affiliate Marketing, Google Ads (Search, Display, Performance Max), Communicative English and freelancing marketplaces.",
-      "bn": "মেটা মার্কেটিং, ফেসবুক ও ইনস্টাগ্রাম পেইড অ্যাডস, সার্চ ইঞ্জিন অপ্টিমাইজেশন (অন-পেজ, অফ-পেজ, টেকনিক্যাল ও লোকাল এসইও), ইউটিউব এসইও, ই-মেইল অটোমেশন, গুগল অ্যাডস ও ফ্রিল্যান্সিং মার্কেটপ্লেস মাস্টারি কোর্স।"
+      "en": "The AI-Driven Digital Marketing & Freelancing course equips learners with industry-relevant digital marketing and freelancing skills through practical training and AI-powered tools. Covers Social Media Marketing, SEO, Google Ads, Email Marketing, Lead Generation, WordPress and YouTube Marketing.",
+      "bn": "এই এআই-ড্রিভেন ডিজিটাল মার্কেটিং ও ফ্রিল্যান্সিং কোর্সটি প্র্যাকটিক্যাল ট্রেনিং ও এআই-পাওয়ার্ড টুলসের মাধ্যমে শিক্ষার্থীদের সোশ্যাল মিডিয়া মার্কেটিং, এসইও, গুগল অ্যাডস, ইমেইল মার্কেটিং, লিড জেনারেশন, ওয়ার্ডপ্রেস এবং ইউটিউব মার্কেটিংয়ে দক্ষ করে তোলে।"
     },
     "fullDescription": {
-      "en": "Become a full-funnel digital marketer capable of generating massive traffic and sales. Learn modern pixel setup, Conversions API, lookalike audiences, Google Analytics 4 (GA4), Search Console, Ahrefs/Semrush keyword research, backlink acquisition and Mailchimp/Klaviyo automation.",
-      "bn": "এই কোর্সে আপনি ডেটা-ড্রাইভেন মার্কেটিং, ফেসবুক সিএপিআই, জিএ৪ ট্র্যাকিং, গুগল সার্চ ও শপিং অ্যাডস, এফিলিয়েট মার্কেটিং এবং গুগল ফার্স্ট পেজ র‍্যাংকিংয়ের বাস্তব কৌশল শিখবেন।"
+      "en": "The AI-Driven Digital Marketing & Freelancing course equips learners with industry-relevant digital marketing and freelancing skills through practical training and AI-powered tools. The course covers Social Media Marketing, SEO, Google Ads, Email Marketing, Lead Generation, WordPress and YouTube Marketing. It emphasizes real-world projects, campaign optimization and marketplace expertise to prepare participants for professional careers and global freelancing opportunities. Level: Beginner → Intermediate → Advanced. Duration: 36 Classes (3 Days per Week). Training Institute: Metro Shopping Mall, Level-05, 12/A, Mirpur Road, Dhaka-1209 | Contact: 01995-852964.",
+      "bn": "এআই-ড্রিভেন ডিজিটাল মার্কেটিং ও ফ্রিল্যান্সিং কোর্সে ব্যবহারিক প্রশিক্ষণ ও আধুনিক এআই টুলসের মাধ্যমে ইন্ডাস্ট্রি-উপযোগী দক্ষতা শেখানো হয়। এতে সোশ্যাল মিডিয়া মার্কেটিং, এসইও, গুগল অ্যাডস, ইমেইল মার্কেটিং, লিড জেনারেশন, ওয়ার্ডপ্রেস এবং ইউটিউব মার্কেটিং অন্তর্ভুক্ত। রিয়েল-ওয়ার্ল্ড প্রজেক্ট, ক্যাম্পেইন অপ্টিমাইজেশন ও মার্কেটপ্লেস দক্ষতার ওপর জোর দিয়ে শিক্ষার্থীদের প্রফেশনাল ক্যারিয়ার ও গ্লোবাল ফ্রিল্যান্সিংয়ের জন্য প্রস্তুত করা হয়। ঠিকানা: মেট্রো শপিং মল, লেভেল-০৫, ১২/এ, মিরপুর রোড, ঢাকা-১২০৯ | যোগাযোগ: ০১৯৯৫-৮৫২৯৬৪।"
     },
     "coreValues": [
       {
         "id": "cv1",
         "title": {
-          "en": "Meta & Google Ads Mastery",
-          "bn": "মেটা ও গুগল অ্যাডস মাস্টারি"
+          "en": "Industry Demand",
+          "bn": "ইন্ডাস্ট্রি ডিমান্ড"
         },
         "desc": {
-          "en": "Run high-converting paid campaigns with Pixel, CAPI, Custom Audiences & GA4.",
-          "bn": "হাই আরওএএস পেইড অ্যাড ক্যাম্পেইন রান করার দক্ষতা।"
+          "en": "Develop practical, job-ready skills aligned with the needs of businesses, corporate organizations and digital marketing agencies.",
+          "bn": "ব্যবসা, কর্পোরেট প্রতিষ্ঠান এবং ডিজিটাল মার্কেটিং এজেন্সির চাহিদা অনুযায়ী প্র্যাকটিক্যাল ও জব-রেডি দক্ষতা অর্জন।"
         },
         "icon": "TrendingUp"
       },
       {
         "id": "cv2",
         "title": {
-          "en": "1st Page Google SEO",
-          "bn": "গুগল ফার্স্ট পেজ এসইও"
+          "en": "AI-Powered Marketing",
+          "bn": "এআই-পাওয়ার্ড মার্কেটিং"
         },
         "desc": {
-          "en": "Master keyword research, technical audits, content optimization & high-DA backlinks.",
-          "bn": "কি-ওয়ার্ড রিসার্চ, টেকনিক্যাল অডিট ও র‍্যাংকিং।"
+          "en": "Apply AI tools such as ChatGPT and Google Gemini for content creation, market research, campaign planning and marketing automation.",
+          "bn": "কনটেন্ট তৈরি, মার্কেট রিসার্চ, ক্যাম্পেইন প্ল্যানিং এবং অটোমেশনের জন্য চ্যাটজিপিটি ও গুগল জেমিনির ব্যবহার।"
         },
-        "icon": "Search"
+        "icon": "Sparkles"
       },
       {
         "id": "cv3",
         "title": {
-          "en": "E-Commerce & Email Automation",
-          "bn": "ই-কমার্স ও ই-মেইল অটোমেশন"
+          "en": "Freelancing Opportunities",
+          "bn": "ফ্রিল্যান্সিং সুযোগ"
         },
         "desc": {
-          "en": "Scale Shopify and WooCommerce stores with Klaviyo email flows and YouTube growth.",
-          "bn": "ক্লেভিয়ো অটোমেশন ও ই-কমার্স স্কেলিং।"
+          "en": "Gain practical expertise in Fiverr, Upwork, client acquisition, project bidding and professional communication.",
+          "bn": "ফাইবার, আপওয়ার্ক, ক্লায়েন্ট অ্যাকুইজিশন, প্রজেক্ট বিডিং ও প্রফেশনাল কমিউনিকেশনে বাস্তব দক্ষতা।"
+        },
+        "icon": "Globe2"
+      },
+      {
+        "id": "cv4",
+        "title": {
+          "en": "Hands-on Learning",
+          "bn": "হ্যান্ডস-অন লার্নিং"
+        },
+        "desc": {
+          "en": "Work on practical projects involving live marketing campaigns, SEO, lead generation and website optimization.",
+          "bn": "লাইভ মার্কেটিং ক্যাম্পেইন, এসইও, লিড জেনারেশন ও ওয়েবসাইট অপ্টিমাইজেশনের ওপর বাস্তব প্রজেক্ট।"
         },
         "icon": "Zap"
+      },
+      {
+        "id": "cv5",
+        "title": {
+          "en": "Comprehensive Digital Skills",
+          "bn": "পূর্ণাঙ্গ ডিজিটাল স্কিলস"
+        },
+        "desc": {
+          "en": "Master organic marketing, paid advertising, social media marketing, analytics and conversion optimization.",
+          "bn": "অর্গানিক মার্কেটিং, পেইড অ্যাডভার্টাইজিং, সোশ্যাল মিডিয়া, অ্যানালিটিক্স ও কনভার্সন অপ্টিমাইজেশনে দক্ষতা।"
+        },
+        "icon": "Search"
+      },
+      {
+        "id": "cv6",
+        "title": {
+          "en": "Career Development",
+          "bn": "ক্যারিয়ার ডেভেলপমেন্ট"
+        },
+        "desc": {
+          "en": "Prepare for corporate jobs, remote employment, international freelancing and digital entrepreneurship.",
+          "bn": "কর্পোরেট চাকরি, রিমোট জব, আন্তর্জাতিক ফ্রিল্যান্সিং এবং ডিজিটাল উদ্যোক্তা হওয়ার প্রস্তুতি।"
+        },
+        "icon": "Award"
+      },
+      {
+        "id": "cv7",
+        "title": {
+          "en": "Industry Tools & Technologies",
+          "bn": "ইন্ডাস্ট্রি টুলস ও টেকনোলজি"
+        },
+        "desc": {
+          "en": "Develop hands-on experience with professional marketing platforms, SEO tools, CRM systems and AI-powered applications.",
+          "bn": "প্রফেশনাল মার্কেটিং প্ল্যাটফর্ম, এসইও টুলস, সিআরএম সিস্টেম এবং এআই অ্যাপ্লিকেশনে ব্যবহারিক অভিজ্ঞতা।"
+        },
+        "icon": "Layers"
       }
     ],
     "learningOutcomes": [
       {
-        "en": "Create and scale profitable Meta (Facebook/Instagram) ad campaigns with high ROAS.",
-        "bn": "ফেসবুক ও ইনস্টাগ্রামে লাভজনক অ্যাড ক্যাম্পেইন তৈরি ও স্কেল করা।"
+        "en": "Social Media Marketing: Manage campaigns across Facebook, Instagram, LinkedIn, Pinterest and YouTube.",
+        "bn": "সোশ্যাল মিডিয়া মার্কেটিং: ফেসবুক, ইনস্টাগ্রাম, লিংকডইন, পিন্টারেস্ট ও ইউটিউবে ক্যাম্পেইন পরিচালনা।"
       },
       {
-        "en": "Execute On-Page, Off-Page, Technical and Local Google SEO strategies.",
-        "bn": "অন-পেজ, অফ-পেজ ও টেকনিক্যাল এসইও অডিট ও অপ্টিমাইজ করা।"
+        "en": "Website Development: Build professional WordPress websites and e-commerce platforms using CMS.",
+        "bn": "ওয়েবসাইট ডেভেলপমেন্ট: সিএমএস ব্যবহার করে প্রফেশনাল ওয়ার্ডপ্রেস ওয়েবসাইট ও ই-কমার্স প্ল্যাটফর্ম তৈরি।"
       },
       {
-        "en": "Run Google Search, Display, Video (YouTube) and Performance Max Ads.",
-        "bn": "গুগল সার্চ ও ইউটিউব ভিডিও অ্যাডস পরিচালনা করা।"
+        "en": "SEO Expertise: Perform keyword research, SEO audits and on-page/off-page optimization.",
+        "bn": "এসইও দক্ষতা: কিওয়ার্ড রিসার্চ, এসইও অডিট এবং অন-পেজ/অফ-পেজ অপ্টিমাইজেশন সম্পন্ন করা।"
       },
       {
-        "en": "Setup automated email marketing flows with Klaviyo and Mailchimp.",
-        "bn": "ইমেইল মার্কেটিং ও অটোমেটেড সেলস ফানেল তৈরি করা।"
+        "en": "Lead Generation: Execute B2B/B2C email marketing and client acquisition strategies.",
+        "bn": "লিড জেনারেশন: বিটুবি/বিটুসি ইমেইল মার্কেটিং এবং ক্লায়েন্ট অ্যাকুইজিশন স্ট্র্যাটেজি প্রয়োগ।"
       },
       {
-        "en": "Secure high-paying digital marketing clients on Upwork, Fiverr & LinkedIn.",
-        "bn": "আপওয়ার্ক, ফাইবার ও লিংকডইন থেকে ক্লায়েন্ট অ্যাকুইজিশন করা।"
+        "en": "Google Ads: Create, manage and optimize advertising campaigns with conversion tracking.",
+        "bn": "গুগল অ্যাডস: কনভার্সন ট্র্যাকিংসহ অ্যাডভার্টাইজিং ক্যাম্পেইন তৈরি, পরিচালনা ও অপ্টিমাইজ করা।"
+      },
+      {
+        "en": "AI Integration: Apply AI tools for content creation, research and marketing automation.",
+        "bn": "এআই ইন্টিগ্রেশন: কনটেন্ট তৈরি, রিসার্চ এবং মার্কেটিং অটোমেশনের জন্য এআই টুলসের প্রয়োগ।"
+      },
+      {
+        "en": "Freelancing: Build professional portfolios, optimize Fiverr/Upwork profiles and secure international projects.",
+        "bn": "ফ্রিল্যান্সিং: প্রফেশনাল পোর্টফোলিও তৈরি, ফাইবার/আপওয়ার্ক প্রোফাইল অপ্টিমাইজ ও আন্তর্জাতিক প্রজেক্ট অর্জন।"
       }
     ],
     "curriculum": [
       {
         "moduleNumber": 1,
         "title": {
-          "en": "Modern Search Engine Optimization (SEO) & Core Web Vitals",
-          "bn": "মডার্ন সার্চ ইঞ্জিন অপ্টিমাইজেশন (এসইও) ও কোর ওয়েব ভাইটালস"
+          "en": "MODULE 01: DIGITAL MARKETING & SOCIAL MEDIA MARKETING",
+          "bn": "মডিউল ০১: ডিজিটাল মার্কেটিং ও সোশ্যাল মিডিয়া মার্কেটিং"
         },
         "duration": {
-          "en": "Module 01",
-          "bn": "মডিউল ০১"
+          "en": "Classes 01–11",
+          "bn": "ক্লাস ০১–১১"
         },
-        "lessonsCount": 4,
+        "lessonsCount": 11,
         "topics": [
           {
-            "en": "Core search engine algorithms, ranking signals, crawl budgets and indexing foundations",
-            "bn": "সার্চ ইঞ্জিন অ্যালগরিদম, র‍্যাংকিং ফ্যাক্টর ও ইনডেক্সিং গাইডলাইন"
+            "en": "Introduction to Digital Marketing",
+            "bn": "ডিজিটাল মার্কেটিং পরিচিতি"
+          },
+          {
+            "en": "Career Opportunities and Market Scope",
+            "bn": "ক্যারিয়ারের সুযোগ ও বাজার পরিসর"
+          },
+          {
+            "en": "Traditional Marketing vs. Digital Marketing",
+            "bn": "ট্র্যাডিশনাল মার্কেটিং বনাম ডিজিটাল মার্কেটিং"
+          },
+          {
+            "en": "AI-Driven Marketing Trends",
+            "bn": "এআই-ড্রিভেন মার্কেটিং ট্রেন্ডস"
+          },
+          {
+            "en": "Facebook Page Creation",
+            "bn": "ফেসবুক পেজ তৈরি"
+          },
+          {
+            "en": "Facebook Marketplace",
+            "bn": "ফেসবুক মার্কেটপ্লেস"
+          },
+          {
+            "en": "Logo and Banner Design Using Canva",
+            "bn": "ক্যানভা দিয়ে লোগো ও ব্যানার ডিজাইন"
+          },
+          {
+            "en": "Page Customization",
+            "bn": "পেজ কাস্টমাইজেশন"
+          },
+          {
+            "en": "AI-Assisted Content Ideas",
+            "bn": "এআই-সহায়ক কনটেন্ট আইডিয়া"
+          },
+          {
+            "en": "Facebook Post Boosting",
+            "bn": "ফেসবুক পোস্ট বুস্টিং"
+          },
+          {
+            "en": "Advertising and Promotion",
+            "bn": "বিজ্ঞাপন ও প্রমোশন"
+          },
+          {
+            "en": "Meta Business Suite",
+            "bn": "মেটা বিজনেস স্যুট"
+          },
+          {
+            "en": "AI-Assisted Ad Copy Creation",
+            "bn": "এআই-সহায়ক অ্যাড কপি তৈরি"
+          },
+          {
+            "en": "Business Manager Setup",
+            "bn": "বিজনেস ম্যানেজার সেটআপ"
+          },
+          {
+            "en": "Ad Account Creation",
+            "bn": "অ্যাড অ্যাকাউন্ট তৈরি"
+          },
+          {
+            "en": "Domain Verification",
+            "bn": "ডোমেইন ভেরিফিকেশন"
+          },
+          {
+            "en": "Meta Pixel Setup",
+            "bn": "মেটা পিক্সেল সেটআপ"
+          },
+          {
+            "en": "Tracking Fundamentals",
+            "bn": "ট্র্যাকিং ফান্ডামেন্টালস"
+          },
+          {
+            "en": "Traffic and Awareness Campaigns",
+            "bn": "ট্র্যাফিক ও অ্যাওয়ারনেস ক্যাম্পেইন"
+          },
+          {
+            "en": "Ad Copy Creation",
+            "bn": "অ্যাড কপি তৈরি"
+          },
+          {
+            "en": "Campaign Setup",
+            "bn": "ক্যাম্পেইন সেটআপ"
+          },
+          {
+            "en": "Audience Research",
+            "bn": "অডিয়েন্স রিসার্চ"
+          },
+          {
+            "en": "AI-Powered Campaign Planning",
+            "bn": "এআই-পাওয়ার্ড ক্যাম্পেইন প্ল্যানিং"
+          },
+          {
+            "en": "Multiple Ad Setup",
+            "bn": "মাল্টিপল অ্যাড সেটআপ"
+          },
+          {
+            "en": "Sales Campaigns",
+            "bn": "সেলস ক্যাম্পেইন"
+          },
+          {
+            "en": "Custom and Lookalike Audiences",
+            "bn": "কাস্টম ও লুকঅ্যালাইক অডিয়েন্স"
+          },
+          {
+            "en": "Facebook Marketing Funnels",
+            "bn": "ফেসবুক মার্কেটিং ফানেল"
+          },
+          {
+            "en": "Campaign Optimization",
+            "bn": "ক্যাম্পেইন অপ্টিমাইজেশন"
+          },
+          {
+            "en": "Instagram Account Setup",
+            "bn": "ইনস্টাগ্রাম অ্যাকাউন্ট সেটআপ"
+          },
+          {
+            "en": "Hashtag Research",
+            "bn": "হ্যাশট্যাগ রিসার্চ"
+          },
+          {
+            "en": "Marketing Tools",
+            "bn": "মার্কেটিং টুলস"
+          },
+          {
+            "en": "Engagement Strategies",
+            "bn": "এনগেজমেন্ট স্ট্র্যাটেজি"
+          },
+          {
+            "en": "Practical Campaign Execution",
+            "bn": "প্র্যাকটিক্যাল ক্যাম্পেইন এক্সিকিউশন"
+          },
+          {
+            "en": "Influencer Research",
+            "bn": "ইনফ্লুয়েন্সার রিসার্চ"
+          },
+          {
+            "en": "Audience Analysis",
+            "bn": "অডিয়েন্স অ্যানালাইসিস"
+          },
+          {
+            "en": "Collaboration Strategies",
+            "bn": "কোলাবরেশন স্ট্র্যাটেজি"
+          },
+          {
+            "en": "AI-Assisted Influencer Discovery",
+            "bn": "এআই-সহায়ক ইনফ্লুয়েন্সার ডিসকভারি"
+          },
+          {
+            "en": "Account Setup and Management",
+            "bn": "অ্যাকাউন্ট সেটআপ ও ম্যানেজমেন্ট"
+          },
+          {
+            "en": "Hashtag Research",
+            "bn": "হ্যাশট্যাগ রিসার্চ"
+          },
+          {
+            "en": "Engagement Growth Strategies",
+            "bn": "এনগেজমেন্ট গ্রোথ স্ট্র্যাটেজি"
+          },
+          {
+            "en": "X Ads",
+            "bn": "এক্স অ্যাডস"
+          },
+          {
+            "en": "Business Account Setup",
+            "bn": "বিজনেস অ্যাকাউন্ট সেটআপ"
+          },
+          {
+            "en": "Traffic Generation",
+            "bn": "ট্র্যাফিক জেনারেশন"
+          },
+          {
+            "en": "Pinterest Analytics",
+            "bn": "পিন্টারেস্ট অ্যানালিটিক্স"
+          },
+          {
+            "en": "Pinterest Ads",
+            "bn": "পিন্টারেস্ট অ্যাডস"
+          },
+          {
+            "en": "Visual Content Optimization",
+            "bn": "ভিজ্যুয়াল কনটেন্ট অপ্টিমাইজেশন"
+          },
+          {
+            "en": "Profile Optimization",
+            "bn": "প্রোফাইল অপ্টিমাইজেশন"
+          },
+          {
+            "en": "Lead Generation",
+            "bn": "লিড জেনারেশন"
+          },
+          {
+            "en": "Company Page Setup",
+            "bn": "কোম্পানি পেজ সেটআপ"
+          },
+          {
+            "en": "Professional Networking",
+            "bn": "প্রফেশনাল নেটওয়ার্কিং"
+          },
+          {
+            "en": "Job Search Strategies",
+            "bn": "জব সার্চ স্ট্র্যাটেজি"
           }
         ]
       },
       {
         "moduleNumber": 2,
         "title": {
-          "en": "Comprehensive Technical & Manual Site Auditing",
-          "bn": "কমপ্রিহেনসিভ টেকনিক্যাল ও ম্যানুয়াল ওয়েবসাইট অডিট"
+          "en": "MODULE 02: LEAD GENERATION, EMAIL MARKETING & FREELANCING",
+          "bn": "মডিউল ০২: লিড জেনারেশন, ইমেইল মার্কেটিং ও ফ্রিল্যান্সিং"
         },
         "duration": {
-          "en": "Module 02",
-          "bn": "মডিউল ০২"
+          "en": "Classes 12–17",
+          "bn": "ক্লাস ১২–১৭"
         },
-        "lessonsCount": 4,
+        "lessonsCount": 6,
         "topics": [
           {
-            "en": "Screaming Frog, site speed analysis, broken links, robots.txt, sitemap and canonical fixes",
-            "bn": "স্ক্রিমিং ফ্রগ, সাইট স্পিড, ব্রোকেন লিংক ও টেকনিক্যাল অডিট"
+            "en": "Finding Potential Buyers",
+            "bn": "সম্ভাব্য বায়ার খুঁজে বের করা"
+          },
+          {
+            "en": "Hidden Marketing Techniques",
+            "bn": "হিডেন মার্কেটিং টেকনিক"
+          },
+          {
+            "en": "Client Acquisition Strategies",
+            "bn": "ক্লায়েন্ট অ্যাকুইজিশন স্ট্র্যাটেজি"
+          },
+          {
+            "en": "Lead Discovery Tools",
+            "bn": "লিড ডিসকভারি টুলস"
+          },
+          {
+            "en": "Targeted Lead Acquisition",
+            "bn": "টার্গেটেড লিড অ্যাকুইজিশন"
+          },
+          {
+            "en": "Advanced Search Queries",
+            "bn": "অ্যাডভান্সড সার্চ কোয়েরি"
+          },
+          {
+            "en": "CRM Tools",
+            "bn": "সিআরএম টুলস"
+          },
+          {
+            "en": "Manual Lead Research",
+            "bn": "ম্যানুয়াল লিড রিসার্চ"
+          },
+          {
+            "en": "AI-Assisted Prospect Research",
+            "bn": "এআই-সহায়ক প্রসপেক্ট রিসার্চ"
+          },
+          {
+            "en": "Niche Targeting",
+            "bn": "নিশ টার্গেটিং"
+          },
+          {
+            "en": "Email List Creation",
+            "bn": "ইমেইল লিস্ট তৈরি"
+          },
+          {
+            "en": "Email Marketing Tools",
+            "bn": "ইমেইল মার্কেটিং টুলস"
+          },
+          {
+            "en": "Campaign Strategies",
+            "bn": "ক্যাম্পেইন স্ট্র্যাটেজি"
+          },
+          {
+            "en": "AI-Assisted Email Writing",
+            "bn": "এআই-সহায়ক ইমেইল রাইটিং"
+          },
+          {
+            "en": "B2B Lead Generation",
+            "bn": "বিটুবি লিড জেনারেশন"
+          },
+          {
+            "en": "LinkedIn Sales Navigator",
+            "bn": "লিংকডইন সেলস নেভিগেটর"
+          },
+          {
+            "en": "Paid Data Research Tools",
+            "bn": "পেইড ডেটা রিসার্চ টুলস"
+          },
+          {
+            "en": "Prospect Targeting",
+            "bn": "প্রসপেক্ট টার্গেটিং"
+          },
+          {
+            "en": "Personalized Outreach",
+            "bn": "পার্সোনালাইজড আউটরিচ"
+          },
+          {
+            "en": "Marketplace Account Setup",
+            "bn": "মার্কেটপ্লেস অ্যাকাউন্ট সেটআপ"
+          },
+          {
+            "en": "IP and Account Security Considerations",
+            "bn": "আইপি ও অ্যাকাউন্ট সিকিউরিটি"
+          },
+          {
+            "en": "Project Creation",
+            "bn": "প্রজেক্ট তৈরি"
+          },
+          {
+            "en": "Service Marketing",
+            "bn": "সার্ভিস মার্কেটিং"
+          },
+          {
+            "en": "Buyer Engagement",
+            "bn": "বায়ার এনগেজমেন্ট"
+          },
+          {
+            "en": "Domain Analysis",
+            "bn": "ডোমেইন অ্যানালাইসিস"
+          },
+          {
+            "en": "Expired Domain Research",
+            "bn": "এক্সপায়ার্ড ডোমেইন রিসার্চ"
+          },
+          {
+            "en": "Live Projects",
+            "bn": "লাইভ প্রজেক্ট"
+          },
+          {
+            "en": "Practical Use of Free and Paid Tools",
+            "bn": "ফ্রি ও পেইড টুলসের ব্যবহারিক প্রয়োগ"
           }
         ]
       },
       {
         "moduleNumber": 3,
         "title": {
-          "en": "Amazon Affiliate Mastery & High-Yield Niche Sites",
-          "bn": "অ্যামাজন অ্যাফিলিয়েট মাস্টারি ও হাই-কনভার্টিং নিশ সাইট"
+          "en": "MODULE 03: CMS & WORDPRESS WEBSITE DEVELOPMENT",
+          "bn": "মডিউল ০৩: সিএমএস ও ওয়ার্ডপ্রেস ওয়েবসাইট ডেভেলপমেন্ট"
         },
         "duration": {
-          "en": "Module 03",
-          "bn": "মডিউল ০৩"
+          "en": "Classes 18–20",
+          "bn": "ক্লাস ১৮–২০"
         },
-        "lessonsCount": 4,
+        "lessonsCount": 3,
         "topics": [
           {
-            "en": "Niche selection, Amazon Associates approval, product reviews and affiliate conversions",
-            "bn": "নিশ সিলেকশন, অ্যামাজন অ্যাসোসিয়েট অ্যাকাউন্ট ও প্রোডাক্ট রিভিউ সাইট"
+            "en": "CMS Concepts",
+            "bn": "সিএমএস ধারণা"
+          },
+          {
+            "en": "Domain and Hosting",
+            "bn": "ডোমেইন ও হোস্টিং"
+          },
+          {
+            "en": "WordPress Installation",
+            "bn": "ওয়ার্ডপ্রেস ইনস্টলেশন"
+          },
+          {
+            "en": "Website Creation",
+            "bn": "ওয়েবসাইট তৈরি"
+          },
+          {
+            "en": "WordPress Dashboard Introduction",
+            "bn": "ওয়ার্ডপ্রেস ড্যাশবোর্ড পরিচিতি"
+          },
+          {
+            "en": "Website Customization",
+            "bn": "ওয়েবসাইট কাস্টমাইজেশন"
+          },
+          {
+            "en": "Themes and Plugins",
+            "bn": "থিম ও প্লাগইন"
+          },
+          {
+            "en": "Frontend vs. Backend Differences",
+            "bn": "ফ্রন্টএন্ড বনাম ব্যাকএন্ড পার্থক্য"
+          },
+          {
+            "en": "WooCommerce Setup",
+            "bn": "উকমার্স সেটআপ"
+          },
+          {
+            "en": "Product Uploads",
+            "bn": "প্রোডাক্ট আপলোড"
+          },
+          {
+            "en": "Online Store Customization",
+            "bn": "অনলাইন স্টোর কাস্টমাইজেশন"
+          },
+          {
+            "en": "Payment Integration",
+            "bn": "পেমেন্ট ইন্টিগ্রেশন"
           }
         ]
       },
       {
         "moduleNumber": 4,
         "title": {
-          "en": "Advanced On-Page Architecture & Authority Link Building",
-          "bn": "অ্যাডভান্সড অন-পেজ আর্কিটেকচার ও অথরিটি লিংক বিল্ডিং"
+          "en": "MODULE 04: SEARCH ENGINE OPTIMIZATION (SEO)",
+          "bn": "মডিউল ০৪: সার্চ ইঞ্জিন অপ্টিমাইজেশন (এসইও)"
         },
         "duration": {
-          "en": "Module 04",
-          "bn": "মডিউল ০৪"
+          "en": "Classes 21–27",
+          "bn": "ক্লাস ২১–২৭"
         },
-        "lessonsCount": 4,
+        "lessonsCount": 7,
         "topics": [
           {
-            "en": "Title tags, meta descriptions, internal linking, guest posting, backlinks & outreach",
-            "bn": "টাইটেল ট্যাগ, মেটা ডেসক্রিপশন, ব্যাকলিংক বিল্ডিং ও আউটরিচ"
+            "en": "SEO Overview",
+            "bn": "এসইও ওভারভিউ"
+          },
+          {
+            "en": "Website Auditing",
+            "bn": "ওয়েবসাইট অডিটিং"
+          },
+          {
+            "en": "Backlinks",
+            "bn": "ব্যাকলিংকস"
+          },
+          {
+            "en": "SEO Analysis",
+            "bn": "এসইও অ্যানালাইসিস"
+          },
+          {
+            "en": "Professional Auditing Tools",
+            "bn": "প্রফেশনাল অডিটিং টুলস"
+          },
+          {
+            "en": "Step-by-Step Keyword Research",
+            "bn": "ধাপে ধাপে কিওয়ার্ড রিসার্চ"
+          },
+          {
+            "en": "Profitable Keyword Identification",
+            "bn": "লাভজনক কিওয়ার্ড নির্বাচন"
+          },
+          {
+            "en": "Search Intent",
+            "bn": "সার্চ ইনটেন্ট"
+          },
+          {
+            "en": "Free and Paid Keyword Research Tools",
+            "bn": "ফ্রি ও পেইড কিওয়ার্ড রিসার্চ টুলস"
+          },
+          {
+            "en": "AI Content Creation",
+            "bn": "এআই কনটেন্ট তৈরি"
+          },
+          {
+            "en": "Keyword Optimization",
+            "bn": "কিওয়ার্ড অপ্টিমাইজেশন"
+          },
+          {
+            "en": "ChatGPT and Google Gemini",
+            "bn": "চ্যাটজিপিটি ও গুগল জেমিনি"
+          },
+          {
+            "en": "Content Planning",
+            "bn": "কনটেন্ট প্ল্যানিং"
+          },
+          {
+            "en": "Practical AI Writing Techniques",
+            "bn": "ব্যবহারিক এআই রাইটিং টেকনিক"
+          },
+          {
+            "en": "Title and Meta Tag Optimization",
+            "bn": "টাইটেল ও মেটা ট্যাগ অপ্টিমাইজেশন"
+          },
+          {
+            "en": "Heading Structure",
+            "bn": "হেডিং স্ট্রাকচার"
+          },
+          {
+            "en": "Internal and External Linking",
+            "bn": "ইন্টারনাল ও এক্সটারনাল লিংকিং"
+          },
+          {
+            "en": "Image Optimization",
+            "bn": "ইমেজ অপ্টিমাইজেশন"
+          },
+          {
+            "en": "Website Speed Optimization",
+            "bn": "ওয়েবসাইট স্পিড অপ্টিমাইজেশন"
+          },
+          {
+            "en": "Yoast SEO and Rank Math",
+            "bn": "ইয়োস্ট এসইও ও র‍্যাঙ্ক ম্যাথ"
+          },
+          {
+            "en": "Blog Commenting",
+            "bn": "ব্লগ কমেন্টিং"
+          },
+          {
+            "en": "Social Bookmarking",
+            "bn": "সোশ্যাল বুকমার্কিং"
+          },
+          {
+            "en": "Forum Posting",
+            "bn": "ফোরাম পোস্টিং"
+          },
+          {
+            "en": "Backlink Development",
+            "bn": "ব্যাকলিংক ডেভেলপমেন্ট"
+          },
+          {
+            "en": "Link-Building Strategies",
+            "bn": "লিংক-বিল্ডিং স্ট্র্যাটেজি"
+          },
+          {
+            "en": "Profile Backlinks",
+            "bn": "প্রোফাইল ব্যাকলিংকস"
+          },
+          {
+            "en": "Guest Posting",
+            "bn": "গেস্ট পোস্টিং"
+          },
+          {
+            "en": "Advanced Link-Building",
+            "bn": "অ্যাডভান্সড লিংক-বিল্ডিং"
+          },
+          {
+            "en": "Technical SEO Strategies",
+            "bn": "টেকনিক্যাল এসইও স্ট্র্যাটেজি"
+          },
+          {
+            "en": "Google 3-Pack",
+            "bn": "গুগল ৩-প্যাক"
+          },
+          {
+            "en": "Google Business Profile Optimization",
+            "bn": "গুগল বিজনেস প্রোফাইল অপ্টিমাইজেশন"
+          },
+          {
+            "en": "Local Citations",
+            "bn": "লোকাল সাইটেশন"
+          },
+          {
+            "en": "Technical SEO Fundamentals",
+            "bn": "টেকনিক্যাল এসইও ফান্ডামেন্টালস"
           }
         ]
       },
       {
         "moduleNumber": 5,
         "title": {
-          "en": "AI-Driven Keyword Intelligence & Competitor Gap Analysis",
-          "bn": "এআই-ড্রিভেন কিওয়ার্ড ইন্টেলিজেন্স ও কম্পিটিটর অ্যানালাইসিস"
+          "en": "MODULE 05: ADVANCED FREELANCING & GOOGLE ADS",
+          "bn": "মডিউল ০৫: অ্যাডভান্সড ফ্রিল্যান্সিং ও গুগল অ্যাডস"
         },
         "duration": {
-          "en": "Module 05",
-          "bn": "মডিউল ০৫"
+          "en": "Classes 28–32",
+          "bn": "ক্লাস ২৮–৩২"
         },
-        "lessonsCount": 4,
+        "lessonsCount": 5,
         "topics": [
           {
-            "en": "Using AI to uncover search intent, long-tail keywords, keyword clusters & competitor gaps",
-            "bn": "এআই দিয়ে লং-টেইল কিওয়ার্ড ও কম্পিটিটর গ্যাপ অ্যানালাইসিস"
+            "en": "Project Bidding",
+            "bn": "প্রজেক্ট বিডিং"
+          },
+          {
+            "en": "Service Marketing",
+            "bn": "সার্ভিস মার্কেটিং"
+          },
+          {
+            "en": "Marketplace Account Management",
+            "bn": "মার্কেটপ্লেস অ্যাকাউন্ট ম্যানেজমেন্ট"
+          },
+          {
+            "en": "Profile Optimization",
+            "bn": "প্রোফাইল অপ্টিমাইজেশন"
+          },
+          {
+            "en": "IP and Security Considerations",
+            "bn": "আইপি ও সিকিউরিটি বিবেচনা"
+          },
+          {
+            "en": "Google Ads Account Setup",
+            "bn": "গুগল অ্যাডস অ্যাকাউন্ট সেটআপ"
+          },
+          {
+            "en": "Keyword Research",
+            "bn": "কিওয়ার্ড রিসার্চ"
+          },
+          {
+            "en": "Campaign Structure",
+            "bn": "ক্যাম্পেইন স্ট্রাকচার"
+          },
+          {
+            "en": "Advertising Fundamentals",
+            "bn": "অ্যাডভার্টাইজিং ফান্ডামেন্টালস"
+          },
+          {
+            "en": "Search Campaign Setup",
+            "bn": "সার্চ ক্যাম্পেইন সেটআপ"
+          },
+          {
+            "en": "Sitelinks",
+            "bn": "সাইটলিংকস"
+          },
+          {
+            "en": "Headlines",
+            "bn": "হেডলাইনস"
+          },
+          {
+            "en": "Ad Copy Creation",
+            "bn": "অ্যাড কপি তৈরি"
+          },
+          {
+            "en": "Practical Campaign Management",
+            "bn": "প্র্যাকটিক্যাল ক্যাম্পেইন ম্যানেজমেন্ট"
+          },
+          {
+            "en": "Keyword Match Types",
+            "bn": "কিওয়ার্ড ম্যাচ টাইপস"
+          },
+          {
+            "en": "Display Advertising",
+            "bn": "ডিসপ্লে অ্যাডভার্টাইজিং"
+          },
+          {
+            "en": "Image Ad Creation",
+            "bn": "ইমেজ অ্যাড তৈরি"
+          },
+          {
+            "en": "Campaign Execution",
+            "bn": "ক্যাম্পেইন এক্সিকিউশন"
+          },
+          {
+            "en": "Discovery and Demand Gen Advertising",
+            "bn": "ডিসকভারি ও ডিমান্ড জেন অ্যাডভার্টাইজিং"
+          },
+          {
+            "en": "Conversion Tracking",
+            "bn": "কনভার্সন ট্র্যাকিং"
+          },
+          {
+            "en": "Carousel Ads",
+            "bn": "ক্যারোসেল অ্যাডস"
+          },
+          {
+            "en": "Live Campaign Projects",
+            "bn": "লাইভ ক্যাম্পেইন প্রজেক্ট"
           }
         ]
       },
       {
         "moduleNumber": 6,
         "title": {
-          "en": "Performance Social Marketing (Meta, LinkedIn, X & TikTok)",
-          "bn": "পারফরম্যান্স সোশ্যাল মার্কেটিং (মেটা, লিংকডইন ও এক্স)"
+          "en": "MODULE 06: YOUTUBE MARKETING & GOOGLE ANALYTICS TOOLS",
+          "bn": "মডিউল ০৬: ইউটিউব মার্কেটিং ও গুগল অ্যানালিটিক্স টুলস"
         },
         "duration": {
-          "en": "Module 06",
-          "bn": "মডিউল ০৬"
+          "en": "Classes 33–34",
+          "bn": "ক্লাস ৩৩–৩৪"
         },
-        "lessonsCount": 4,
+        "lessonsCount": 2,
         "topics": [
           {
-            "en": "Meta Business Suite, organic engagement, target audience segmentation & B2B LinkedIn growth",
-            "bn": "মেটা বিজনেস স্যুট, অডিয়েন্স টার্গেটিং ও সোশ্যাল ব্র্যান্ডিং"
+            "en": "YouTube Channel Setup",
+            "bn": "ইউটিউব চ্যানেল সেটআপ"
+          },
+          {
+            "en": "Video Uploading",
+            "bn": "ভিডিও আপলোডিং"
+          },
+          {
+            "en": "Video Marketing Strategies",
+            "bn": "ভিডিও মার্কেটিং স্ট্র্যাটেজি"
+          },
+          {
+            "en": "Paid Tools",
+            "bn": "পেইড টুলস"
+          },
+          {
+            "en": "YouTube Ads",
+            "bn": "ইউটিউব অ্যাডস"
+          },
+          {
+            "en": "Website Indexing",
+            "bn": "ওয়েবসাইট ইনডেক্সিং"
+          },
+          {
+            "en": "Site Performance",
+            "bn": "সাইট পারফরম্যান্স"
+          },
+          {
+            "en": "robots.txt",
+            "bn": "robots.txt"
+          },
+          {
+            "en": "Sitemap Submission",
+            "bn": "সাইটম্যাপ সাবমিশন"
+          },
+          {
+            "en": "Search Performance Monitoring",
+            "bn": "সার্চ পারফরম্যান্স মনিটরিং"
           }
         ]
       },
       {
         "moduleNumber": 7,
         "title": {
-          "en": "Google Growth Stack: GA4, Search Console & Local SEO",
-          "bn": "গুগল গ্রোথ স্ট্যাক: জিএ৪, সার্চ কনসোল ও লোকাল এসইও"
+          "en": "MODULE 07: PROFESSIONAL FREELANCING & FINAL ASSESSMENT",
+          "bn": "মডিউল ০৭: প্রফেশনাল ফ্রিল্যান্সিং ও চূড়ান্ত মূল্যায়ন"
         },
         "duration": {
-          "en": "Module 07",
-          "bn": "মডিউল ০৭"
+          "en": "Classes 35–36",
+          "bn": "ক্লাস ৩৫–৩৬"
         },
-        "lessonsCount": 4,
+        "lessonsCount": 2,
         "topics": [
           {
-            "en": "Google Analytics 4 (GA4), Search Console performance reports and Google Business Profile local SEO",
-            "bn": "গুগল অ্যানালিটিক্স ৪, সার্চ কনসোল ও লোকাল গুগল বিজনেস প্রোফাইল"
-          }
-        ]
-      },
-      {
-        "moduleNumber": 8,
-        "title": {
-          "en": "Smart Email Automation & Conversion Lifecycle Funnels",
-          "bn": "স্মার্ট ইমেইল অটোমেশন ও কনভার্সন ফানেল আর্কিটেকচার"
-        },
-        "duration": {
-          "en": "Module 08",
-          "bn": "মডিউল ০৮"
-        },
-        "lessonsCount": 4,
-        "topics": [
+            "en": "Marketplace Account Setup",
+            "bn": "মার্কেটপ্লেস অ্যাকাউন্ট সেটআপ"
+          },
           {
-            "en": "AI personalization, Mailchimp/Klaviyo automation flows, drip campaigns & lead magnets",
-            "bn": "এআই পারসোনালাইজেশন, ড্রিপ ক্যাম্পেইন ও ইমেইল অটোমেশন"
-          }
-        ]
-      },
-      {
-        "moduleNumber": 9,
-        "title": {
-          "en": "High-Intent Keyword Strategies for E-Commerce & SaaS",
-          "bn": "ই-কমার্স ও বি২বি এন্টারপ্রাইজের হাই-ইনটেন্ট কিওয়ার্ড স্ট্র্যাটেজি"
-        },
-        "duration": {
-          "en": "Module 09",
-          "bn": "মডিউল ০৯"
-        },
-        "lessonsCount": 4,
-        "topics": [
+            "en": "Project Bidding",
+            "bn": "প্রজেক্ট বিডিং"
+          },
           {
-            "en": "Commercial intent keywords, transactional terms, Semrush, Ahrefs & Google Keyword Planner",
-            "bn": "কমার্শিয়াল কিওয়ার্ড, সেমরাশ, আহরেফস ও গুগল কিওয়ার্ড প্ল্যানার"
-          }
-        ]
-      },
-      {
-        "moduleNumber": 10,
-        "title": {
-          "en": "WordPress Technical Setup & Schema Engine Integration",
-          "bn": "ওয়ার্ডপ্রেস টেকনিক্যাল সেটআপ ও স্কিমা ইঞ্জিন অপ্টিমাইজেশন"
-        },
-        "duration": {
-          "en": "Module 10",
-          "bn": "মডিউল ১০"
-        },
-        "lessonsCount": 4,
-        "topics": [
+            "en": "Project Marketing",
+            "bn": "প্রজেক্ট মার্কেটিং"
+          },
           {
-            "en": "RankMath SEO, Yoast SEO configuration, schema markup, site structure & speed optimization",
-            "bn": "র‍্যাঙ্কম্যাথ এসইও, স্কিমা মার্কআপ ও সাইট স্পিড অপ্টিমাইজেশন"
-          }
-        ]
-      },
-      {
-        "moduleNumber": 11,
-        "title": {
-          "en": "Content Strategy, Semantic Copywriting & Topic Clusters",
-          "bn": "কনটেন্ট স্ট্র্যাটেজি, সেম্যান্টিক কপিরাইটিং ও টপিক ক্লাস্টার"
-        },
-        "duration": {
-          "en": "Module 11",
-          "bn": "মডিউল ১১"
-        },
-        "lessonsCount": 4,
-        "topics": [
+            "en": "IP Management",
+            "bn": "আইপি ম্যানেজমেন্ট"
+          },
           {
-            "en": "Competitor backlink audit, content gap analysis, SEO copywriting & editorial guidelines",
-            "bn": "কম্পিটিটর ব্যাকলিংক অডিট, এসইও কপিরাইটিং ও কনটেন্ট স্ট্র্যাটেজি"
-          }
-        ]
-      },
-      {
-        "moduleNumber": 12,
-        "title": {
-          "en": "Enterprise AI Content Workflows (ChatGPT, Claude, Jasper)",
-          "bn": "এন্টারপ্রাইজ এআই কনটেন্ট ওয়ার্কফ্লো (চ্যাটজিপিটি, ক্লড, জ্যাসপার)"
-        },
-        "duration": {
-          "en": "Module 12",
-          "bn": "মডিউল ১২"
-        },
-        "lessonsCount": 4,
-        "topics": [
+            "en": "Client Communication",
+            "bn": "ক্লায়েন্ট কমিউনিকেশন"
+          },
           {
-            "en": "AI prompt engineering, long-form blog post generation, human editing & plagiarism checks",
-            "bn": "এআই প্রম্পট ইঞ্জিনিয়ারিং, এসইও আর্টিকেল তৈরি ও হিউম্যানাইজিং"
-          }
-        ]
-      },
-      {
-        "moduleNumber": 13,
-        "title": {
-          "en": "Freelance Agency Growth: High-Ticket Client Acquisition",
-          "bn": "ফ্রিল্যান্স এজেন্সি গ্রোথ ও হাই-ভ্যালু ক্লায়েন্ট একুইজিশন"
-        },
-        "duration": {
-          "en": "Module 13",
-          "bn": "মডিউল ১৩"
-        },
-        "lessonsCount": 4,
-        "topics": [
+            "en": "AI-Assisted Proposals",
+            "bn": "এআই-সহায়ক প্রপোজাল"
+          },
           {
-            "en": "Fiverr SEO gig ranking, Upwork proposal writing, client onboarding & payment withdrawals",
-            "bn": "ফাইবার গিগ অপ্টিমাইজেশন, আপওয়ার্ক বিডিং ও মার্কেটপ্লেস ক্যারিয়ার"
-          }
-        ]
-      },
-      {
-        "moduleNumber": 14,
-        "title": {
-          "en": "AI-Powered Paid Ads & Algorithmic ROAS Scaling",
-          "bn": "এআই-পাওয়ারড পেইড অ্যাডস ও আরওএএস স্কেলিং"
-        },
-        "duration": {
-          "en": "Module 14",
-          "bn": "মডিউল ১৪"
-        },
-        "lessonsCount": 4,
-        "topics": [
+            "en": "Open Q&A",
+            "bn": "ওপেন প্রশ্নোত্তর"
+          },
           {
-            "en": "Meta Pixel setup, conversion API, AI ad copy generation, ROAS scaling & A/B split testing",
-            "bn": "মেটা পিক্সেল, কনভার্সন এপিআই, আরওএএস অপ্টিমাইজেশন ও এবি টেস্ট"
-          }
-        ]
-      },
-      {
-        "moduleNumber": 15,
-        "title": {
-          "en": "Omnichannel Retention Marketing & Automated Drip Systems",
-          "bn": "ওমনিচ্যানেল রিটেনশন মার্কেটিং ও ড্রিপ ক্যাম্পেইন"
-        },
-        "duration": {
-          "en": "Module 15",
-          "bn": "মডিউল ১৫"
-        },
-        "lessonsCount": 4,
-        "topics": [
+            "en": "Live Troubleshooting",
+            "bn": "লাইভ ট্রাবলশুটিং"
+          },
           {
-            "en": "Lead generation funnels, newsletter design, email deliverability, spam score & analytics",
-            "bn": "লিড ম্যাগনেট ফানেল, নিউজলেটার ও ইমেইল ডেলিভারেবিলিটি অপ্টিমাইজেশন"
+            "en": "Course Recap",
+            "bn": "কোর্স রিক্যাপ"
+          },
+          {
+            "en": "Practical Examination",
+            "bn": "প্র্যাকটিক্যাল পরীক্ষা"
+          },
+          {
+            "en": "Final Project Submission",
+            "bn": "ফাইনাল প্রজেক্ট সাবমিশন"
+          },
+          {
+            "en": "Performance Evaluation",
+            "bn": "পারফরম্যান্স মূল্যায়ন"
           }
         ]
       }
     ],
     "includedItems": [
       {
-        "en": "Course Completion Certificate",
-        "bn": "কোর্স কমপ্লিশন সার্টিফিকেট"
+        "en": "Hands-On Advertising Campaigns (Facebook, Instagram, Google Ads & YouTube Ads)",
+        "bn": "হ্যান্ডস-অন অ্যাডভার্টাইজিং ক্যাম্পেইন (ফেসবুক, ইনস্টাগ্রাম, গুগল ও ইউটিউব অ্যাডস)"
       },
       {
-        "en": "Access to Premium SEO Tools (Semrush, Ahrefs, Moz)",
-        "bn": "প্রিমিয়াম এসইও টুলস অ্যাক্সেস"
+        "en": "Website & E-Commerce Projects (Live WordPress & WooCommerce Stores)",
+        "bn": "ওয়েবসাইট ও ই-কমার্স প্রজেক্ট (লাইভ ওয়ার্ডপ্রেস ও উকমার্স স্টোর)"
       },
       {
-        "en": "Live Ad Budget Practice on Real Campaigns",
-        "bn": "রিয়েল ক্যাম্পেইনে লাইভ অ্যাড বাজেট প্র্যাকটিস"
+        "en": "AI Content & SEO Tools (ChatGPT, Google Gemini, Yoast & Rank Math)",
+        "bn": "এআই কনটেন্ট ও এসইও টুলস (চ্যাটজিপিটি, গুগল জেমিনি, ইয়োস্ট ও র‍্যাঙ্ক ম্যাথ)"
       },
       {
-        "en": "1-on-1 Client Acquisition Mentorship",
-        "bn": "১-অন-১ ক্লায়েন্ট অ্যাকুইজিশন মেন্টরশিপ"
+        "en": "Freelancing & Remote Work (Fiverr, Upwork & Portfolio Development)",
+        "bn": "ফ্রিল্যান্সিং ও রিমোট ওয়ার্ক (ফাইবার, আপওয়ার্ক ও পোর্টফোলিও তৈরি)"
+      },
+      {
+        "en": "Project-Based Learning (Live Campaigns & Practical SEO Audits)",
+        "bn": "প্রজেক্ট-ভিত্তিক শিক্ষা (লাইভ ক্যাম্পেইন ও প্র্যাকটিক্যাল এসইও অডিট)"
+      },
+      {
+        "en": "Lifetime Learning Access (Recorded Sessions, Templates & Resources)",
+        "bn": "লাইফটাইম লার্নিং অ্যাক্সেস (রেকর্ডেড ক্লাস, টেমপ্লেট ও রিসোর্স)"
+      },
+      {
+        "en": "Career & Interview Support (CV, Mock Interviews & Client Proposals)",
+        "bn": "ক্যারিয়ার ও ইন্টারভিউ সাপোর্ট (সিভি, মক ইন্টারভিউ ও ক্লায়েন্ট প্রপোজাল)"
       }
     ],
     "reviews": [
@@ -1793,6 +2356,368 @@ module.exports = [
           "bn": "পিক্সেল ও সিএপিআই এর ক্লাসগুলো অসাধারণ ছিল। বর্তমানে ৩টি ই-কমার্সের অ্যাড চালাচ্ছি।"
         },
         "date": "2 Weeks Ago"
+      }
+    ],
+    "toolsUsed": [
+      {
+        "category": {
+          "en": "Social Media Platforms",
+          "bn": "সোশ্যাল মিডিয়া প্ল্যাটফর্ম"
+        },
+        "items": [
+          {
+            "en": "Facebook",
+            "bn": "ফেসবুক"
+          },
+          {
+            "en": "Instagram",
+            "bn": "ইনস্টাগ্রাম"
+          },
+          {
+            "en": "X (Twitter)",
+            "bn": "এক্স (টুইটার)"
+          },
+          {
+            "en": "LinkedIn",
+            "bn": "লিংকডইন"
+          },
+          {
+            "en": "Pinterest",
+            "bn": "পিন্টারেস্ট"
+          },
+          {
+            "en": "YouTube",
+            "bn": "ইউটিউব"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Design & Creative Tools",
+          "bn": "ডিজাইন ও ক্রিয়েটিভ টুলস"
+        },
+        "items": [
+          {
+            "en": "Canva",
+            "bn": "ক্যানভা"
+          },
+          {
+            "en": "AI-Powered Content Creation Tools",
+            "bn": "এআই-পাওয়ার্ড কনটেন্ট ক্রিয়েশন টুলস"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Website & E-Commerce",
+          "bn": "ওয়েবসাইট ও ই-কমার্স"
+        },
+        "items": [
+          {
+            "en": "WordPress",
+            "bn": "ওয়ার্ডপ্রেস"
+          },
+          {
+            "en": "WooCommerce",
+            "bn": "উকমার্স"
+          },
+          {
+            "en": "CMS Platforms",
+            "bn": "সিএমএস প্ল্যাটফর্ম"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "SEO & Analytics Tools",
+          "bn": "এসইও ও অ্যানালিটিক্স টুলস"
+        },
+        "items": [
+          {
+            "en": "Yoast SEO",
+            "bn": "ইয়োস্ট এসইও"
+          },
+          {
+            "en": "Rank Math",
+            "bn": "র‍্যাঙ্ক ম্যাথ"
+          },
+          {
+            "en": "Google Analytics",
+            "bn": "গুগল অ্যানালিটিক্স"
+          },
+          {
+            "en": "Google Search Console",
+            "bn": "গুগল সার্চ কনসোল"
+          },
+          {
+            "en": "Google Keyword Planner",
+            "bn": "গুগল কিওয়ার্ড প্ল্যানার"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Advertising Platforms",
+          "bn": "অ্যাডভার্টাইজিং প্ল্যাটফর্ম"
+        },
+        "items": [
+          {
+            "en": "Facebook Ads",
+            "bn": "ফেসবুক অ্যাডস"
+          },
+          {
+            "en": "Meta Business Suite",
+            "bn": "মেটা বিজনেস স্যুট"
+          },
+          {
+            "en": "Google Ads",
+            "bn": "গুগল অ্যাডস"
+          },
+          {
+            "en": "YouTube Ads",
+            "bn": "ইউটিউব অ্যাডস"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Freelancing & Client Acquisition",
+          "bn": "ফ্রিল্যান্সিং ও ক্লায়েন্ট অ্যাকুইজিশন"
+        },
+        "items": [
+          {
+            "en": "Upwork",
+            "bn": "আপওয়ার্ক"
+          },
+          {
+            "en": "Fiverr",
+            "bn": "ফাইবার"
+          },
+          {
+            "en": "LinkedIn Sales Navigator",
+            "bn": "লিংকডইন সেলস নেভিগেটর"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "AI & Marketing Automation",
+          "bn": "এআই ও মার্কেটিং অটোমেশন"
+        },
+        "items": [
+          {
+            "en": "ChatGPT",
+            "bn": "চ্যাটজিপিটি"
+          },
+          {
+            "en": "Google Gemini",
+            "bn": "গুগল জেমিনি"
+          },
+          {
+            "en": "AI-Powered Marketing and Productivity Tools",
+            "bn": "এআই-পাওয়ার্ড মার্কেটিং ও প্রোডাক্টিভিটি টুলস"
+          }
+        ]
+      }
+    ],
+    "whoCanEnroll": [
+      {
+        "category": {
+          "en": "Students & Beginners",
+          "bn": "শিক্ষার্থী ও নতুনদের জন্য"
+        },
+        "items": [
+          {
+            "en": "Learn digital marketing from scratch.",
+            "bn": "শূন্য থেকে ডিজিটাল মার্কেটিং শিখুন।"
+          },
+          {
+            "en": "Build a strong professional foundation.",
+            "bn": "শক্তিশালী প্রফেশনাল ভিত্তি গড়ে তুলুন।"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Freelancers",
+          "bn": "ফ্রিল্যান্সার"
+        },
+        "items": [
+          {
+            "en": "Generate income through international marketplaces.",
+            "bn": "আন্তর্জাতিক মার্কেটপ্লেসের মাধ্যমে আয় করুন।"
+          },
+          {
+            "en": "Work with independent clients and projects.",
+            "bn": "স্বতন্ত্র ক্লায়েন্ট ও প্রজেক্টে কাজ করুন।"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Business Owners & Entrepreneurs",
+          "bn": "ব্যবসায়ী ও উদ্যোক্তা"
+        },
+        "items": [
+          {
+            "en": "Promote businesses online.",
+            "bn": "অনলাইনে ব্যবসার প্রচার করুন।"
+          },
+          {
+            "en": "Improve lead generation and increase sales.",
+            "bn": "লিড জেনারেশন উন্নত করুন এবং বিক্রি বাড়ান।"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Job Seekers & Professionals",
+          "bn": "চাকরিপ্রার্থী ও প্রফেশনাল"
+        },
+        "items": [
+          {
+            "en": "Prepare for careers as Digital Marketers, SEO Specialists and Social Media Managers.",
+            "bn": "ডিজিটাল মার্কেটার, এসইও স্পেশালিস্ট ও সোশ্যাল মিডিয়া ম্যানেজার হিসেবে ক্যারিয়ারের প্রস্তুতি নিন।"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Tech Enthusiasts",
+          "bn": "প্রযুক্তিপ্রেমী"
+        },
+        "items": [
+          {
+            "en": "Develop practical skills in AI-assisted marketing, digital tools and campaign management.",
+            "bn": "এআই-সহায়ক মার্কেটিং, ডিজিটাল টুলস ও ক্যাম্পেইন ম্যানেজমেন্টে বাস্তব দক্ষতা অর্জন করুন।"
+          }
+        ]
+      }
+    ],
+    "careerOpportunities": [
+      {
+        "category": {
+          "en": "Digital Marketing Executive",
+          "bn": "ডিজিটাল মার্কেটিং এক্সিকিউটিভ"
+        },
+        "items": [
+          {
+            "en": "Corporate Organizations",
+            "bn": "কর্পোরেট প্রতিষ্ঠান"
+          },
+          {
+            "en": "Startups",
+            "bn": "স্টার্টআপস"
+          },
+          {
+            "en": "E-Commerce Businesses",
+            "bn": "ই-কমার্স ব্যবসা"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Social Media Manager",
+          "bn": "সোশ্যাল মিডিয়া ম্যানেজার"
+        },
+        "items": [
+          {
+            "en": "Businesses",
+            "bn": "ব্যবসা প্রতিষ্ঠান"
+          },
+          {
+            "en": "Digital Marketing Agencies",
+            "bn": "ডিজিটাল মার্কেটিং এজেন্সি"
+          },
+          {
+            "en": "Freelance Projects",
+            "bn": "ফ্রিল্যান্স প্রজেক্ট"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "SEO Specialist",
+          "bn": "এসইও স্পেশালিস্ট"
+        },
+        "items": [
+          {
+            "en": "Website Optimization",
+            "bn": "ওয়েবসাইট অপ্টিমাইজেশন"
+          },
+          {
+            "en": "SEO Agencies",
+            "bn": "এসইও এজেন্সি"
+          },
+          {
+            "en": "Online Businesses",
+            "bn": "অনলাইন ব্যবসা"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "PPC / Google Ads Specialist",
+          "bn": "পিপিসি / গুগল অ্যাডস স্পেশালিস্ট"
+        },
+        "items": [
+          {
+            "en": "Google Ads Campaigns",
+            "bn": "গুগল অ্যাডস ক্যাম্পেইন"
+          },
+          {
+            "en": "E-Commerce",
+            "bn": "ই-কমার্স"
+          },
+          {
+            "en": "Advertising Agencies",
+            "bn": "অ্যাডভার্টাইজিং এজেন্সি"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Content Creator / Strategist",
+          "bn": "কনটেন্ট ক্রিয়েটর / স্ট্র্যাটেজিস্ট"
+        },
+        "items": [
+          {
+            "en": "Blogs",
+            "bn": "ব্লগস"
+          },
+          {
+            "en": "YouTube",
+            "bn": "ইউটিউব"
+          },
+          {
+            "en": "Social Media",
+            "bn": "সোশ্যাল মিডিয়া"
+          },
+          {
+            "en": "AI-Powered Content Creation",
+            "bn": "এআই-পাওয়ার্ড কনটেন্ট ক্রিয়েশন"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Freelance Digital Marketer",
+          "bn": "ফ্রিল্যান্স ডিজিটাল মার্কেটার"
+        },
+        "items": [
+          {
+            "en": "Fiverr",
+            "bn": "ফাইবার"
+          },
+          {
+            "en": "Upwork",
+            "bn": "আপওয়ার্ক"
+          },
+          {
+            "en": "International Remote Clients",
+            "bn": "আন্তর্জাতিক রিমোট ক্লায়েন্ট"
+          }
+        ]
       }
     ]
   },
@@ -1840,7 +2765,6 @@ module.exports = [
       "bn": "১২ টি মডিউল"
     },
     "image": "/images/cpa-nexus-banner.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Imran Hossain",
       "designation": {
@@ -2221,7 +3145,6 @@ module.exports = [
       "bn": "১২ টি মডিউল"
     },
     "image": "/images/course thumbnail/video editing &motion graphics.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Sabbir Hossain",
       "designation": {
@@ -2602,7 +3525,6 @@ module.exports = [
       "bn": "১২ টি মডিউল"
     },
     "image": "/images/course thumbnail/flutter app.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Nazmul Haque",
       "designation": {
@@ -2983,7 +3905,6 @@ module.exports = [
       "bn": "৩০ টি ক্লাস"
     },
     "image": "/images/course thumbnail/python django and machine learning.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Dr. Asif Mahmud",
       "designation": {
@@ -3238,7 +4159,6 @@ module.exports = [
       "bn": "৮ টি মডিউল • ১৩৮ ঘণ্টা"
     },
     "image": "/images/course thumbnail/web development frontend.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "MD Shamim Rana",
       "designation": {
@@ -3547,7 +4467,6 @@ module.exports = [
       "bn": "৩৬ টি ক্লাস"
     },
     "image": "/images/course thumbnail/diploma in full stack.png",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "MD Shamim Rana",
       "designation": {
@@ -3954,7 +4873,6 @@ module.exports = [
       "bn": "১২ টি মডিউল"
     },
     "image": "/images/course thumbnail/comptia-a-plus.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. M. A. Wahid",
       "designation": {

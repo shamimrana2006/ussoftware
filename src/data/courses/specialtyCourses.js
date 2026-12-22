@@ -43,7 +43,6 @@ module.exports = [
       "bn": "৩৪ টি ক্লাস"
     },
     "image": "/images/course thumbnail/oracle dba.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Rezaul Karim",
       "designation": {
@@ -298,7 +297,6 @@ module.exports = [
       "bn": "৩৪ টি ক্লাস"
     },
     "image": "/images/course thumbnail/oracle apex.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Rezaul Karim",
       "designation": {
@@ -553,7 +551,6 @@ module.exports = [
       "bn": "১৪ টি ক্লাস"
     },
     "image": "/images/course thumbnail/data analysis with macro.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Mahfuz Ahmed",
       "designation": {
@@ -808,7 +805,6 @@ module.exports = [
       "bn": "২৬ টি ক্লাস"
     },
     "image": "/images/course thumbnail/ethical hacking.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Salman Farsi",
       "designation": {
@@ -1063,7 +1059,6 @@ module.exports = [
       "bn": "৩০ টি ক্লাস"
     },
     "image": "/images/course thumbnail/cyber security specialist.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Salman Farsi",
       "designation": {
@@ -1318,7 +1313,6 @@ module.exports = [
       "bn": "৩০ টি ক্লাস"
     },
     "image": "/images/course thumbnail/computer hacking forensic investigator.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Salman Farsi",
       "designation": {
@@ -1573,7 +1567,6 @@ module.exports = [
       "bn": "৩০ টি ক্লাস"
     },
     "image": "/images/course thumbnail/cissp.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Salman Farsi",
       "designation": {
@@ -1828,7 +1821,6 @@ module.exports = [
       "bn": "৮৪ টি ক্লাস"
     },
     "image": "/images/course thumbnail/diploma in multimedia.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Sabbir Hossain",
       "designation": {
@@ -2083,7 +2075,6 @@ module.exports = [
       "bn": "৮৪ টি ক্লাস"
     },
     "image": "/images/course thumbnail/diploma in web technology.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "MD Shamim Rana",
       "designation": {
@@ -2338,7 +2329,6 @@ module.exports = [
       "bn": "৮৪ টি ক্লাস"
     },
     "image": "/images/course thumbnail/diploma in networking.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. M. A. Wahid",
       "designation": {
@@ -2593,7 +2583,6 @@ module.exports = [
       "bn": "৩৬ টি ক্লাস"
     },
     "image": "/images/course thumbnail/japanese languase program.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Sensei Rashedul Islam",
       "designation": {
@@ -2848,7 +2837,6 @@ module.exports = [
       "bn": "৩৬ টি ক্লাস"
     },
     "image": "/images/course thumbnail/korean language program.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Seonsaengnim M. Alam",
       "designation": {
@@ -3103,7 +3091,6 @@ module.exports = [
       "bn": "৩৬ টি ক্লাস"
     },
     "image": "/images/course thumbnail/german language program.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Herr Tanvir Ahmed",
       "designation": {
@@ -3358,7 +3345,6 @@ module.exports = [
       "bn": "৩৬ টি ক্লাস"
     },
     "image": "/images/course thumbnail/ielts complete preparation.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Dr. Farzana Yasmin",
       "designation": {
@@ -3613,7 +3599,6 @@ module.exports = [
       "bn": "৩৬ টি ক্লাস"
     },
     "image": "/images/course thumbnail/spoken english.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Dr. Farzana Yasmin",
       "designation": {
@@ -3868,7 +3853,6 @@ module.exports = [
       "bn": "৩৬ টি ক্লাস"
     },
     "image": "/images/course thumbnail/Speak English Fluently.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Tahsina Akter",
       "designation": {
@@ -4123,7 +4107,6 @@ module.exports = [
       "bn": "৩৬ টি ক্লাস"
     },
     "image": "/images/course thumbnail/caregiver training program.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Dr. Salma Begum (MBBS, MPH)",
       "designation": {

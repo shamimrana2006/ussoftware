@@ -5,14 +5,13 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { useLanguage } from "@/context/LanguageContext";
-import { getCourseById, getVideoMeta, CourseDetail } from "@/data/coursesData";
-import { motion, AnimatePresence } from "framer-motion";
+import { getCourseById, CourseDetail } from "@/data/coursesData";
+import { motion } from "framer-motion";
 import {
   Star,
   Users,
   Globe2,
   CheckCircle2,
-  Play,
   ArrowRight,
   BookOpen,
   LayoutGrid,
@@ -21,8 +20,6 @@ import {
   ChevronDown,
   MessageCircle,
   Check,
-  ExternalLink,
-  X,
   User
 } from "lucide-react";
 
@@ -33,7 +30,29 @@ export default function CourseDetailsPage({ params }: { params: Promise<{ id: st
 
   const course: CourseDetail = getCourseById(id);
   const [activeTab, setActiveTab] = useState<"overview" | "curriculum" | "instructor">("overview");
-  const [isVideoModalOpen, setIsVideoModalOpen] = useState(false);
+  const [expandedModules, setExpandedModules] = useState<number[]>(() =>
+    course.curriculum.length > 0 ? [course.curriculum[0].moduleNumber] : []
+  );
+
+  const toggleModule = (moduleNumber: number) => {
+    setExpandedModules((prev) =>
+      prev.includes(moduleNumber)
+        ? prev.filter((n) => n !== moduleNumber)
+        : [...prev, moduleNumber]
+    );
+  };
+
+  const allExpanded =
+    course.curriculum.length > 0 &&
+    expandedModules.length === course.curriculum.length;
+
+  const toggleAllModules = () => {
+    if (allExpanded) {
+      setExpandedModules([]);
+    } else {
+      setExpandedModules(course.curriculum.map((m) => m.moduleNumber));
+    }
+  };
 
   return (
     <div className="min-h-screen bg-slate-50/50 flex flex-col font-sans text-slate-800">
@@ -266,54 +285,235 @@ export default function CourseDetailsPage({ params }: { params: Promise<{ id: st
                       ))}
                     </div>
                   </div>
+
+                  {/* Section: Software & Tools You'll Use */}
+                  {course.toolsUsed && course.toolsUsed.length > 0 && (
+                    <div className="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-8 shadow-2xs space-y-6">
+                      <div className="flex items-center space-x-3">
+                        <div className="w-1.5 h-6 bg-[#008744] rounded-full"></div>
+                        <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
+                          {isEn ? "Software & Tools You'll Use" : "যে সফটওয়্যার ও টুলসগুলো শিখবেন"}
+                        </h2>
+                      </div>
+
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        {course.toolsUsed.map((group, idx) => (
+                          <div
+                            key={idx}
+                            className="p-4 sm:p-5 rounded-2xl bg-slate-50/80 border border-slate-200/70 space-y-2.5"
+                          >
+                            <h3 className="text-sm sm:text-base font-bold text-slate-900">
+                              {group.category[isEn ? "en" : "bn"]}
+                            </h3>
+                            <ul className="space-y-1.5">
+                              {group.items.map((item, i) => (
+                                <li key={i} className="flex items-start gap-2 text-xs sm:text-sm text-slate-600">
+                                  <span className="w-1.5 h-1.5 rounded-full bg-[#008744] mt-1.5 flex-shrink-0" />
+                                  <span>{item[isEn ? "en" : "bn"]}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
+                  {/* Section: Who Can Enroll */}
+                  {course.whoCanEnroll && course.whoCanEnroll.length > 0 && (
+                    <div className="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-8 shadow-2xs space-y-6">
+                      <div className="flex items-center space-x-3">
+                        <div className="w-1.5 h-6 bg-[#DE1F26] rounded-full"></div>
+                        <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
+                          {isEn ? "Who Can Enroll?" : "কারা এই কোর্সটি করতে পারবেন?"}
+                        </h2>
+                      </div>
+
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        {course.whoCanEnroll.map((group, idx) => (
+                          <div
+                            key={idx}
+                            className="p-4 sm:p-5 rounded-2xl bg-slate-50/80 border border-slate-200/70 space-y-2.5"
+                          >
+                            <h3 className="text-sm sm:text-base font-bold text-slate-900">
+                              {group.category[isEn ? "en" : "bn"]}
+                            </h3>
+                            <ul className="space-y-1.5">
+                              {group.items.map((item, i) => (
+                                <li key={i} className="flex items-start gap-2 text-xs sm:text-sm text-slate-600">
+                                  <CheckCircle2 size={14} className="text-[#008744] mt-0.5 flex-shrink-0" />
+                                  <span>{item[isEn ? "en" : "bn"]}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
+                  {/* Section: Career Opportunities */}
+                  {course.careerOpportunities && course.careerOpportunities.length > 0 && (
+                    <div className="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-8 shadow-2xs space-y-6">
+                      <div className="flex items-center space-x-3">
+                        <div className="w-1.5 h-6 bg-[#008744] rounded-full"></div>
+                        <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
+                          {isEn ? "Career Opportunities" : "ক্যারিয়ারের সুযোগসমূহ"}
+                        </h2>
+                      </div>
+
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        {course.careerOpportunities.map((group, idx) => (
+                          <div
+                            key={idx}
+                            className="p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-slate-50 to-emerald-50/30 border border-slate-200/70 space-y-2.5"
+                          >
+                            <h3 className="text-sm sm:text-base font-bold text-slate-900">
+                              {group.category[isEn ? "en" : "bn"]}
+                            </h3>
+                            <ul className="space-y-1.5">
+                              {group.items.map((item, i) => (
+                                <li key={i} className="flex items-start gap-2 text-xs sm:text-sm text-slate-600">
+                                  <span className="w-1.5 h-1.5 rounded-full bg-[#008744] mt-1.5 flex-shrink-0" />
+                                  <span>{item[isEn ? "en" : "bn"]}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
                 </motion.div>
               )}
 
               {/* TAB CONTENT 2: CURRICULUM */}
-              {activeTab === "curriculum" && (
-                <motion.div
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  className="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-8 shadow-2xs space-y-6"
-                >
-                  <div className="flex items-center justify-between border-b border-slate-100 pb-4">
-                    <div>
-                      <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
-                        {isEn ? "Course Modules" : "কোর্স মডিউলসমূহ"}
-                      </h2>
-                      <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                        {course.curriculum.length} {isEn ? "Comprehensive Modules" : "টি বিস্তৃত মডিউল"} • {course.classesCount[isEn ? "en" : "bn"]}
-                      </p>
-                    </div>
-                  </div>
-
-                  <div className="grid grid-cols-1 gap-3">
-                    {course.curriculum.map((mod) => (
-                      <div
-                        key={mod.moduleNumber}
-                        className="group flex items-center justify-between p-4 sm:p-5 bg-slate-50/70 hover:bg-emerald-50/30 border border-slate-200/80 hover:border-emerald-200/80 rounded-2xl transition-all duration-200"
-                      >
-                        <div className="flex items-center space-x-3.5 sm:space-x-4 pr-3 min-w-0">
-                          <span className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#008744]/10 text-[#008744] text-xs sm:text-sm font-black flex items-center justify-center flex-shrink-0 group-hover:bg-[#008744] group-hover:text-white transition-colors duration-200 shadow-2xs">
-                            #{mod.moduleNumber}
-                          </span>
-                          <div className="min-w-0">
-                            <h3 className="font-bold text-slate-900 text-sm sm:text-base group-hover:text-[#008744] transition-colors">
-                              {mod.title[isEn ? "en" : "bn"]}
-                            </h3>
-                          </div>
-                        </div>
-
-                        <div className="flex-shrink-0">
-                          <span className="inline-flex items-center px-2.5 py-1 rounded-lg text-[11px] font-bold bg-white border border-slate-200/80 text-slate-600 group-hover:border-emerald-200 group-hover:text-[#008744] transition-colors shadow-2xs">
-                            {isEn ? `Module ${mod.moduleNumber}` : `মডিউল ${mod.moduleNumber}`}
-                          </span>
-                        </div>
+              {activeTab === "curriculum" && (() => {
+                const showSubList = course.slug === "digital-marketing-with-seo";
+                return (
+                  <motion.div
+                    initial={{ opacity: 0, y: 10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    className="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-8 shadow-2xs space-y-6"
+                  >
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+                      <div>
+                        <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
+                          {isEn ? "Course Modules" : "কোর্স মডিউলসমূহ"}
+                        </h2>
+                        <p className="text-xs sm:text-sm text-slate-500 mt-1">
+                          {course.curriculum.length} {isEn ? "Comprehensive Modules" : "টি বিস্তৃত মডিউল"} • {course.classesCount[isEn ? "en" : "bn"]}
+                        </p>
                       </div>
-                    ))}
-                  </div>
-                </motion.div>
-              )}
+
+                      {showSubList && (
+                        <button
+                          type="button"
+                          onClick={toggleAllModules}
+                          className="text-xs font-bold text-[#008744] hover:text-[#007038] bg-emerald-50 hover:bg-emerald-100/80 border border-emerald-200/80 px-3.5 py-2 rounded-xl transition-colors cursor-pointer"
+                        >
+                          {allExpanded
+                            ? (isEn ? "Collapse All" : "সব বন্ধ করুন")
+                            : (isEn ? "Expand All" : "সব খুলুন")}
+                        </button>
+                      )}
+                    </div>
+
+                    {showSubList ? (
+                      <div className="grid grid-cols-1 gap-4">
+                        {course.curriculum.map((mod) => {
+                          const isExpanded = expandedModules.includes(mod.moduleNumber);
+                          const hasTopics = mod.topics && mod.topics.length > 0;
+
+                          return (
+                            <div
+                              key={mod.moduleNumber}
+                              className="border border-slate-200/80 rounded-2xl overflow-hidden bg-white shadow-2xs transition-colors"
+                            >
+                              <button
+                                type="button"
+                                onClick={() => toggleModule(mod.moduleNumber)}
+                                className="w-full group flex items-center justify-between p-4 sm:p-5 bg-slate-50/80 hover:bg-emerald-50/40 text-left transition-colors cursor-pointer"
+                                aria-expanded={isExpanded}
+                              >
+                                <div className="flex items-center space-x-3.5 sm:space-x-4 pr-3 min-w-0">
+                                  <span
+                                    className={`w-9 h-9 sm:w-10 sm:h-10 rounded-xl text-xs sm:text-sm font-black flex items-center justify-center flex-shrink-0 transition-colors duration-200 shadow-2xs ${
+                                      isExpanded
+                                        ? "bg-[#008744] text-white"
+                                        : "bg-[#008744]/10 text-[#008744] group-hover:bg-[#008744] group-hover:text-white"
+                                    }`}
+                                  >
+                                    {String(mod.moduleNumber).padStart(2, "0")}
+                                  </span>
+                                  <div className="min-w-0">
+                                    <h3 className={`font-bold text-sm sm:text-base transition-colors ${isExpanded ? "text-[#008744]" : "text-slate-900 group-hover:text-[#008744]"}`}>
+                                      {mod.title[isEn ? "en" : "bn"]}
+                                    </h3>
+                                    <p className="text-[11px] sm:text-xs text-slate-500 mt-0.5 font-medium">
+                                      {mod.duration[isEn ? "en" : "bn"]}
+                                      {hasTopics ? ` • ${mod.topics.length} ${isEn ? "Topics" : "টি টপিক"}` : ""}
+                                    </p>
+                                  </div>
+                                </div>
+
+                                <ChevronDown
+                                  size={18}
+                                  className={`text-slate-400 flex-shrink-0 transition-transform duration-200 ${
+                                    isExpanded ? "rotate-180 text-[#008744]" : ""
+                                  }`}
+                                />
+                              </button>
+
+                              {isExpanded && hasTopics && (
+                                <div className="p-4 sm:p-5 bg-white border-t border-slate-100">
+                                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2.5">
+                                    {mod.topics.map((topic, tIdx) => (
+                                      <li
+                                        key={tIdx}
+                                        className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700 leading-relaxed"
+                                      >
+                                        <Check size={15} className="text-[#008744] mt-0.5 flex-shrink-0" />
+                                        <span>{topic[isEn ? "en" : "bn"]}</span>
+                                      </li>
+                                    ))}
+                                  </ul>
+                                </div>
+                              )}
+                            </div>
+                          );
+                        })}
+                      </div>
+                    ) : (
+                      <div className="grid grid-cols-1 gap-3">
+                        {course.curriculum.map((mod) => (
+                          <div
+                            key={mod.moduleNumber}
+                            className="group flex items-center justify-between p-4 sm:p-5 bg-slate-50/70 hover:bg-emerald-50/30 border border-slate-200/80 hover:border-emerald-200/80 rounded-2xl transition-all duration-200"
+                          >
+                            <div className="flex items-center space-x-3.5 sm:space-x-4 pr-3 min-w-0">
+                              <span className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#008744]/10 text-[#008744] text-xs sm:text-sm font-black flex items-center justify-center flex-shrink-0 group-hover:bg-[#008744] group-hover:text-white transition-colors duration-200 shadow-2xs">
+                                #{mod.moduleNumber}
+                              </span>
+                              <div className="min-w-0">
+                                <h3 className="font-bold text-slate-900 text-sm sm:text-base group-hover:text-[#008744] transition-colors">
+                                  {mod.title[isEn ? "en" : "bn"]}
+                                </h3>
+                              </div>
+                            </div>
+
+                            <div className="flex-shrink-0">
+                              <span className="inline-flex items-center px-2.5 py-1 rounded-lg text-[11px] font-bold bg-white border border-slate-200/80 text-slate-600 group-hover:border-emerald-200 group-hover:text-[#008744] transition-colors shadow-2xs">
+                                {isEn ? `Module ${mod.moduleNumber}` : `মডিউল ${mod.moduleNumber}`}
+                              </span>
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    )}
+                  </motion.div>
+                );
+              })()}
 
               {/* TAB CONTENT 3: INSTRUCTOR */}
               {activeTab === "instructor" && (
@@ -408,28 +608,13 @@ export default function CourseDetailsPage({ params }: { params: Promise<{ id: st
               
               <div className="bg-white rounded-3xl border border-slate-200/90 shadow-xl overflow-hidden">
                 
-                {/* Media Preview Thumbnail */}
+                {/* Media Banner Thumbnail */}
                 <div className="relative aspect-[16/9] bg-slate-900 overflow-hidden group">
                   <img
                     src={course.image}
                     alt={course.title[isEn ? "en" : "bn"]}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
-                  {course.videoUrl && (
-                    <>
-                      <div className="absolute inset-0 bg-slate-950/40 group-hover:bg-slate-950/30 transition-colors flex items-center justify-center">
-                        <button
-                          onClick={() => setIsVideoModalOpen(true)}
-                          className="w-14 h-14 rounded-full bg-white/90 text-[#008744] flex items-center justify-center shadow-2xl hover:scale-110 hover:bg-white transition-all cursor-pointer"
-                        >
-                          <Play size={24} className="ml-1 fill-[#008744]" />
-                        </button>
-                      </div>
-                      <span className="absolute bottom-3 left-3 bg-slate-900/80 backdrop-blur-md text-white text-[10px] font-bold px-2.5 py-1 rounded-md">
-                        {isEn ? "Preview Course" : "কোর্স প্রিভিউ"}
-                      </span>
-                    </>
-                  )}
                 </div>
 
                 {/* Price & CTA Section */}
@@ -489,102 +674,6 @@ export default function CourseDetailsPage({ params }: { params: Promise<{ id: st
         </div>
 
       </main>
-
-      {/* VIDEO PREVIEW MODAL */}
-      <AnimatePresence>
-        {isVideoModalOpen && (() => {
-          const videoMeta = getVideoMeta(course.videoUrl);
-          return (
-            <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/85 backdrop-blur-md">
-              <motion.div
-                initial={{ scale: 0.9, opacity: 0 }}
-                animate={{ scale: 1, opacity: 1 }}
-                exit={{ scale: 0.9, opacity: 0 }}
-                className="relative w-full max-w-4xl bg-slate-900 rounded-3xl overflow-hidden shadow-2xl border border-slate-800 flex flex-col"
-              >
-                {/* Modal Header */}
-                <div className="flex items-center justify-between px-5 py-4 bg-slate-900 border-b border-slate-800 text-white">
-                  <div className="flex items-center gap-2.5">
-                    <span className="w-2.5 h-2.5 rounded-full bg-[#DE1F26] animate-pulse"></span>
-                    <h3 className="text-sm sm:text-base font-bold truncate max-w-[280px] sm:max-w-md">
-                      {course.title[isEn ? "en" : "bn"]}
-                    </h3>
-                  </div>
-
-                  <div className="flex items-center gap-2">
-                    {videoMeta.directUrl && (
-                      <a
-                        href={videoMeta.directUrl}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-blue-600/20 hover:bg-blue-600/30 text-blue-400 border border-blue-500/30 text-xs font-semibold transition-colors"
-                      >
-                        <ExternalLink size={13} />
-                        <span>{videoMeta.isFacebook ? (isEn ? "Open in Facebook" : "ফেসবুকে দেখুন") : (isEn ? "Watch on YouTube" : "ভিডিও লিংক")}</span>
-                      </a>
-                    )}
-                    <button
-                      onClick={() => setIsVideoModalOpen(false)}
-                      className="w-8 h-8 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white flex items-center justify-center transition-colors cursor-pointer"
-                      aria-label="Close modal"
-                    >
-                      <X size={18} />
-                    </button>
-                  </div>
-                </div>
-
-                {/* Video Player Container */}
-                <div className="relative aspect-video w-full bg-black flex items-center justify-center">
-                  <iframe
-                    src={videoMeta.embedUrl}
-                    title={course.title.en}
-                    className="w-full h-full border-0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    allowFullScreen
-                  />
-                </div>
-
-                {/* Modal Footer */}
-                <div className="px-6 py-4 bg-slate-950 flex flex-wrap items-center justify-between gap-4 border-t border-slate-800">
-                  <div className="flex items-center gap-3">
-                    <div>
-                      <span className="text-[11px] text-slate-400 block font-medium">
-                        {isEn ? "Course Tuition:" : "কোর্স ফি:"}
-                      </span>
-                      <span className="text-lg font-black text-emerald-400">
-                        {course.fee}
-                      </span>
-                    </div>
-                  </div>
-
-                  <div className="flex items-center gap-2.5">
-                    {videoMeta.directUrl && (
-                      <a
-                        href={videoMeta.directUrl}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold transition-all flex items-center gap-1.5"
-                      >
-                        <ExternalLink size={14} />
-                        <span>{videoMeta.isFacebook ? (isEn ? "Watch on Facebook" : "ফেসবুক ভিডিও") : (isEn ? "Direct Link" : "ভিডিও লিংক")}</span>
-                      </a>
-                    )}
-                    <a
-                      href={`https://wa.me/8801995852964?text=Hello%2C%20I%20want%20to%20enroll%20in%20${encodeURIComponent(course.title[isEn ? "en" : "bn"])}`}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="bg-[#008744] hover:bg-[#007038] text-white font-bold text-xs px-5 py-2.5 rounded-xl transition-all flex items-center gap-1.5 shadow-lg shadow-emerald-900/30"
-                    >
-                      <MessageCircle size={14} />
-                      <span>{isEn ? "Enroll via WhatsApp" : "ভর্তি নিশ্চিত করুন"}</span>
-                    </a>
-                  </div>
-                </div>
-              </motion.div>
-            </div>
-          );
-        })()}
-      </AnimatePresence>
 
       <Footer />
     </div>

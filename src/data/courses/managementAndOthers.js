@@ -43,7 +43,6 @@ module.exports = [
       "bn": "২০ টি ক্লাস"
     },
     "image": "/images/course thumbnail/prince project management.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Zahid Hasan (PMP, PRINCE2)",
       "designation": {
@@ -298,7 +297,6 @@ module.exports = [
       "bn": "১০ টি ক্লাস"
     },
     "image": "/images/course thumbnail/pmp project management professional.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Zahid Hasan (PMP, PRINCE2)",
       "designation": {
@@ -553,7 +551,6 @@ module.exports = [
       "bn": "১৪ টি ক্লাস"
     },
     "image": "/images/course thumbnail/cisa.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Salman Farsi (CISA, CISSP)",
       "designation": {
@@ -808,7 +805,6 @@ module.exports = [
       "bn": "১০ টি ক্লাস"
     },
     "image": "/images/course thumbnail/itil 4 foundation service management.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Zahid Hasan (ITIL Managing Professional)",
       "designation": {
@@ -1063,7 +1059,6 @@ module.exports = [
       "bn": "১৪ টি ক্লাস"
     },
     "image": "/images/course thumbnail/product managment.png",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Zahid Hasan (PMP)",
       "designation": {
@@ -1318,7 +1313,6 @@ module.exports = [
       "bn": "২৬ টি ক্লাস"
     },
     "image": "/images/course thumbnail/microsoft office specialist.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Mahfuz Ahmed",
       "designation": {
@@ -1573,7 +1567,6 @@ module.exports = [
       "bn": "৪০ টি ক্লাস"
     },
     "image": "/images/course thumbnail/diploma in ai and data science.png",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Dr. Asif Mahmud",
       "designation": {
@@ -1828,7 +1821,6 @@ module.exports = [
       "bn": "১৪ টি ক্লাস"
     },
     "image": "/images/course thumbnail/spss statistical data analysis.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Dr. Farzana Yasmin",
       "designation": {
@@ -2083,7 +2075,6 @@ module.exports = [
       "bn": "৩০ টি ক্লাস"
     },
     "image": "/images/course thumbnail/Generative ai and prompt eng.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Dr. Asif Mahmud",
       "designation": {
@@ -2338,7 +2329,6 @@ module.exports = [
       "bn": "১২ টি ক্লাস"
     },
     "image": "/images/course thumbnail/advance excel for business analytics.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Mahfuz Ahmed",
       "designation": {
@@ -2593,7 +2583,6 @@ module.exports = [
       "bn": "২০ টি ক্লাস"
     },
     "image": "/images/course thumbnail/amazon kdp.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Tariqul Islam",
       "designation": {
@@ -2848,7 +2837,6 @@ module.exports = [
       "bn": "৪০ টি ক্লাস"
     },
     "image": "/images/course thumbnail/sap enterprise fico abap sd mm.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Rezaul Karim (SAP Consultant)",
       "designation": {

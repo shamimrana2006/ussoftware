@@ -21,12 +21,24 @@ allCourses.forEach((c, idx) => {
 console.log(`Total courses to write: ${allCourses.length}`);
 
 // Header with interface definitions
-const header = `export interface CurriculumModule {
+const header = `export interface CurriculumClass {
+  classNumber: number;
+  title: { en: string; bn: string };
+  topics: { en: string; bn: string }[];
+}
+
+export interface CurriculumModule {
   moduleNumber: number;
   title: { en: string; bn: string };
   duration: { en: string; bn: string };
   lessonsCount: number;
   topics: { en: string; bn: string }[];
+  classes?: CurriculumClass[];
+}
+
+export interface CategorizedList {
+  category: { en: string; bn: string };
+  items: { en: string; bn: string }[];
 }
 
 export interface CoreValue {
@@ -66,7 +78,7 @@ export interface CourseDetail {
   duration: { en: string; bn: string };
   classesCount: { en: string; bn: string };
   image: string;
-  videoUrl: string;
+  videoUrl?: string;
   whatsappLink?: string;
   instructor: {
     name: string;
@@ -82,6 +94,9 @@ export interface CourseDetail {
   learningOutcomes: { en: string; bn: string }[];
   curriculum: CurriculumModule[];
   includedItems: { en: string; bn: string }[];
+  toolsUsed?: CategorizedList[];
+  whoCanEnroll?: CategorizedList[];
+  careerOpportunities?: CategorizedList[];
   reviews: Review[];
 }
 

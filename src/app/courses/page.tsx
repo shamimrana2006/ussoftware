@@ -59,7 +59,6 @@ export interface FormattedCourse {
   bgGradient: string;
   illustration: string;
   image: string;
-  videoUrl?: string;
   whatsappLink: string;
   desc: string;
 }
@@ -231,7 +230,6 @@ function CoursesContent() {
                       ? "💼"
                       : "🌐",
         image: course.image,
-        videoUrl: course.videoUrl,
         whatsappLink:
           course.whatsappLink ||
           `https://wa.me/8801995852964?text=${encodeURIComponent(`আমি "${course.title.en}" কোর্সটি করতে চাই।`)}`,

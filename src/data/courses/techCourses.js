@@ -43,7 +43,6 @@ module.exports = [
       "bn": "৩৬ টি ক্লাস"
     },
     "image": "/images/course thumbnail/certified shopify specialist.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Sajjad Hossain",
       "designation": {
@@ -298,7 +297,6 @@ module.exports = [
       "bn": "৪০ টি ক্লাস"
     },
     "image": "/images/course thumbnail/php-laravel.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Monirul Islam",
       "designation": {
@@ -557,7 +555,6 @@ module.exports = [
       "bn": "১২ টি মডিউল"
     },
     "image": "/images/course thumbnail/cisco certified network associate.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. M. A. Wahid",
       "designation": {
@@ -938,7 +935,6 @@ module.exports = [
       "bn": "৪০ টি ক্লাস"
     },
     "image": "/images/course thumbnail/cisco certified network professional.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. M. A. Wahid",
       "designation": {
@@ -1193,7 +1189,6 @@ module.exports = [
       "bn": "৩০ টি ক্লাস"
     },
     "image": "/images/course thumbnail/red hat lynux.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Monjurul Karim",
       "designation": {
@@ -1448,7 +1443,6 @@ module.exports = [
       "bn": "৩০ টি ক্লাস"
     },
     "image": "/images/course thumbnail/microsoft azure cloud.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Towhidul Alam",
       "designation": {
@@ -1703,7 +1697,6 @@ module.exports = [
       "bn": "২০ টি ক্লাস"
     },
     "image": "/images/course thumbnail/amazon web services.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Towhidul Alam",
       "designation": {
@@ -1958,7 +1951,6 @@ module.exports = [
       "bn": "২৬ টি ক্লাস"
     },
     "image": "/images/course thumbnail/swift ios app development.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Zahidul Islam",
       "designation": {
@@ -2213,7 +2205,6 @@ module.exports = [
       "bn": "৩৬ টি ক্লাস"
     },
     "image": "/images/course thumbnail/asp.net mvc core.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Masud Rana",
       "designation": {
@@ -2468,7 +2459,6 @@ module.exports = [
       "bn": "১৪ টি ক্লাস"
     },
     "image": "/images/course thumbnail/c-cpp programming.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Dr. Asif Mahmud",
       "designation": {
@@ -2723,7 +2713,6 @@ module.exports = [
       "bn": "১৬ টি ক্লাস"
     },
     "image": "/images/course thumbnail/c-sharp programming.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Masud Rana",
       "designation": {
@@ -2978,7 +2967,6 @@ module.exports = [
       "bn": "২৬ টি ক্লাস"
     },
     "image": "/images/course thumbnail/java se programming.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Zahidul Islam",
       "designation": {
@@ -3241,7 +3229,6 @@ module.exports = [
       "bn": "২০ টি ক্লাস"
     },
     "image": "/images/course thumbnail/programming for kids.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Tahsina Akter",
       "designation": {
@@ -3496,7 +3483,6 @@ module.exports = [
       "bn": "৮ টি মডিউল • ৩৬ টি ক্লাস"
     },
     "image": "/images/course thumbnail/mern backend.jpg",
-    "videoUrl": "https://www.facebook.com/reel/1931942940836268/",
     "instructor": {
       "name": "Engr. Tanvir Ahmed",
       "designation": {
