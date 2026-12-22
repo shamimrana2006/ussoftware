@@ -29,15 +29,21 @@
 import { resolve } from "node:path";
 import type { NextConfig } from "next";
 
+const isVercel = Boolean(process.env.VERCEL);
+
 const nextConfig: NextConfig = {
-  distDir: "build-test",
+  distDir: isVercel ? ".next" : "build-test",
   experimental: {
     cpus: 2,
     webpackMemoryOptimizations: true,
   },
-  turbopack: {
-    root: resolve(process.cwd(), ".."),
-  },
+  ...(isVercel
+    ? {}
+    : {
+        turbopack: {
+          root: resolve(process.cwd(), ".."),
+        },
+      }),
 };
 
 export default nextConfig;
