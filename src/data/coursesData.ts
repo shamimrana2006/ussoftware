@@ -82,12 +82,12 @@ export const coursesData: CourseDetail[] = [
     "id": "1",
     "slug": "advanced-graphic-design-with-freelancing",
     "title": {
-      "en": "Advanced Graphic Design with Freelancing",
-      "bn": "অ্যাডভান্সড গ্রাফিক ডিজাইন উইথ ফ্রিল্যান্সিং"
+      "en": "AI-Integrated Graphic Design & Freelancing",
+      "bn": "এআই-ইন্টিগ্রেটেড গ্রাফিক ডিজাইন ও ফ্রিল্যান্সিং"
     },
     "subtitle": {
-      "en": "Master Photoshop, Illustrator, AI generative tools, branding, packaging & international freelancing marketplaces",
-      "bn": "ফটোশপ, ইলাস্ট্রেটর, এআই টুলস, ব্র্যান্ড আইডেন্টিটি, প্যাকেজিং ও মার্কেটপ্লেস ক্যারিয়ার"
+      "en": "36 Classes • Weekly 3 Days • Beginner → Intermediate → Advanced | Adobe Creative Suite, AI-Powered Design & Global Freelancing",
+      "bn": "৩৬টি ক্লাস • সপ্তাহে ৩ দিন • বিগিনার থেকে অ্যাডভান্সড | অ্যাডোবি ক্রিয়েটিভ স্যুট, এআই-পাওয়ার্ড ডিজাইন ও গ্লোবাল ফ্রিল্যান্সিং"
     },
     "category": "creative",
     "categoryLabel": {
@@ -114,12 +114,12 @@ export const coursesData: CourseDetail[] = [
     "rawFee": 17000,
     "originalFee": "25,000৳",
     "duration": {
-      "en": "90 hrs. (3 Months)",
-      "bn": "৯০ ঘণ্টা (৩ মাস)"
+      "en": "36 Classes (Weekly 3 Days)",
+      "bn": "৩৬টি ক্লাস (সপ্তাহে ৩ দিন)"
     },
     "classesCount": {
-      "en": "15 Modules",
-      "bn": "১৫ টি মডিউল"
+      "en": "25 Modules • 120 Sessions",
+      "bn": "২৫টি মডিউল • ১২০টি সেশন"
     },
     "image": "/images/course thumbnail/graphic design.jpg",
     "instructor": {
@@ -137,12 +137,12 @@ export const coursesData: CourseDetail[] = [
       "verified": true
     },
     "overview": {
-      "en": "A complete professional graphic design mastery program. Learn Adobe Photoshop, advanced image manipulation, blend techniques, hair masking & action work, AI tools, Adobe Illustrator, vector logo design, t-shirt design, product packaging, Behance portfolio curation, communicative English and freelancing skills.",
-      "bn": "একটি পূর্ণাঙ্গ প্রফেশনাল গ্রাফিক ডিজাইন কোর্স। এতে ফটোশপ, ইমেজ ম্যানিপুলেশন, ব্লেন্ড টেকনিক, হেয়ার মাস্কিং, এআই ডিজাইন, ইলাস্ট্রেটর, লোগো ডিজাইন, টি-শার্ট ডিজাইন, প্যাকেজিং, বেহ্যান্স পোর্টফোলিও এবং ফ্রিল্যান্সিং মার্কেটপ্লেস শেখানো হয়।"
+      "en": "To develop industry ready graphic designers with professional expertise in Adobe Creative Suite, AI-powered design technologies and global freelancing.",
+      "bn": "অ্যাডোবি ক্রিয়েটিভ স্যুট, এআই-পাওয়ার্ড ডিজাইন প্রযুক্তি এবং গ্লোবাল ফ্রিল্যান্সিংয়ে পেশাদার দক্ষতাসম্পন্ন ইন্ডাস্ট্রি-রেডি গ্রাফিক ডিজাইনার তৈরি করা।"
     },
     "fullDescription": {
-      "en": "This 90-hour hands-on graphic design course covers Adobe Photoshop and Adobe Illustrator from fundamental principles to cutting-edge AI-assisted workflows. You will design commercial brand identities, product packaging, t-shirts, social media campaigns and build a world-class Behance portfolio to earn from Fiverr, Upwork and local agencies.",
-      "bn": "৯০ ঘণ্টার এই বাস্তবভিত্তিক কোর্সে আপনি ফটোশপ ও ইলাস্ট্রেটরের অ্যাডভান্সড টুলস, এআই টেকনোলজি, লোগো ও ব্র্যান্ডিং, টি-শার্ট ডিজাইন, প্রোডাক্ট প্যাকেজিং এবং আন্তর্জাতিক মার্কেটপ্লেসে কাজ পাওয়ার যাবতীয় স্কিল শিখবেন।"
+      "en": "Course Goal: To develop industry ready graphic designers with professional expertise in Adobe Creative Suite, AI-powered design technologies and global freelancing. Duration: 36 Classes (Weekly 3 Days). Level: Beginner → Intermediate → Advanced. Covering Adobe Illustrator CC, Adobe Photoshop, logo & brand identity design, print & stationery, T-shirt design, photo retouching & manipulation, AI-assisted creative workflows and freelancing marketplace mastery.",
+      "bn": "কোর্সের লক্ষ্য: অ্যাডোবি ক্রিয়েটিভ স্যুট, এআই-পাওয়ার্ড ডিজাইন প্রযুক্তি এবং গ্লোবাল ফ্রিল্যান্সিংয়ে পেশাদার দক্ষতাসম্পন্ন ইন্ডাস্ট্রি-রেডি গ্রাফিক ডিজাইনার তৈরি করা। মেয়াদ: ৩৬টি ক্লাস (সপ্তাহে ৩ দিন)। লেভেল: বিগিনার → ইন্টারমিডিয়েট → অ্যাডভান্সড। এতে অ্যাডোবি ইলাস্ট্রেটর সিসি, ফটোশপ, লোগো ও ব্র্যান্ড আইডেন্টিটি, প্রিন্ট ও স্টেশনারি, টি-শার্ট ডিজাইন, ফটো রিটাচিং ও ম্যানিপুলেশন, এআই-সহায়ক ক্রিয়েটিভ ওয়ার্কফ্লো এবং ফ্রিল্যান্সিং মার্কেটপ্লেস মাস্টারি অন্তর্ভুক্ত।"
     },
     "coreValues": [
       {
@@ -208,270 +208,830 @@ export const coursesData: CourseDetail[] = [
       {
         "moduleNumber": 1,
         "title": {
-          "en": "Visual Foundations: Color Theory, Typography & Composition",
-          "bn": "ভিজ্যুয়াল ফাউন্ডেশন: কালার থিওরি, টাইপোগ্রাফি ও কম্পোজিশন"
+          "en": "Introduction & Getting Started with Adobe Illustrator CC",
+          "bn": "অ্যাডোবি ইলাস্ট্রেটর সিসি পরিচিতি ও শুরু"
         },
         "duration": {
-          "en": "Module 01",
-          "bn": "মডিউল ০১"
+          "en": "6 Sessions",
+          "bn": "৬টি সেশন"
         },
-        "lessonsCount": 4,
+        "lessonsCount": 6,
         "topics": [
           {
-            "en": "Fundamentals of color harmony, typography hierarchies and visual balance composition",
-            "bn": "কালার থিওরি, টাইপোগ্রাফি ও ভিজ্যুয়াল ব্যালেন্স কম্পোজিশন"
+            "en": "Illustrator overview",
+            "bn": "ইলাস্ট্রেটর ওভারভিউ"
+          },
+          {
+            "en": "Interface",
+            "bn": "ইন্টারফেস"
+          },
+          {
+            "en": "Toolbars",
+            "bn": "টুলবার"
+          },
+          {
+            "en": "Panels",
+            "bn": "প্যানেল"
+          },
+          {
+            "en": "Menus",
+            "bn": "মেনু"
+          },
+          {
+            "en": "Workspace customization and AI-assisted design workflow introduction",
+            "bn": "ওয়ার্কস্পেস কাস্টমাইজেশন ও এআই-সহায়ক ডিজাইন ওয়ার্কফ্লো পরিচিতি"
           }
         ]
       },
       {
         "moduleNumber": 2,
         "title": {
-          "en": "Commercial Photo Retouching & Editing in Photoshop",
-          "bn": "কমার্শিয়াল ফটো রিটাচিং ও অ্যাডভান্সড ফটোশপ এডিটিং"
+          "en": "Artboards & Basic Shape Tools",
+          "bn": "আর্টবোর্ড ও বেসিক শেপ টুলস"
         },
         "duration": {
-          "en": "Module 02",
-          "bn": "মডিউল ০২"
+          "en": "7 Sessions",
+          "bn": "৭টি সেশন"
         },
-        "lessonsCount": 4,
+        "lessonsCount": 7,
         "topics": [
           {
-            "en": "Advanced skin retouching, color grading, clipping path and hair masking techniques",
-            "bn": "স্কিন রিটাচিং, কালার গ্রেডিং, ক্লিপিং পাথ ও হেয়ার মাস্কিং"
+            "en": "Editing artboards",
+            "bn": "আর্টবোর্ড এডিটিং"
+          },
+          {
+            "en": "Shapes: Circle",
+            "bn": "শেপস: সার্কেল (বৃত্ত)"
+          },
+          {
+            "en": "Shapes: Rectangle",
+            "bn": "শেপস: রেকট্যাংগেল (আয়তক্ষেত্র)"
+          },
+          {
+            "en": "Shapes: Star",
+            "bn": "শেপস: স্টার (তারা)"
+          },
+          {
+            "en": "Shapes: Polygon",
+            "bn": "শেপস: পলিগন (বহুভুজ)"
+          },
+          {
+            "en": "Fill & stroke",
+            "bn": "ফিল ও স্ট্রোক"
+          },
+          {
+            "en": "Selection & grouping",
+            "bn": "সিলেকশন ও গ্রুপিং"
           }
         ]
       },
       {
         "moduleNumber": 3,
         "title": {
-          "en": "Vector Art, Iconography & Brand Illustration in Illustrator",
-          "bn": "ভেক্টর আর্ট, আইকনোগ্রাফি ও ব্র্যান্ড ইলাস্ট্রেশন"
+          "en": "Pathfinder & Alignment Tools",
+          "bn": "পাথফাইন্ডার ও অ্যালাইনমেন্ট টুলস"
         },
         "duration": {
-          "en": "Module 03",
-          "bn": "মডিউল ০৩"
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
         },
-        "lessonsCount": 4,
+        "lessonsCount": 5,
         "topics": [
           {
-            "en": "Pen tool mastery, vector illustration, custom icon design and character art",
-            "bn": "পেন টুল মাস্টারি, ভেক্টর ইলাস্ট্রেশন ও কাস্টম আইকন ডিজাইন"
+            "en": "Pathfinder",
+            "bn": "পাথফাইন্ডার"
+          },
+          {
+            "en": "Shape Builder",
+            "bn": "শেপ বিল্ডার"
+          },
+          {
+            "en": "Eraser",
+            "bn": "ইরেজার"
+          },
+          {
+            "en": "Align & Arrange",
+            "bn": "অ্যালাইন ও অ্যারেঞ্জ"
+          },
+          {
+            "en": "Combining shapes and AI-assisted shape concepts",
+            "bn": "শেপ যুক্ত করা ও এআই-সহায়ক শেপ কনসেপ্ট"
           }
         ]
       },
       {
         "moduleNumber": 4,
         "title": {
-          "en": "Generative AI Masterclass: Adobe Firefly & Leonardo.ai",
-          "bn": "জেনারেটিভ এআই মাস্টারক্লাস: ফায়ারফ্লাই ও লিওনার্দো এআই"
+          "en": "Color Theory",
+          "bn": "কালার থিওরি"
         },
         "duration": {
-          "en": "Module 04",
-          "bn": "মডিউল ০৪"
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
         },
-        "lessonsCount": 4,
+        "lessonsCount": 5,
         "topics": [
           {
-            "en": "Generative AI prompting, inpainting, style transfer and AI asset integration",
-            "bn": "জেনারেটিভ এআই প্রম্পটিং, স্টাইল ট্রান্সফার ও এআই আর্ট ডিজাইন"
+            "en": "Color wheel",
+            "bn": "কালার হুইল"
+          },
+          {
+            "en": "Color modes",
+            "bn": "কালার মোড"
+          },
+          {
+            "en": "Gradients",
+            "bn": "গ্রেডিয়েন্ট"
+          },
+          {
+            "en": "Custom swatches",
+            "bn": "কাস্টম সোয়াচ"
+          },
+          {
+            "en": "Color psychology and AI-powered color palette generation",
+            "bn": "কালার সাইকোলজি ও এআই-পাওয়ার্ড কালার প্যালেট তৈরি"
           }
         ]
       },
       {
         "moduleNumber": 5,
         "title": {
-          "en": "Product Packaging Architecture, Dielines & Label Design",
-          "bn": "প্রোডাক্ট প্যাকেজিং আর্কিটেকচার, ডাইলাইন ও লেবেল ডিজাইন"
+          "en": "Blending & Gradient Techniques",
+          "bn": "ব্লেন্ডিং ও গ্রেডিয়েন্ট টেকনিকস"
         },
         "duration": {
-          "en": "Module 05",
-          "bn": "মডিউল ০৫"
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
         },
-        "lessonsCount": 4,
+        "lessonsCount": 3,
         "topics": [
           {
-            "en": "Dielines, commercial box packaging, bottle labels and print-ready production files",
-            "bn": "ডাইলাইন, কমার্শিয়াল বক্স প্যাকেজিং, লেবেল ডিজাইন ও প্রিন্ট ফাইল প্রস্তুত"
+            "en": "Blending modes",
+            "bn": "ব্লেন্ডিং মোড"
+          },
+          {
+            "en": "Blend Tool",
+            "bn": "ব্লেন্ড টুল"
+          },
+          {
+            "en": "Gradient transitions and creative color effects",
+            "bn": "গ্রেডিয়েন্ট ট্রানজিশন ও ক্রিয়েটিভ কালার ইফেক্টস"
           }
         ]
       },
       {
         "moduleNumber": 6,
         "title": {
-          "en": "Digital Product Previews & App Store Showcase Assets",
-          "bn": "ডিজিটাল প্রোডাক্ট প্রিভিউ ও অ্যাপ স্টোর শোকেস ডিজাইন"
+          "en": "Typography & Type Tool Mastery",
+          "bn": "টাইপোগ্রাফি ও টাইপ টুল মাস্টারি"
         },
         "duration": {
-          "en": "Module 06",
-          "bn": "মডিউল ০৬"
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
         },
-        "lessonsCount": 4,
+        "lessonsCount": 5,
         "topics": [
           {
-            "en": "Landing page banners, app store screenshots and digital presentation mockups",
-            "bn": "ল্যান্ডিং পেজ ব্যানার, অ্যাপ স্টোর স্ক্রিনশট ও ডিজিটাল প্রেজেন্টেশন"
+            "en": "Type on Path",
+            "bn": "টাইপ অন পাথ"
+          },
+          {
+            "en": "Vertical text",
+            "bn": "ভার্টিক্যাল টেক্সট"
+          },
+          {
+            "en": "Touch Type",
+            "bn": "টাচ টাইপ"
+          },
+          {
+            "en": "Outlines",
+            "bn": "আউটলাইন"
+          },
+          {
+            "en": "Infographics and AI-assisted typography ideas",
+            "bn": "ইনফোগ্রাফিক্স ও এআই-সহায়ক টাইপোগ্রাফি আইডিয়া"
           }
         ]
       },
       {
         "moduleNumber": 7,
         "title": {
-          "en": "Design Case Studies & Storytelling for Global Clients",
-          "bn": "ডিজাইন কেস স্টাডি ও গ্লোবাল ক্লায়েন্ট স্টোরিটেলিং"
+          "en": "Pen Tool & Shape Creation",
+          "bn": "পেন টুল ও শেপ ক্রিয়েশন"
         },
         "duration": {
-          "en": "Module 07",
-          "bn": "মডিউল ০৭"
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
         },
-        "lessonsCount": 4,
+        "lessonsCount": 3,
         "topics": [
           {
-            "en": "Design problem solving narratives, before/after metrics and client case study writing",
-            "bn": "ডিজাইন কেস স্টাডি ও প্রজেক্ট ডেসক্রিপশন তৈরি"
+            "en": "Pen & Anchor Point Tools",
+            "bn": "পেন ও অ্যাঙ্কর পয়েন্ট টুলস"
+          },
+          {
+            "en": "Curves",
+            "bn": "কার্ভস"
+          },
+          {
+            "en": "Using grids & guides and vector illustration techniques",
+            "bn": "গ্রিড ও গাইড ব্যবহার এবং ভেক্টর ইলাস্ট্রেশন টেকনিকস"
           }
         ]
       },
       {
         "moduleNumber": 8,
         "title": {
-          "en": "Freelance Business Strategy: Pricing, Proposals & Retainers",
-          "bn": "ফ্রিল্যান্স বিজনেস স্ট্র্যাটেজি: প্রাইসিং, প্রপোজাল ও ক্লায়েন্ট রিটেইনার"
+          "en": "Logo Design Basics",
+          "bn": "লোগো ডিজাইন বেসিকস"
         },
         "duration": {
-          "en": "Module 08",
-          "bn": "মডিউল ০৮"
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
         },
         "lessonsCount": 4,
         "topics": [
           {
-            "en": "High-ticket project estimation, contract negotiation and winning proposals",
-            "bn": "প্রজেক্ট প্রাইসিং, ক্লায়েন্ট কমিউনিকেশন ও প্রপোজাল রাইটিং"
+            "en": "Logo principles",
+            "bn": "লোগো ডিজাইনের মূলনীতি"
+          },
+          {
+            "en": "Sketching",
+            "bn": "স্কেচিং"
+          },
+          {
+            "en": "Wireframing",
+            "bn": "ওয়্যারফ্রেমিং"
+          },
+          {
+            "en": "Geometric logos and AI-generated logo concept development",
+            "bn": "জিওমেট্রিক লোগো ও এআই-জেনারেটেড লোগো কনসেপ্ট ডেভেলপমেন্ট"
           }
         ]
       },
       {
         "moduleNumber": 9,
         "title": {
-          "en": "Editorial Design, Advertising Principles & Layout Mastery",
-          "bn": "এডিটোরিয়াল ডিজাইন, অ্যাডভার্টাইজিং প্রিন্সিপালস ও লেআউট"
+          "en": "Creative Logo Design",
+          "bn": "ক্রিয়েটিভ লোগো ডিজাইন"
         },
         "duration": {
-          "en": "Module 09",
-          "bn": "মডিউল ০৯"
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
         },
-        "lessonsCount": 4,
+        "lessonsCount": 3,
         "topics": [
           {
-            "en": "Grid systems, visual hierarchy, white space and print vs digital layout rules",
-            "bn": "গ্রিড সিস্টেম, ভিজ্যুয়াল হায়ারার্কি ও লেআউট প্রিন্সিপালস"
+            "en": "Text & shape logos",
+            "bn": "টেক্সট ও শেপ লোগো"
+          },
+          {
+            "en": "Modern logo creation",
+            "bn": "মডার্ন লোগো তৈরি"
+          },
+          {
+            "en": "Pen Tool practice and AI-assisted logo ideation",
+            "bn": "পেন টুল প্র্যাকটিস ও এআই-সহায়ক লোগো আইডিয়েশন"
           }
         ]
       },
       {
         "moduleNumber": 10,
         "title": {
-          "en": "High-Impact Photo Manipulation & Creative Key Visuals",
-          "bn": "হাই-ইমপ্যাক্ট ফটো ম্যানিপুলেশন ও ক্রিয়েটিভ কি-ভিজ্যুয়াল"
+          "en": "Effects, Masking & Transparency",
+          "bn": "ইফেক্টস, মাস্কিং ও ট্রান্সপারেন্সি"
         },
         "duration": {
-          "en": "Module 10",
-          "bn": "মডিউল ১০"
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
         },
-        "lessonsCount": 4,
+        "lessonsCount": 5,
         "topics": [
           {
-            "en": "Lighting adjustment, shadow creation, blend modes and movie poster manipulation",
-            "bn": "লাইটিং এডজাস্টমেন্ট, শ্যাডো ক্রিয়েশন ও মুভি পোস্টার ম্যানিপুলেশন"
+            "en": "Blur",
+            "bn": "ব্লার"
+          },
+          {
+            "en": "Stylize effects",
+            "bn": "স্টাইলাইজ ইফেক্টস"
+          },
+          {
+            "en": "Transparency masks",
+            "bn": "ট্রান্সপারেন্সি মাস্ক"
+          },
+          {
+            "en": "Image Trace",
+            "bn": "ইমেজ ট্রেস"
+          },
+          {
+            "en": "Clipping Mask and creative visual effects",
+            "bn": "ক্লিপিং মাস্ক ও ক্রিয়েটিভ ভিজ্যুয়াল ইফেক্টস"
           }
         ]
       },
       {
         "moduleNumber": 11,
         "title": {
-          "en": "Corporate Logo Design & Complete Brand Identity Systems",
-          "bn": "কর্পোরেট লোগো ডিজাইন ও কমপ্লিট ব্র্যান্ড আইডেন্টিটি"
+          "en": "CV Design",
+          "bn": "সিভি ডিজাইন"
         },
         "duration": {
-          "en": "Module 11",
-          "bn": "মডিউল ১১"
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
         },
         "lessonsCount": 4,
         "topics": [
           {
-            "en": "Concept sketching, geometric logo construction, brand guidelines and color palettes",
-            "bn": "লোগো কনসেপ্ট স্কেচিং, জিওমেট্রিক কনস্ট্রাকশন ও ব্র্যান্ড গাইডলাইন"
+            "en": "Layout planning",
+            "bn": "লেআউট প্ল্যানিং"
+          },
+          {
+            "en": "Fonts",
+            "bn": "ফন্টস"
+          },
+          {
+            "en": "Safe zones",
+            "bn": "সেফ জোন"
+          },
+          {
+            "en": "Print setup and AI-assisted CV content and layout ideas",
+            "bn": "প্রিন্ট সেটআপ ও এআই-সহায়ক সিভি কনটেন্ট এবং লেআউট আইডিয়া"
           }
         ]
       },
       {
         "moduleNumber": 12,
         "title": {
-          "en": "AI-Powered Asset Production for Multi-Channel Media",
-          "bn": "মাল্টি-চ্যানেল মিডিয়ার জন্য এআই অ্যাসেট প্রোডাকশন"
+          "en": "Business Card Design",
+          "bn": "বিজনেস কার্ড ডিজাইন"
         },
         "duration": {
-          "en": "Module 12",
-          "bn": "মডিউল ১২"
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
         },
         "lessonsCount": 4,
         "topics": [
           {
-            "en": "High-resolution AI upscaling, vectorizing AI art and print CMYK optimization",
-            "bn": "হাই-রেজোলিউশন এআই আপস্কেলিং ও প্রিন্ট সিএমওয়াইকে অপ্টিমাইজেশন"
+            "en": "Standard dimensions",
+            "bn": "স্ট্যান্ডার্ড ডাইমেনশন"
+          },
+          {
+            "en": "Bleed/trim",
+            "bn": "ব্লিড/ট্রিম"
+          },
+          {
+            "en": "Brand identity",
+            "bn": "ব্র্যান্ড আইডেন্টিটি"
+          },
+          {
+            "en": "Professional layouts and AI-generated design concepts",
+            "bn": "প্রফেশনাল লেআউট ও এআই-জেনারেটেড ডিজাইন কনসেপ্ট"
           }
         ]
       },
       {
         "moduleNumber": 13,
         "title": {
-          "en": "Photorealistic 3D Mockups & High-Converting Pitch Decks",
-          "bn": "ফটোরিয়ালিস্টিক ৩ডি মকআপ ও ক্লায়েন্ট প্রেজেন্টেশন"
+          "en": "Flyer & Brochure Design",
+          "bn": "ফ্লায়ার ও ব্রোশার ডিজাইন"
         },
         "duration": {
-          "en": "Module 13",
-          "bn": "মডিউল ১৩"
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
         },
-        "lessonsCount": 4,
+        "lessonsCount": 5,
         "topics": [
           {
-            "en": "Smart object 3D realistic mockups, stationery branding decks and client PDF decks",
-            "bn": "স্মার্ট অবজেক্ট ৩ডি রিয়ালিস্টিক মকআপ ও ব্র্যান্ডিং প্রেজেন্টেশন"
+            "en": "Flyer/brochure principles",
+            "bn": "ফ্লায়ার/ব্রোশার ডিজাইনের মূলনীতি"
+          },
+          {
+            "en": "Layouts",
+            "bn": "লেআউট"
+          },
+          {
+            "en": "Fonts",
+            "bn": "ফন্টস"
+          },
+          {
+            "en": "Colors",
+            "bn": "কালার"
+          },
+          {
+            "en": "Balance and AI-assisted promotional design",
+            "bn": "ব্যালেন্স ও এআই-সহায়ক প্রমোশনাল ডিজাইন"
           }
         ]
       },
       {
         "moduleNumber": 14,
         "title": {
-          "en": "Curating Award-Winning Behance & Dribbble Portfolios",
-          "bn": "আন্তর্জাতিক মানের বেহ্যান্স ও ড্রিবল পোর্টফোলিও কিউরেশন"
+          "en": "Branding Design (Stationery)",
+          "bn": "ব্র্যান্ডিং ডিজাইন (স্টেশনারি)"
         },
         "duration": {
-          "en": "Module 14",
-          "bn": "মডিউল ১৪"
+          "en": "6 Sessions",
+          "bn": "৬টি সেশন"
         },
-        "lessonsCount": 4,
+        "lessonsCount": 6,
         "topics": [
           {
-            "en": "Curating Behance featured projects, Dribbble shots and personal creative identity",
-            "bn": "বেহ্যান্স ফিচার্ড প্রজেক্ট সাজানো, ড্রিবল শটস ও পোর্টফোলিও ব্রান্ডিং"
+            "en": "Letterhead",
+            "bn": "লেটারহেড"
+          },
+          {
+            "en": "Envelope",
+            "bn": "এনভেলপ (খাম)"
+          },
+          {
+            "en": "Mug",
+            "bn": "মগ"
+          },
+          {
+            "en": "Notebook",
+            "bn": "নোটবুক"
+          },
+          {
+            "en": "Calendar",
+            "bn": "ক্যালেন্ডার"
+          },
+          {
+            "en": "Brand consistency and professional stationery mockups",
+            "bn": "ব্র্যান্ড কনসিস্টেন্সি ও প্রফেশনাল স্টেশনারি মকআপ"
           }
         ]
       },
       {
         "moduleNumber": 15,
         "title": {
-          "en": "Marketplace Domination: Fiverr Pro, Upwork & 99designs",
-          "bn": "মার্কেটপ্লেস ডমিনেশন: ফাইবার প্রো, আপওয়ার্ক ও ৯৯ডিজাইনস"
+          "en": "T-Shirt Design & Freelancing Introduction",
+          "bn": "টি-শার্ট ডিজাইন ও ফ্রিল্যান্সিং পরিচিতি"
         },
         "duration": {
-          "en": "Module 15",
-          "bn": "মডিউল ১৫"
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
+        },
+        "lessonsCount": 5,
+        "topics": [
+          {
+            "en": "Templates",
+            "bn": "টেমপ্লেট"
+          },
+          {
+            "en": "Mockups",
+            "bn": "মকআপ"
+          },
+          {
+            "en": "Arc text design",
+            "bn": "আর্ক টেক্সট ডিজাইন"
+          },
+          {
+            "en": "Freelancing overview",
+            "bn": "ফ্রিল্যান্সিং ওভারভিউ"
+          },
+          {
+            "en": "AI tools and AI-assisted T-shirt design concepts",
+            "bn": "এআই টুলস ও এআই-সহায়ক টি-শার্ট ডিজাইন কনসেপ্ট"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 16,
+        "title": {
+          "en": "Freelancing Marketplace Mastery",
+          "bn": "ফ্রিল্যান্সিং মার্কেটপ্লেস মাস্টারি"
+        },
+        "duration": {
+          "en": "6 Sessions",
+          "bn": "৬টি সেশন"
+        },
+        "lessonsCount": 6,
+        "topics": [
+          {
+            "en": "Fiverr account setup",
+            "bn": "ফাইবার অ্যাকাউন্ট সেটআপ"
+          },
+          {
+            "en": "Gig creation",
+            "bn": "গিগ তৈরি"
+          },
+          {
+            "en": "Payoneer",
+            "bn": "পেওনিয়ার"
+          },
+          {
+            "en": "Portfolio development",
+            "bn": "পোর্টফোলিও ডেভেলপমেন্ট"
+          },
+          {
+            "en": "Profile optimization",
+            "bn": "প্রোফাইল অপ্টিমাইজেশন"
+          },
+          {
+            "en": "Client communication and AI-assisted gig descriptions",
+            "bn": "ক্লায়েন্ট কমিউনিকেশন ও এআই-সহায়ক গিগ ডেসক্রিপশন"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 17,
+        "title": {
+          "en": "Getting Started with Adobe Photoshop",
+          "bn": "অ্যাডোবি ফটোশপ শুরু"
+        },
+        "duration": {
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
+        },
+        "lessonsCount": 5,
+        "topics": [
+          {
+            "en": "Photoshop interface",
+            "bn": "ফটোশপ ইন্টারফেস"
+          },
+          {
+            "en": "New document setup",
+            "bn": "নতুন ডকুমেন্ট সেটআপ"
+          },
+          {
+            "en": "Layers",
+            "bn": "লেয়ার"
+          },
+          {
+            "en": "Panels",
+            "bn": "প্যানেল"
+          },
+          {
+            "en": "Workspace and AI-powered Photoshop features introduction",
+            "bn": "ওয়ার্কস্পেস ও এআই-পাওয়ার্ড ফটোশপ ফিচার পরিচিতি"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 18,
+        "title": {
+          "en": "Selections & Layers",
+          "bn": "সিলেকশন ও লেয়ার"
+        },
+        "duration": {
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
+        },
+        "lessonsCount": 5,
+        "topics": [
+          {
+            "en": "Marquee",
+            "bn": "মার্কি টুল"
+          },
+          {
+            "en": "Lasso",
+            "bn": "ল্যাসো টুল"
+          },
+          {
+            "en": "Magic Wand",
+            "bn": "ম্যাজিক ওয়ান্ড"
+          },
+          {
+            "en": "Quick Selection",
+            "bn": "কুইক সিলেকশন"
+          },
+          {
+            "en": "Create/merge/group/lock/mask layers and AI-assisted selection techniques",
+            "bn": "লেয়ার তৈরি/মার্জ/গ্রুপ/লক/মাস্ক ও এআই-সহায়ক সিলেকশন টেকনিকস"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 19,
+        "title": {
+          "en": "Image Retouching & Color Correction",
+          "bn": "ইমেজ রিটাচিং ও কালার কারেকশন"
+        },
+        "duration": {
+          "en": "7 Sessions",
+          "bn": "৭টি সেশন"
+        },
+        "lessonsCount": 7,
+        "topics": [
+          {
+            "en": "Clone Stamp",
+            "bn": "ক্লোন স্ট্যাম্প"
+          },
+          {
+            "en": "Healing Brush",
+            "bn": "হিলিং ব্রাশ"
+          },
+          {
+            "en": "Patch Tool",
+            "bn": "প্যাচ টুল"
+          },
+          {
+            "en": "Curves",
+            "bn": "কার্ভস"
+          },
+          {
+            "en": "Levels",
+            "bn": "লেভেলস"
+          },
+          {
+            "en": "Vibrance",
+            "bn": "ভাইব্রেন্স"
+          },
+          {
+            "en": "Brightness and AI-powered image enhancement",
+            "bn": "ব্রাইটনেস ও এআই-পাওয়ার্ড ইমেজ এনহ্যান্সমেন্ট"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 20,
+        "title": {
+          "en": "Advanced Color Correction & Restoration",
+          "bn": "অ্যাডভান্সড কালার কারেকশন ও রেস্টোরেশন"
+        },
+        "duration": {
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
         },
         "lessonsCount": 4,
         "topics": [
           {
-            "en": "Fiverr gig SEO, Upwork Project Catalog, 99designs contests and international client retention",
-            "bn": "ফাইবার গিগ এসইও, আপওয়ার্ক প্রজেক্ট ও ৯৯ডিজাইনস কনটেস্ট স্ট্র্যাটেজি"
+            "en": "Hue/Saturation",
+            "bn": "হিউ/স্যাচুরেশন"
+          },
+          {
+            "en": "Color Balance",
+            "bn": "কালার ব্যালেন্স"
+          },
+          {
+            "en": "B/W conversion",
+            "bn": "ব্ল্যাক অ্যান্ড হোয়াইট (B/W) কনভার্সন"
+          },
+          {
+            "en": "Restoring old images and AI-based photo restoration",
+            "bn": "পুরনো ছবি পুনরুদ্ধার ও এআই-ভিত্তিক ফটো রেস্টোরেশন"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 21,
+        "title": {
+          "en": "Background Removing Techniques",
+          "bn": "ব্যাকগ্রাউন্ড রিমুভিং টেকনিকস"
+        },
+        "duration": {
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
+        },
+        "lessonsCount": 5,
+        "topics": [
+          {
+            "en": "Pen Tool paths",
+            "bn": "পেন টুল পাথ"
+          },
+          {
+            "en": "Multi-path",
+            "bn": "মাল্টি-পাথ"
+          },
+          {
+            "en": "Masking",
+            "bn": "মাস্কিং"
+          },
+          {
+            "en": "Channel mask",
+            "bn": "চ্যানেল মাস্ক"
+          },
+          {
+            "en": "Refine Edge and AI-powered background removal",
+            "bn": "রিফাইন এজ ও এআই-পাওয়ার্ড ব্যাকগ্রাউন্ড রিমুভাল"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 22,
+        "title": {
+          "en": "Image Manipulation & Composition",
+          "bn": "ইমেজ ম্যানিপুলেশন ও কম্পোজিশন"
+        },
+        "duration": {
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
+        },
+        "lessonsCount": 5,
+        "topics": [
+          {
+            "en": "Photo compositing",
+            "bn": "ফটো কম্পোজিটিং"
+          },
+          {
+            "en": "Layer effects",
+            "bn": "লেয়ার ইফেক্টস"
+          },
+          {
+            "en": "Adjustments",
+            "bn": "অ্যাডজাস্টমেন্টস"
+          },
+          {
+            "en": "Perspective",
+            "bn": "পারস্পেক্টিভ"
+          },
+          {
+            "en": "Creative manipulation and AI image generation integration",
+            "bn": "ক্রিয়েটিভ ম্যানিপুলেশন ও এআই ইমেজ জেনারেশন ইন্টিগ্রেশন"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 23,
+        "title": {
+          "en": "Filters & Effects",
+          "bn": "ফিল্টার ও ইফেক্টস"
+        },
+        "duration": {
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
+        },
+        "lessonsCount": 3,
+        "topics": [
+          {
+            "en": "Smart Filters",
+            "bn": "স্মার্ট ফিল্টার"
+          },
+          {
+            "en": "Blur/Distort/Noise/Stylize effects",
+            "bn": "ব্লার/ডিস্টোর্ট/নয়েজ/স্টাইলাইজ ইফেক্টস"
+          },
+          {
+            "en": "Text effects and AI-assisted creative effects",
+            "bn": "টেক্সট ইফেক্টস ও এআই-সহায়ক ক্রিয়েটিভ ইফেক্টস"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 24,
+        "title": {
+          "en": "Creative Design Projects",
+          "bn": "ক্রিয়েটিভ ডিজাইন প্রজেক্টস"
+        },
+        "duration": {
+          "en": "6 Sessions",
+          "bn": "৬টি সেশন"
+        },
+        "lessonsCount": 6,
+        "topics": [
+          {
+            "en": "Book cover",
+            "bn": "বুক কভার"
+          },
+          {
+            "en": "Magazine cover",
+            "bn": "ম্যাগাজিন কভার"
+          },
+          {
+            "en": "Poster design",
+            "bn": "পোস্টার ডিজাইন"
+          },
+          {
+            "en": "Layout sketching",
+            "bn": "লেআউট স্কেচিং"
+          },
+          {
+            "en": "AI-generated creative concepts",
+            "bn": "এআই-জেনারেটেড ক্রিয়েটিভ কনসেপ্ট"
+          },
+          {
+            "en": "Practical design and final output",
+            "bn": "প্র্যাকটিক্যাল ডিজাইন ও ফাইনাল আউটপুট"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 25,
+        "title": {
+          "en": "Mockup Presentation & Final Review",
+          "bn": "মকআপ প্রেজেন্টেশন ও ফাইনাল রিভিউ"
+        },
+        "duration": {
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
+          {
+            "en": "Applying mockups",
+            "bn": "মকআপ প্রয়োগ"
+          },
+          {
+            "en": "Final project submission",
+            "bn": "ফাইনাল প্রজেক্ট সাবমিশন"
+          },
+          {
+            "en": "Exam",
+            "bn": "পরীক্ষা"
+          },
+          {
+            "en": "Project presentation and certificate ceremony",
+            "bn": "প্রজেক্ট প্রেজেন্টেশন ও সার্টিফিকেট প্রদান অনুষ্ঠান"
           }
         ]
       }
@@ -509,6 +1069,80 @@ export const coursesData: CourseDetail[] = [
           "bn": "কোর্সের হেয়ার মাস্কিং ও এআই ট্রিকস অসাধারণ ছিল। ফাইবার থেকে প্রথম মাসেই আয় শুরু করেছি।"
         },
         "date": "1 Week Ago"
+      }
+    ],
+    "careerOpportunities": [
+      {
+        "category": {
+          "en": "Freelance Graphic Designer",
+          "bn": "ফ্রিল্যান্স গ্রাফিক ডিজাইনার"
+        },
+        "items": [
+          {
+            "en": "Fiverr, Upwork and international remote freelancing.",
+            "bn": "ফাইবার, আপওয়ার্ক এবং আন্তর্জাতিক রিমোট ফ্রিল্যান্সিং।"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Logo Designer",
+          "bn": "লোগো ডিজাইনার"
+        },
+        "items": [
+          {
+            "en": "Startups, branding agencies and corporate businesses.",
+            "bn": "স্টার্টআপ, ব্র্যান্ডিং এজেন্সি এবং কর্পোরেট ব্যবসা প্রতিষ্ঠান।"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "UI/UX Visual Designer",
+          "bn": "ইউআই/ইউএক্স ভিজ্যুয়াল ডিজাইনার"
+        },
+        "items": [
+          {
+            "en": "Web design, mobile applications and digital product interfaces.",
+            "bn": "ওয়েব ডিজাইন, মোবাইল অ্যাপ্লিকেশন এবং ডিজিটাল প্রোডাক্ট ইন্টারফেস।"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Content Creator & Social Media Designer",
+          "bn": "কনটেন্ট ক্রিয়েটর ও সোশ্যাল মিডিয়া ডিজাইনার"
+        },
+        "items": [
+          {
+            "en": "Digital marketing firms, advertising agencies and content studios.",
+            "bn": "ডিজিটাল মার্কেটিং ফার্ম, অ্যাডভার্টাইজিং এজেন্সি এবং কনটেন্ট স্টুডিও।"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Illustrator / Digital Artist",
+          "bn": "ইলাস্ট্রেটর / ডিজিটাল আর্টিস্ট"
+        },
+        "items": [
+          {
+            "en": "Publishing houses, advertising agencies and creative studios.",
+            "bn": "পাবলিশিং হাউস, অ্যাডভার্টাইজিং এজেন্সি এবং ক্রিয়েটিভ স্টুডিও।"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "T-Shirt / Merchandise Designer",
+          "bn": "টি-শার্ট / মার্চেন্ডাইজ ডিজাইনার"
+        },
+        "items": [
+          {
+            "en": "Online marketplaces, print-on-demand businesses and private clients.",
+            "bn": "অনলাইন মার্কেটপ্লেস, প্রিন্ট-অন-ডিমান্ড ব্যবসা এবং প্রাইভেট ক্লায়েন্ট।"
+          }
+        ]
       }
     ]
   },

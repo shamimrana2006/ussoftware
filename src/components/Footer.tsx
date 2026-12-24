@@ -364,9 +364,19 @@ export default function Footer() {
                   className="hover:text-[#008744] transition-colors"
                   title={isEn ? "View on Google Maps" : "গুগল ম্যাপে দেখুন"}
                 >
-                  {isEn
-                    ? "U S Software Ltd, Metro Shopping Mall, Road- 31, Level- 05, Dhanmondi, Dhaka-1207, Bangladesh."
-                    : "ইউএস সফটওয়্যার লিমিটেড, মেট্রো শপিং মল, রোড- ৩১, লেভেল- ০৫, ধানমন্ডি, ঢাকা-১২০৭, বাংলাদেশ।"}
+                  {isEn ? (
+                    <>
+                      <span className="font-semibold text-slate-900">U S Software Ltd</span>
+                      <br />
+                      Metro Shopping Mall, Road- 31, Level- 05, Dhanmondi, Dhaka-1207, Bangladesh.
+                    </>
+                  ) : (
+                    <>
+                      <span className="font-semibold text-slate-900">ইউএস সফটওয়্যার লিমিটেড</span>
+                      <br />
+                      মেট্রো শপিং মল, রোড- ৩১, লেভেল- ০৫, ধানমন্ডি, ঢাকা-১২০৭, বাংলাদেশ।
+                    </>
+                  )}
                 </a>
               </li>
             </ul>
