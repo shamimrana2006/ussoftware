@@ -397,7 +397,8 @@ export default function CourseDetailsPage({ params }: { params: Promise<{ id: st
               {activeTab === "curriculum" && (() => {
                 const showSubList =
                   course.slug === "digital-marketing-with-seo" ||
-                  course.slug === "advanced-graphic-design-with-freelancing";
+                  course.slug === "advanced-graphic-design-with-freelancing" ||
+                  course.slug === "microsoft-office-specialist";
                 const totalSessions = course.curriculum.reduce(
                   (sum, m) => sum + (m.topics?.length || 0),
                   0

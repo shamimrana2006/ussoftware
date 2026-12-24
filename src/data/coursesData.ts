@@ -15544,12 +15544,12 @@ export const coursesData: CourseDetail[] = [
     "id": "49",
     "slug": "microsoft-office-specialist",
     "title": {
-      "en": "Microsoft Office Specialist (MOS)",
-      "bn": "মাইক্রোসফট অফিস স্পেশালিস্ট (MOS)"
+      "en": "Microsoft Advanced Office Applications with Google Workspace",
+      "bn": "মাইক্রোসফট অ্যাডভান্সড অফিস অ্যাপ্লিকেশনস ও গুগল ওয়ার্কস্পেস"
     },
     "subtitle": {
-      "en": "Complete Office Mastery: Microsoft Word, Advanced Excel, PowerPoint, Outlook, Access & Bengali Typing",
-      "bn": "মাইক্রোসফট ওয়ার্ড, এক্সেল, পাওয়ারপয়েন্ট, আউটলুক ও বাংলা-ইংরেজি টাইপিং স্পিড"
+      "en": "36 Classes • Weekly 3 Days • Beginner → Intermediate → Advanced | Practical & Project-Based | Word, Excel, PowerPoint, Access, Outlook & Google Workspace",
+      "bn": "৩৬টি ক্লাস • সপ্তাহে ৩ দিন • বিগিনার থেকে অ্যাডভান্সড | প্র্যাকটিক্যাল ও প্রজেক্ট-ভিত্তিক | ওয়ার্ড, এক্সেল, পাওয়ারপয়েন্ট, অ্যাক্সেস, আউটলুক ও গুগল ওয়ার্কস্পেস"
     },
     "category": "others",
     "categoryLabel": {
@@ -15576,12 +15576,12 @@ export const coursesData: CourseDetail[] = [
     "rawFee": 10000,
     "originalFee": "15,000৳",
     "duration": {
-      "en": "80 hrs. (2.5 Months)",
-      "bn": "৮০ ঘণ্টা (২.৫ মাস)"
+      "en": "36 Classes (Weekly 3 Days)",
+      "bn": "৩৬টি ক্লাস (সপ্তাহে ৩ দিন)"
     },
     "classesCount": {
-      "en": "26 Classes",
-      "bn": "২৬ টি ক্লাস"
+      "en": "36 Modules • 188 Sessions",
+      "bn": "৩৬টি মডিউল • ১৮৮টি সেশন"
     },
     "image": "/images/course thumbnail/microsoft office specialist.jpg",
     "instructor": {
@@ -15599,12 +15599,12 @@ export const coursesData: CourseDetail[] = [
       "verified": true
     },
     "overview": {
-      "en": "Complete Microsoft Office Specialist (MOS) certification course. Topics include Microsoft Word (formatting, tables, mail merge, official letters, thesis formatting), Microsoft Excel (formulas, functions, charts, pivot tables, data sorting), Microsoft PowerPoint (slide design, transitions, animations, pitch decks), Microsoft Outlook & Teams and high-speed Bengali (Bijoy & Avro) + English typing.",
-      "bn": "মাইক্রোসফট অফিস অ্যাপ্লিকেশনের পূর্ণাঙ্গ কোর্স। এতে মাইক্রোসফট ওয়ার্ড (অফিসিয়াল চিঠি, টেবিল, মেইল মার্জ), এক্সেল (হিসাব-নিকাশ, ফর্মুলা, পিভট টেবিল), পাওয়ারপয়েন্ট (অ্যানিমেটেড প্রেজেন্টেশন), আউটলুক এবং বাংলা ও ইংরেজি টাইপিং স্পিড বৃদ্ধি শেখানো হয়।"
+      "en": "To develop professional skills in Microsoft Advanced Office Applications with Google Workspace, enabling learners to manage documents, spreadsheets, presentations, databases and digital collaboration efficiently for workplace, academic and freelance productivity.",
+      "bn": "মাইক্রোসফট অ্যাডভান্সড অফিস অ্যাপ্লিকেশনস ও গুগল ওয়ার্কস্পেসে পেশাদার দক্ষতা অর্জন করে কর্মক্ষেত্র, একাডেমিক ও ফ্রিল্যান্সিংয়ে ডকুমেন্ট, স্প্রেডশিট, প্রেজেন্টেশন, ডেটাবেস এবং ডিজিটাল কোলাবরেশন দক্ষতার সাথে পরিচালনা করতে সক্ষম করা।"
     },
     "fullDescription": {
-      "en": "Master the essential computer office productivity suite required for every corporate, government, bank and administrative job. Learn professional document formatting, automated calculations, executive presentation design and speed typing.",
-      "bn": "এই কোর্সে আপনি সরকারি ও বেসরকারি চাকরির কম্পিউটার পরীক্ষার শতভাগ প্রস্তুতি এবং দৈনন্দিন অফিসের সমস্ত ডকুমেন্টেশন ও প্রেজেন্টেশনের কাজ দ্রুত ও নিখুঁতভাবে করার দক্ষতা অর্জন করবেন।"
+      "en": "Course Goal: To develop professional skills in Microsoft Advanced Office Applications with Google Workspace, enabling learners to manage documents, spreadsheets, presentations, databases and digital collaboration efficiently for workplace, academic and freelance productivity. Duration: 36 Classes (Weekly 3 Days). Level: Beginner → Intermediate → Advanced. Learning Method: Practical & Project-Based.",
+      "bn": "কোর্সের লক্ষ্য: মাইক্রোসফট অ্যাডভান্সড অফিস অ্যাপ্লিকেশনস ও গুগল ওয়ার্কস্পেসে পেশাদার দক্ষতা তৈরি করা, যাতে শিক্ষার্থীরা কর্মক্ষেত্র, একাডেমিক ও ফ্রিল্যান্সিংয়ে ডকুমেন্ট, স্প্রেডশিট, প্রেজেন্টেশন, ডেটাবেস এবং ডিজিটাল কোলাবরেশন দক্ষতার সাথে পরিচালনা করতে পারে। মেয়াদ: ৩৬টি ক্লাস (সপ্তাহে ৩ দিন)। লেভেল: বিগিনার → ইন্টারমিডিয়েট → অ্যাডভান্সড। শেখার পদ্ধতি: প্র্যাকটিক্যাল ও প্রজেক্ট-ভিত্তিক।"
     },
     "coreValues": [
       {
@@ -15670,90 +15670,1256 @@ export const coursesData: CourseDetail[] = [
       {
         "moduleNumber": 1,
         "title": {
-          "en": "Module 1: Microsoft Word & Fast Typing Techniques",
-          "bn": "মডিউল ১: মাইক্রোসফট ওয়ার্ড ও টাইপিং স্পিড"
+          "en": "Course Introduction & Computer Fundamentals",
+          "bn": "কোর্স পরিচিতি ও কম্পিউটার ফান্ডামেন্টালস"
         },
         "duration": {
-          "en": "9 Classes • 28 Hours",
-          "bn": "৯ টি ক্লাস • ২৮ ঘণ্টা"
+          "en": "7 Sessions",
+          "bn": "৭টি সেশন"
         },
-        "lessonsCount": 6,
+        "lessonsCount": 7,
         "topics": [
           {
-            "en": "MS Word Interface, Ribbon, Page Setup, Margins & Typography Formatting",
-            "bn": "এমএস ওয়ার্ড ইন্টারফেস ও পেজ সেটআপ"
+            "en": "Course overview",
+            "bn": "কোর্স ওভারভিউ"
           },
           {
-            "en": "Tables, Shapes, SmartArt, Watermark & Header/Footer Numbering",
-            "bn": "টেবিল, স্মার্টআর্ট ও হেডার/ফুটার ফরম্যাটিং"
+            "en": "Objectives",
+            "bn": "কোর্সের উদ্দেশ্য"
           },
           {
-            "en": "Mail Merge for Mass Official Letter & Certificate Generation",
-            "bn": "মেইল মার্জ দিয়ে হাজারো চিঠি ও সার্টিফিকেট তৈরি"
+            "en": "Career opportunities",
+            "bn": "ক্যারিয়ারের সুযোগ"
           },
           {
-            "en": "English Touch Typing & Bengali (Bijoy Bayanno / Avro) Keyboard Mastery",
-            "bn": "বিজয় ও অভ্র কিবোর্ডে দ্রুত টাইপিং অনুশীলন"
+            "en": "Computer hardware",
+            "bn": "কম্পিউটার হার্ডওয়্যার"
+          },
+          {
+            "en": "Software",
+            "bn": "সফটওয়্যার"
+          },
+          {
+            "en": "Memory",
+            "bn": "মেমোরি"
+          },
+          {
+            "en": "Operating systems and basic security",
+            "bn": "অপারেটিং সিস্টেম ও বেসিক সিকিউরিটি"
           }
         ]
       },
       {
         "moduleNumber": 2,
         "title": {
-          "en": "Module 2: Microsoft Excel (Formulas, Pivot Tables & Charts)",
-          "bn": "মডিউল ২: মাইক্রোসফট এক্সেল (ফর্মুলা ও চার্টস)"
+          "en": "Windows Environment & File Management",
+          "bn": "উইন্ডোজ এনভায়রনমেন্ট ও ফাইল ম্যানেজমেন্ট"
         },
         "duration": {
-          "en": "9 Classes • 28 Hours",
-          "bn": "৯ টি ক্লাস • ২৮ ঘণ্টা"
+          "en": "8 Sessions",
+          "bn": "৮টি সেশন"
         },
-        "lessonsCount": 6,
+        "lessonsCount": 8,
         "topics": [
           {
-            "en": "Excel Grid, Cell Formatting, Data Types & Basic Math Operations",
-            "bn": "এক্সেল গ্রিড, সেল ফরম্যাটিং ও বেসিক হিসাব"
+            "en": "Windows environment",
+            "bn": "উইন্ডোজ এনভায়রনমেন্ট"
           },
           {
-            "en": "Essential Functions: SUM, AVERAGE, COUNT, MIN, MAX, IF, VLOOKUP & XLOOKUP",
-            "bn": "প্রয়োজনীয় ফর্মুলা: ইফ, সামইফ ও ভি-লুকআপ"
+            "en": "Desktop management",
+            "bn": "ডেস্কটপ ম্যানেজমেন্ট"
           },
           {
-            "en": "Automated Salary Sheet, Payroll, Student Grade Sheet & Invoicing",
-            "bn": "অটোমেটেড স্যালারি শিট ও ইনভয়েস তৈরি"
+            "en": "Start menu",
+            "bn": "স্টার্ট মেনু"
           },
           {
-            "en": "Data Sorting, Filtering, Conditional Formatting & Dynamic Charts",
-            "bn": "ডাটা ফিল্টারিং ও ডায়নামিক পাই/বার চার্টস"
+            "en": "Taskbar",
+            "bn": "টাস্কবার"
+          },
+          {
+            "en": "File and folder creation",
+            "bn": "ফাইল ও ফোল্ডার তৈরি"
+          },
+          {
+            "en": "Naming",
+            "bn": "নামকরণ (নেমিং)"
+          },
+          {
+            "en": "Copying",
+            "bn": "কপি করা"
+          },
+          {
+            "en": "Moving and deleting files",
+            "bn": "ফাইল মুভ ও ডিলিট করা"
           }
         ]
       },
       {
         "moduleNumber": 3,
         "title": {
-          "en": "Module 3: PowerPoint Presentations, Outlook & MOS Exam",
-          "bn": "মডিউল ৩: পাওয়ারপয়েন্ট, আউটলুক ও এমওএস এক্সাম"
+          "en": "Windows Operations, Typing & Basic Troubleshooting",
+          "bn": "উইন্ডোজ অপারেশন, টাইপিং ও বেসিক ট্রাবলশুটিং"
         },
         "duration": {
-          "en": "8 Classes • 24 Hours",
-          "bn": "৮ টি ক্লাস • ২৪ ঘণ্টা"
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
+          {
+            "en": "Keyboard shortcuts",
+            "bn": "কিবোর্ড শর্টকাটস"
+          },
+          {
+            "en": "System settings",
+            "bn": "সিস্টেম সেটিংস"
+          },
+          {
+            "en": "Basic troubleshooting",
+            "bn": "বেসিক ট্রাবলশুটিং"
+          },
+          {
+            "en": "Safe computer use and Bangla & English typing practice",
+            "bn": "নিরাপদ কম্পিউটার ব্যবহার ও বাংলা/ইংরেজি টাইপিং প্র্যাকটিস"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 4,
+        "title": {
+          "en": "MS Word Interface & Document Fundamentals",
+          "bn": "এমএস ওয়ার্ড ইন্টারফেস ও ডকুমেন্ট ফান্ডামেন্টালস"
+        },
+        "duration": {
+          "en": "7 Sessions",
+          "bn": "৭টি সেশন"
+        },
+        "lessonsCount": 7,
+        "topics": [
+          {
+            "en": "MS Word interface",
+            "bn": "এমএস ওয়ার্ড ইন্টারফেস"
+          },
+          {
+            "en": "Menus",
+            "bn": "মেনু"
+          },
+          {
+            "en": "Ribbons",
+            "bn": "রিবন"
+          },
+          {
+            "en": "Tabs",
+            "bn": "ট্যাবস"
+          },
+          {
+            "en": "Document creation",
+            "bn": "ডকুমেন্ট তৈরি"
+          },
+          {
+            "en": "Opening",
+            "bn": "ডকুমেন্ট ওপেন করা"
+          },
+          {
+            "en": "Saving and file management",
+            "bn": "সেভ করা ও ফাইল ম্যানেজমেন্ট"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 5,
+        "title": {
+          "en": "Document Editing & Text Formatting",
+          "bn": "ডকুমেন্ট এডিটিং ও টেক্সট ফরম্যাটিং"
+        },
+        "duration": {
+          "en": "7 Sessions",
+          "bn": "৭টি সেশন"
+        },
+        "lessonsCount": 7,
+        "topics": [
+          {
+            "en": "Text selection and editing",
+            "bn": "টেক্সট সিলেকশন ও এডিটিং"
+          },
+          {
+            "en": "Font types",
+            "bn": "ফন্টের ধরন"
+          },
+          {
+            "en": "Size",
+            "bn": "ফন্ট সাইজ"
+          },
+          {
+            "en": "Styles",
+            "bn": "স্টাইলস"
+          },
+          {
+            "en": "Colors",
+            "bn": "কালার"
+          },
+          {
+            "en": "Paragraph alignment",
+            "bn": "প্যারাগ্রাফ অ্যালাইনমেন্ট"
+          },
+          {
+            "en": "Indentation and line spacing",
+            "bn": "ইনডেন্টেশন ও লাইন স্পেসিং"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 6,
+        "title": {
+          "en": "Paragraph Formatting, Lists & Page Layout",
+          "bn": "প্যারাগ্রাফ ফরম্যাটিং, লিস্ট ও পেজ লেআউট"
+        },
+        "duration": {
+          "en": "7 Sessions",
+          "bn": "৭টি সেশন"
+        },
+        "lessonsCount": 7,
+        "topics": [
+          {
+            "en": "Bullets",
+            "bn": "বুলেটস"
+          },
+          {
+            "en": "Numbering",
+            "bn": "নাম্বারিং"
+          },
+          {
+            "en": "Borders",
+            "bn": "বর্ডারস"
+          },
+          {
+            "en": "Shading",
+            "bn": "শেডিং"
+          },
+          {
+            "en": "Page margins",
+            "bn": "পেজ মার্জিন"
+          },
+          {
+            "en": "Orientation",
+            "bn": "ওরিয়েন্টেশন"
+          },
+          {
+            "en": "Columns and page breaks",
+            "bn": "কলাম ও পেজ ব্রেক"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 7,
+        "title": {
+          "en": "Tables, Headers, Footers & Document Design",
+          "bn": "টেবিল, হেডার, ফুটার ও ডকুমেন্ট ডিজাইন"
+        },
+        "duration": {
+          "en": "6 Sessions",
+          "bn": "৬টি সেশন"
+        },
+        "lessonsCount": 6,
+        "topics": [
+          {
+            "en": "Creating and formatting tables",
+            "bn": "টেবিল তৈরি ও ফরম্যাটিং"
+          },
+          {
+            "en": "Headers",
+            "bn": "হেডার"
+          },
+          {
+            "en": "Footers",
+            "bn": "ফুটার"
+          },
+          {
+            "en": "Page numbering",
+            "bn": "পেজ নাম্বারিং"
+          },
+          {
+            "en": "Shapes",
+            "bn": "শেপস"
+          },
+          {
+            "en": "Images and professional page design",
+            "bn": "ইমেজ ও প্রফেশনাল পেজ ডিজাইন"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 8,
+        "title": {
+          "en": "Advanced MS Word Applications",
+          "bn": "অ্যাডভান্সড এমএস ওয়ার্ড অ্যাপ্লিকেশনস"
+        },
+        "duration": {
+          "en": "6 Sessions",
+          "bn": "৬টি সেশন"
+        },
+        "lessonsCount": 6,
+        "topics": [
+          {
+            "en": "Mail Merge",
+            "bn": "মেইল মার্জ"
+          },
+          {
+            "en": "Spell check",
+            "bn": "স্পেল চেক"
+          },
+          {
+            "en": "Find & Replace",
+            "bn": "ফাইন্ড ও রিপ্লেস"
+          },
+          {
+            "en": "WordArt",
+            "bn": "ওয়ার্ডআর্ট"
+          },
+          {
+            "en": "Footnotes",
+            "bn": "ফুটনোটস"
+          },
+          {
+            "en": "Table of contents and professional document creation",
+            "bn": "টেবিল অব কনটেন্টস ও প্রফেশনাল ডকুমেন্ট তৈরি"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 9,
+        "title": {
+          "en": "MS Word Practical Project",
+          "bn": "এমএস ওয়ার্ড প্র্যাকটিক্যাল প্রজেক্ট"
+        },
+        "duration": {
+          "en": "6 Sessions",
+          "bn": "৬টি সেশন"
+        },
+        "lessonsCount": 6,
+        "topics": [
+          {
+            "en": "Preparation of CVs",
+            "bn": "সিভি তৈরি"
+          },
+          {
+            "en": "Cover letters",
+            "bn": "কভার লেটার"
+          },
+          {
+            "en": "Applications",
+            "bn": "অ্যাপ্লিকেশন"
+          },
+          {
+            "en": "Official letters",
+            "bn": "অফিসিয়াল চিঠি"
+          },
+          {
+            "en": "Reports",
+            "bn": "রিপোর্ট"
+          },
+          {
+            "en": "Notices and business documents",
+            "bn": "নোটিশ ও বিজনেস ডকুমেন্টস"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 10,
+        "title": {
+          "en": "MS Excel Interface & Spreadsheet Fundamentals",
+          "bn": "এমএস এক্সেল ইন্টারফেস ও স্প্রেডশিট ফান্ডামেন্টালস"
+        },
+        "duration": {
+          "en": "8 Sessions",
+          "bn": "৮টি সেশন"
+        },
+        "lessonsCount": 8,
+        "topics": [
+          {
+            "en": "Excel interface",
+            "bn": "এক্সেল ইন্টারফেস"
+          },
+          {
+            "en": "Workbooks",
+            "bn": "ওয়ার্কবুক"
+          },
+          {
+            "en": "Worksheets",
+            "bn": "ওয়ার্কশিট"
+          },
+          {
+            "en": "Rows",
+            "bn": "রো (সারি)"
+          },
+          {
+            "en": "Columns",
+            "bn": "কলাম"
+          },
+          {
+            "en": "Cells",
+            "bn": "সেল"
+          },
+          {
+            "en": "Data entry",
+            "bn": "ডেটা এন্ট্রি"
+          },
+          {
+            "en": "Cell references and spreadsheet formatting",
+            "bn": "সেল রেফারেন্স ও স্প্রেডশিট ফরম্যাটিং"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 11,
+        "title": {
+          "en": "Excel Formatting & Data Organization",
+          "bn": "এক্সেল ফরম্যাটিং ও ডেটা অর্গানাইজেশন"
+        },
+        "duration": {
+          "en": "7 Sessions",
+          "bn": "৭টি সেশন"
+        },
+        "lessonsCount": 7,
+        "topics": [
+          {
+            "en": "Number formats",
+            "bn": "নাম্বার ফরম্যাট"
+          },
+          {
+            "en": "Alignment",
+            "bn": "অ্যালাইনমেন্ট"
+          },
+          {
+            "en": "Borders",
+            "bn": "বর্ডারস"
+          },
+          {
+            "en": "Styles",
+            "bn": "স্টাইলস"
+          },
+          {
+            "en": "Worksheet management",
+            "bn": "ওয়ার্কশিট ম্যানেজমেন্ট"
+          },
+          {
+            "en": "Freeze panes",
+            "bn": "ফ্রিজ পেনস"
+          },
+          {
+            "en": "Print settings and page setup",
+            "bn": "প্রিন্ট সেটিংস ও পেজ সেটআপ"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 12,
+        "title": {
+          "en": "Excel Formulas & Basic Functions",
+          "bn": "এক্সেল ফর্মুলা ও বেসিক ফাংশনস"
+        },
+        "duration": {
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
+          {
+            "en": "Formula structure and use of SUM",
+            "bn": "ফর্মুলা স্ট্রাকচার ও SUM এর ব্যবহার"
+          },
+          {
+            "en": "AVERAGE",
+            "bn": "AVERAGE ফাংশন"
+          },
+          {
+            "en": "COUNT",
+            "bn": "COUNT ফাংশন"
+          },
+          {
+            "en": "MAX and MIN functions with practical exercises",
+            "bn": "MAX ও MIN ফাংশন এবং প্র্যাকটিক্যাল অনুশীলন"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 13,
+        "title": {
+          "en": "Logical & Date Functions in Excel",
+          "bn": "এক্সেলে লজিক্যাল ও ডেট ফাংশনস"
+        },
+        "duration": {
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
+          {
+            "en": "IF",
+            "bn": "IF ফাংশন"
+          },
+          {
+            "en": "AND",
+            "bn": "AND ফাংশন"
+          },
+          {
+            "en": "OR and basic date functions",
+            "bn": "OR ও বেসিক ডেট ফাংশনস"
+          },
+          {
+            "en": "Applying logical formulas to routine office data",
+            "bn": "অফিসের দৈনন্দিন ডেটায় লজিক্যাল ফর্মুলার প্রয়োগ"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 14,
+        "title": {
+          "en": "Advanced Excel Functions",
+          "bn": "অ্যাডভান্সড এক্সেল ফাংশনস"
+        },
+        "duration": {
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
         },
         "lessonsCount": 5,
         "topics": [
           {
-            "en": "PowerPoint Masterclass: Slide Layouts, Infographics & Corporate Themes",
-            "bn": "পাওয়ারপয়েন্ট: স্লাইড ডিজাইন ও ইনফোগ্রাফিক্স"
+            "en": "VLOOKUP",
+            "bn": "VLOOKUP"
           },
           {
-            "en": "Transitions, Custom Animations, Audio/Video Integration & Presenter View",
-            "bn": "ট্রানজিশন, অ্যানিমেশন ও ভিডিও যুক্ত করা"
+            "en": "XLOOKUP",
+            "bn": "XLOOKUP"
           },
           {
-            "en": "Microsoft Outlook: Email Composition, Signatures, Rules & Calendar Scheduling",
-            "bn": "আউটলুক: ইমেইল সিগনেচার ও মিটিং ক্যালেন্ডার"
+            "en": "COUNTIF",
+            "bn": "COUNTIF"
           },
           {
-            "en": "Govt Computer Test / MOS Certification Mock Practical Examination",
-            "bn": "সরকারি কম্পিউটার পরীক্ষা ও এমওএস মক টেস্ট"
+            "en": "SUMIF",
+            "bn": "SUMIF"
+          },
+          {
+            "en": "IFERROR and essential text functions with practical datasets",
+            "bn": "IFERROR ও প্রয়োজনীয় টেক্সট ফাংশন (প্র্যাকটিক্যাল ডেটাসেটসহ)"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 15,
+        "title": {
+          "en": "Excel Data Management & Analysis",
+          "bn": "এক্সেল ডেটা ম্যানেজমেন্ট ও অ্যানালাইসিস"
+        },
+        "duration": {
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
+        },
+        "lessonsCount": 5,
+        "topics": [
+          {
+            "en": "Sorting",
+            "bn": "সর্টিং"
+          },
+          {
+            "en": "Filtering",
+            "bn": "ফিল্টারিং"
+          },
+          {
+            "en": "Data validation",
+            "bn": "ডেটা ভ্যালিডেশন"
+          },
+          {
+            "en": "Conditional formatting",
+            "bn": "কন্ডিশনাল ফরম্যাটিং"
+          },
+          {
+            "en": "Sheet protection and data management techniques",
+            "bn": "শিট প্রোটেকশন ও ডেটা ম্যানেজমেন্ট টেকনিকস"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 16,
+        "title": {
+          "en": "Excel Charts & Data Visualization",
+          "bn": "এক্সেল চার্ট ও ডেটা ভিজ্যুয়ালাইজেশন"
+        },
+        "duration": {
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
+        },
+        "lessonsCount": 3,
+        "topics": [
+          {
+            "en": "Creating and formatting charts",
+            "bn": "চার্ট তৈরি ও ফরম্যাটিং"
+          },
+          {
+            "en": "Selecting suitable chart types",
+            "bn": "উপযুক্ত চার্ট টাইপ নির্বাচন"
+          },
+          {
+            "en": "Presenting data and preparing visual summaries",
+            "bn": "ডেটা উপস্থাপন ও ভিজ্যুয়াল সামারি তৈরি"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 17,
+        "title": {
+          "en": "Excel Practical Project",
+          "bn": "এক্সেল প্র্যাকটিক্যাল প্রজেক্ট"
+        },
+        "duration": {
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
+        },
+        "lessonsCount": 5,
+        "topics": [
+          {
+            "en": "Preparation of salary sheets",
+            "bn": "স্যালারি শিট তৈরি"
+          },
+          {
+            "en": "Attendance sheets",
+            "bn": "অ্যাটেনডেন্স শিট"
+          },
+          {
+            "en": "Result sheets",
+            "bn": "রেজাল্ট শিট"
+          },
+          {
+            "en": "Electricity bills",
+            "bn": "ইলেকট্রিসিটি বিল"
+          },
+          {
+            "en": "Calendars and business reports",
+            "bn": "ক্যালেন্ডার ও বিজনেস রিপোর্ট"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 18,
+        "title": {
+          "en": "PowerPoint Fundamentals & Slide Creation",
+          "bn": "পাওয়ারপয়েন্ট ফান্ডামেন্টালস ও স্লাইড তৈরি"
+        },
+        "duration": {
+          "en": "6 Sessions",
+          "bn": "৬টি সেশন"
+        },
+        "lessonsCount": 6,
+        "topics": [
+          {
+            "en": "Presentation creation",
+            "bn": "প্রেজেন্টেশন তৈরি"
+          },
+          {
+            "en": "Slide layouts",
+            "bn": "স্লাইড লেআউট"
+          },
+          {
+            "en": "Themes",
+            "bn": "থিমস"
+          },
+          {
+            "en": "Templates",
+            "bn": "টেমপ্লেট"
+          },
+          {
+            "en": "Text formatting",
+            "bn": "টেক্সট ফরম্যাটিং"
+          },
+          {
+            "en": "Slide management and presentation structure",
+            "bn": "স্লাইড ম্যানেজমেন্ট ও প্রেজেন্টেশন স্ট্রাকচার"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 19,
+        "title": {
+          "en": "PowerPoint Design & Visual Elements",
+          "bn": "পাওয়ারপয়েন্ট ডিজাইন ও ভিজ্যুয়াল এলিমেন্টস"
+        },
+        "duration": {
+          "en": "7 Sessions",
+          "bn": "৭টি সেশন"
+        },
+        "lessonsCount": 7,
+        "topics": [
+          {
+            "en": "Images",
+            "bn": "ইমেজ"
+          },
+          {
+            "en": "Tables",
+            "bn": "টেবিল"
+          },
+          {
+            "en": "Charts",
+            "bn": "চার্ট"
+          },
+          {
+            "en": "SmartArt",
+            "bn": "স্মার্টআর্ট"
+          },
+          {
+            "en": "Shapes",
+            "bn": "শেপস"
+          },
+          {
+            "en": "Alignment",
+            "bn": "অ্যালাইনমেন্ট"
+          },
+          {
+            "en": "Visual hierarchy and professional slide design",
+            "bn": "ভিজ্যুয়াল হায়ারার্কি ও প্রফেশনাল স্লাইড ডিজাইন"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 20,
+        "title": {
+          "en": "PowerPoint Multimedia & Slide Master",
+          "bn": "পাওয়ারপয়েন্ট মাল্টিমিডিয়া ও স্লাইড মাস্টার"
+        },
+        "duration": {
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
+        },
+        "lessonsCount": 5,
+        "topics": [
+          {
+            "en": "Slide Master",
+            "bn": "স্লাইড মাস্টার"
+          },
+          {
+            "en": "Audio",
+            "bn": "অডিও"
+          },
+          {
+            "en": "Video",
+            "bn": "ভিডিও"
+          },
+          {
+            "en": "Consistent layouts",
+            "bn": "কনসিস্টেন্ট লেআউট"
+          },
+          {
+            "en": "Reusable templates and multimedia integration",
+            "bn": "রিইউজেবল টেমপ্লেট ও মাল্টিমিডিয়া ইন্টিগ্রেশন"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 21,
+        "title": {
+          "en": "PowerPoint Animation & Presentation Delivery",
+          "bn": "পাওয়ারপয়েন্ট অ্যানিমেশন ও প্রেজেন্টেশন ডেলিভারি"
+        },
+        "duration": {
+          "en": "6 Sessions",
+          "bn": "৬টি সেশন"
+        },
+        "lessonsCount": 6,
+        "topics": [
+          {
+            "en": "Transitions",
+            "bn": "ট্রানজিশনস"
+          },
+          {
+            "en": "Animations",
+            "bn": "অ্যানিমেশনস"
+          },
+          {
+            "en": "Timing",
+            "bn": "টাইমিং"
+          },
+          {
+            "en": "Speaker notes",
+            "bn": "স্পিকার নোটস"
+          },
+          {
+            "en": "Handouts",
+            "bn": "হ্যান্ডআউটস"
+          },
+          {
+            "en": "Presenter View and professional business presentations",
+            "bn": "প্রেজেন্টার ভিউ ও প্রফেশনাল বিজনেস প্রেজেন্টেশন"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 22,
+        "title": {
+          "en": "MS Access & Database Fundamentals",
+          "bn": "এমএস অ্যাক্সেস ও ডেটাবেস ফান্ডামেন্টালস"
+        },
+        "duration": {
+          "en": "6 Sessions",
+          "bn": "৬টি সেশন"
+        },
+        "lessonsCount": 6,
+        "topics": [
+          {
+            "en": "Database concepts",
+            "bn": "ডেটাবেস ধারণা"
+          },
+          {
+            "en": "Tables",
+            "bn": "টেবিল"
+          },
+          {
+            "en": "Fields",
+            "bn": "ফিল্ডস"
+          },
+          {
+            "en": "Records",
+            "bn": "রেকর্ডস"
+          },
+          {
+            "en": "Primary keys",
+            "bn": "প্রাইমারি কি"
+          },
+          {
+            "en": "Data types and relationships",
+            "bn": "ডেটা টাইপ ও রিলেশনশিপ"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 23,
+        "title": {
+          "en": "Access Queries, Forms & Data Validation",
+          "bn": "অ্যাক্সেস কোয়েরি, ফর্ম ও ডেটা ভ্যালিডেশন"
+        },
+        "duration": {
+          "en": "2 Sessions",
+          "bn": "২টি সেশন"
+        },
+        "lessonsCount": 2,
+        "topics": [
+          {
+            "en": "Creating queries and forms",
+            "bn": "কোয়েরি ও ফর্ম তৈরি"
+          },
+          {
+            "en": "Setting validation rules and managing database records",
+            "bn": "ভ্যালিডেশন রুল সেট করা ও ডেটাবেস রেকর্ড ম্যানেজমেন্ট"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 24,
+        "title": {
+          "en": "Access Reports, Macros & Database Management",
+          "bn": "অ্যাক্সেস রিপোর্ট, ম্যাক্রো ও ডেটাবেস ম্যানেজমেন্ট"
+        },
+        "duration": {
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
+        },
+        "lessonsCount": 3,
+        "topics": [
+          {
+            "en": "Creating reports",
+            "bn": "রিপোর্ট তৈরি"
+          },
+          {
+            "en": "Introductory macros",
+            "bn": "ম্যাক্রো পরিচিতি"
+          },
+          {
+            "en": "Database management practices",
+            "bn": "ডেটাবেস ম্যানেজমেন্ট অনুশীলন"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 25,
+        "title": {
+          "en": "MS Access Practical Project",
+          "bn": "এমএস অ্যাক্সেস প্র্যাকটিক্যাল প্রজেক্ট"
+        },
+        "duration": {
+          "en": "2 Sessions",
+          "bn": "২টি সেশন"
+        },
+        "lessonsCount": 2,
+        "topics": [
+          {
+            "en": "Development of basic student information",
+            "bn": "বেসিক স্টুডেন্ট ইনফরমেশন ডেটাবেস তৈরি"
+          },
+          {
+            "en": "Result management and inventory databases",
+            "bn": "রেজাল্ট ম্যানেজমেন্ট ও ইনভেন্টরি ডেটাবেস"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 26,
+        "title": {
+          "en": "MS Outlook & Email Management",
+          "bn": "এমএস আউটলুক ও ইমেইল ম্যানেজমেন্ট"
+        },
+        "duration": {
+          "en": "6 Sessions",
+          "bn": "৬টি সেশন"
+        },
+        "lessonsCount": 6,
+        "topics": [
+          {
+            "en": "Outlook setup",
+            "bn": "আউটলুক সেটআপ"
+          },
+          {
+            "en": "Composing",
+            "bn": "ইমেইল কম্পোজ করা"
+          },
+          {
+            "en": "Sending and receiving emails",
+            "bn": "ইমেইল পাঠানো ও গ্রহণ"
+          },
+          {
+            "en": "Attachments",
+            "bn": "অ্যাটাচমেন্টস"
+          },
+          {
+            "en": "Folders",
+            "bn": "ফোল্ডারস"
+          },
+          {
+            "en": "Signatures and professional email etiquette",
+            "bn": "সিগনেচার ও প্রফেশনাল ইমেইল এটিকেট"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 27,
+        "title": {
+          "en": "Outlook Calendar, Contacts & Tasks",
+          "bn": "আউটলুক ক্যালেন্ডার, কন্টাক্টস ও টাস্কস"
+        },
+        "duration": {
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
+        },
+        "lessonsCount": 5,
+        "topics": [
+          {
+            "en": "Calendar management",
+            "bn": "ক্যালেন্ডার ম্যানেজমেন্ট"
+          },
+          {
+            "en": "Meeting scheduling",
+            "bn": "মিটিং শিডিউলিং"
+          },
+          {
+            "en": "Contacts",
+            "bn": "কন্টাক্টস"
+          },
+          {
+            "en": "Appointments",
+            "bn": "অ্যাপয়েন্টমেন্টস"
+          },
+          {
+            "en": "Task tracking and professional communication",
+            "bn": "টাস্ক ট্র্যাকিং ও প্রফেশনাল কমিউনিকেশন"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 28,
+        "title": {
+          "en": "Internet, Gmail & Online Communication",
+          "bn": "ইন্টারনেট, জিমেইল ও অনলাইন কমিউনিকেশন"
+        },
+        "duration": {
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
+          {
+            "en": "Web browsing",
+            "bn": "ওয়েব ব্রাউজিং"
+          },
+          {
+            "en": "Gmail",
+            "bn": "জিমেইল"
+          },
+          {
+            "en": "Online communication",
+            "bn": "অনলাইন কমিউনিকেশন"
+          },
+          {
+            "en": "Email organization and safe internet practices",
+            "bn": "ইমেইল অর্গানাইজেশন ও নিরাপদ ইন্টারনেট ব্যবহার"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 29,
+        "title": {
+          "en": "Cloud Storage & Online Collaboration",
+          "bn": "ক্লাউড স্টোরেজ ও অনলাইন কোলাবরেশন"
+        },
+        "duration": {
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
+        },
+        "lessonsCount": 5,
+        "topics": [
+          {
+            "en": "File sharing",
+            "bn": "ফাইল শেয়ারিং"
+          },
+          {
+            "en": "Cloud storage",
+            "bn": "ক্লাউড স্টোরেজ"
+          },
+          {
+            "en": "Google Drive",
+            "bn": "গুগল ড্রাইভ"
+          },
+          {
+            "en": "OneDrive",
+            "bn": "ওয়ানড্রাইভ"
+          },
+          {
+            "en": "Permissions and digital collaboration",
+            "bn": "পারমিশন ও ডিজিটাল কোলাবরেশন"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 30,
+        "title": {
+          "en": "Google Docs for Documentation",
+          "bn": "ডকুমেন্টেশনের জন্য গুগল ডক্স"
+        },
+        "duration": {
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
+        },
+        "lessonsCount": 5,
+        "topics": [
+          {
+            "en": "Google Docs for document creation",
+            "bn": "গুগল ডক্সে ডকুমেন্ট তৈরি"
+          },
+          {
+            "en": "Editing",
+            "bn": "এডিটিং"
+          },
+          {
+            "en": "Formatting",
+            "bn": "ফরম্যাটিং"
+          },
+          {
+            "en": "Sharing",
+            "bn": "শেয়ারিং"
+          },
+          {
+            "en": "Comments and collaborative documentation",
+            "bn": "কমেন্টস ও কোলাবোরেটিভ ডকুমেন্টেশন"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 31,
+        "title": {
+          "en": "Google Sheets for Spreadsheets",
+          "bn": "স্প্রেডশিটের জন্য গুগল শিটস"
+        },
+        "duration": {
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
+        },
+        "lessonsCount": 5,
+        "topics": [
+          {
+            "en": "Google Sheets for data entry",
+            "bn": "গুগল শিটসে ডেটা এন্ট্রি"
+          },
+          {
+            "en": "Formulas",
+            "bn": "ফর্মুলা"
+          },
+          {
+            "en": "Formatting",
+            "bn": "ফরম্যাটিং"
+          },
+          {
+            "en": "Sorting",
+            "bn": "সর্টিং"
+          },
+          {
+            "en": "Filtering and collaborative spreadsheet work",
+            "bn": "ফিল্টারিং ও কোলাবোরেটিভ স্প্রেডশিট কাজ"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 32,
+        "title": {
+          "en": "Google Slides & Google Forms",
+          "bn": "গুগল স্লাইডস ও গুগল ফর্মস"
+        },
+        "duration": {
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
+        },
+        "lessonsCount": 3,
+        "topics": [
+          {
+            "en": "Google Slides for presentations",
+            "bn": "প্রেজেন্টেশনের জন্য গুগল স্লাইডস"
+          },
+          {
+            "en": "Google Forms for online forms",
+            "bn": "অনলাইন ফর্মের জন্য গুগল ফর্মস"
+          },
+          {
+            "en": "Surveys and data collection",
+            "bn": "সার্ভে ও ডেটা কালেকশন"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 33,
+        "title": {
+          "en": "AI-Powered Office Productivity",
+          "bn": "এআই-পাওয়ার্ড অফিস প্রোডাক্টিভিটি"
+        },
+        "duration": {
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
+          {
+            "en": "Introduction to ChatGPT and Google Gemini",
+            "bn": "চ্যাটজিপিটি ও গুগল জেমিনি পরিচিতি"
+          },
+          {
+            "en": "Workplace efficiency",
+            "bn": "কর্মক্ষেত্রের দক্ষতা বৃদ্ধি"
+          },
+          {
+            "en": "Documentation",
+            "bn": "ডকুমেন্টেশন"
+          },
+          {
+            "en": "Drafting and productivity support",
+            "bn": "ড্রাফটিং ও প্রোডাক্টিভিটি সাপোর্ট"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 34,
+        "title": {
+          "en": "Integrated Office Productivity & Automation",
+          "bn": "ইন্টিগ্রেটেড অফিস প্রোডাক্টিভিটি ও অটোমেশন"
+        },
+        "duration": {
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
+        },
+        "lessonsCount": 5,
+        "topics": [
+          {
+            "en": "Combined practical exercises using Word",
+            "bn": "ওয়ার্ড ব্যবহার করে সমন্বিত প্র্যাকটিক্যাল অনুশীলন"
+          },
+          {
+            "en": "Excel",
+            "bn": "এক্সেল"
+          },
+          {
+            "en": "PowerPoint",
+            "bn": "পাওয়ারপয়েন্ট"
+          },
+          {
+            "en": "Access and Outlook",
+            "bn": "অ্যাক্সেস ও আউটলুক"
+          },
+          {
+            "en": "Business documentation and office automation",
+            "bn": "বিজনেস ডকুমেন্টেশন ও অফিস অটোমেশন"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 35,
+        "title": {
+          "en": "Capstone Project Development & Practical Assessment",
+          "bn": "ক্যাপস্টোন প্রজেক্ট ডেভেলপমেন্ট ও প্র্যাকটিক্যাল অ্যাসেসমেন্ট"
+        },
+        "duration": {
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
+        },
+        "lessonsCount": 5,
+        "topics": [
+          {
+            "en": "Integrated project using Word",
+            "bn": "ওয়ার্ড ব্যবহার করে সমন্বিত প্রজেক্ট"
+          },
+          {
+            "en": "Excel",
+            "bn": "এক্সেল"
+          },
+          {
+            "en": "PowerPoint and Google Forms",
+            "bn": "পাওয়ারপয়েন্ট ও গুগল ফর্মস"
+          },
+          {
+            "en": "Practical tasks",
+            "bn": "প্র্যাকটিক্যাল টাস্ক"
+          },
+          {
+            "en": "Problem solving and project preparation",
+            "bn": "প্রবলেম সলভিং ও প্রজেক্ট প্রস্তুতি"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 36,
+        "title": {
+          "en": "Final Assessment, Project Presentation & Course Review",
+          "bn": "ফাইনাল অ্যাসেসমেন্ট, প্রজেক্ট প্রেজেন্টেশন ও কোর্স রিভিউ"
+        },
+        "duration": {
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
+        },
+        "lessonsCount": 5,
+        "topics": [
+          {
+            "en": "Final practical examination",
+            "bn": "ফাইনাল প্র্যাকটিক্যাল পরীক্ষা"
+          },
+          {
+            "en": "Project submission",
+            "bn": "প্রজেক্ট সাবমিশন"
+          },
+          {
+            "en": "Presentation",
+            "bn": "প্রেজেন্টেশন"
+          },
+          {
+            "en": "Demonstration",
+            "bn": "ডেমনস্ট্রেশন"
+          },
+          {
+            "en": "Course review and Q&A",
+            "bn": "কোর্স রিভিউ ও প্রশ্নোত্তর (Q&A)"
           }
         ]
       }
@@ -15791,6 +16957,80 @@ export const coursesData: CourseDetail[] = [
           "bn": "সরকারি কম্পিউটার পরীক্ষায় ফুল মার্কস পেয়েছি। মেইল মার্জ ও এক্সেলের ক্লাসগুলো অনেক কাজে লেগেছে।"
         },
         "date": "1 Week Ago"
+      }
+    ],
+    "careerOpportunities": [
+      {
+        "category": {
+          "en": "Office Executive / Administrative Assistant",
+          "bn": "অফিস এক্সিকিউটিভ / অ্যাডমিনিস্ট্রেটিভ অ্যাসিস্ট্যান্ট"
+        },
+        "items": [
+          {
+            "en": "Corporate offices, business organizations and administrative departments.",
+            "bn": "কর্পোরেট অফিস, ব্যবসা প্রতিষ্ঠান এবং প্রশাসনিক বিভাগ।"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Data Entry Operator",
+          "bn": "ডেটা এন্ট্রি অপারেটর"
+        },
+        "items": [
+          {
+            "en": "Data entry, record management and office documentation roles.",
+            "bn": "ডেটা এন্ট্রি, রেকর্ড ম্যানেজমেন্ট এবং অফিস ডকুমেন্টেশন পদ।"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Virtual Assistant",
+          "bn": "ভার্চুয়াল অ্যাসিস্ট্যান্ট"
+        },
+        "items": [
+          {
+            "en": "Upwork, Fiverr and international remote office support projects.",
+            "bn": "আপওয়ার্ক, ফাইবার এবং আন্তর্জাতিক রিমোট অফিস সাপোর্ট প্রজেক্ট।"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Microsoft Office Specialist",
+          "bn": "মাইক্রোসফট অফিস স্পেশালিস্ট"
+        },
+        "items": [
+          {
+            "en": "Professional document creation, spreadsheet analysis and presentation design.",
+            "bn": "প্রফেশনাল ডকুমেন্ট তৈরি, স্প্রেডশিট অ্যানালাইসিস এবং প্রেজেন্টেশন ডিজাইন।"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Office Data Management & Reporting",
+          "bn": "অফিস ডেটা ম্যানেজমেন্ট ও রিপোর্টিং"
+        },
+        "items": [
+          {
+            "en": "Business reporting, data organization, salary sheets and inventory management.",
+            "bn": "বিজনেস রিপোর্টিং, ডেটা অর্গানাইজেশন, স্যালারি শিট এবং ইনভেন্টরি ম্যানেজমেন্ট।"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Freelancing & Digital Productivity Services",
+          "bn": "ফ্রিল্যান্সিং ও ডিজিটাল প্রোডাক্টিভিটি সার্ভিসেস"
+        },
+        "items": [
+          {
+            "en": "Online document formatting, Excel data management, presentation design and Google Workspace services.",
+            "bn": "অনলাইন ডকুমেন্ট ফরম্যাটিং, এক্সেল ডেটা ম্যানেজমেন্ট, প্রেজেন্টেশন ডিজাইন এবং গুগল ওয়ার্কস্পেস সেবা।"
+          }
+        ]
       }
     ]
   },
