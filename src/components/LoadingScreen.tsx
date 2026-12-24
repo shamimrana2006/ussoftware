@@ -186,11 +186,11 @@ export default function LoadingScreen({ children }: { children?: React.ReactNode
                 transition={{ duration: 0.5 }}
                 className="flex items-center justify-center mb-6"
               >
-                <div className="bg-[#081520]/80 backdrop-blur-xl px-7 py-3 rounded-2xl border border-white/10 shadow-[0_0_30px_rgba(0,135,68,0.25)]">
+                <div className="bg-white px-7 py-3.5 rounded-2xl border border-white/80 shadow-[0_0_35px_rgba(0,135,68,0.35)]">
                   <img
                     src="/logo/logo.png"
                     alt="U S Software Logo"
-                    className="w-[160px] sm:w-[190px] h-auto object-contain drop-shadow-[0_2px_10px_rgba(0,135,68,0.4)]"
+                    className="w-[160px] sm:w-[190px] h-auto object-contain"
                   />
                 </div>
               </motion.div>
