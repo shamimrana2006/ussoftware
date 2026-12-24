@@ -1476,8 +1476,8 @@ export const coursesData: CourseDetail[] = [
       "bn": "৩৬টি ক্লাস (সপ্তাহে ৩ দিন)"
     },
     "classesCount": {
-      "en": "7 Modules • 36 Classes",
-      "bn": "৭টি মডিউল • ৩৬টি ক্লাস"
+      "en": "36 Modules • 136 Sessions",
+      "bn": "৩৬টি মডিউল • ১৩৬টি সেশন"
     },
     "image": "/images/course thumbnail/Digital Marketing.jpg",
     "instructor": {
@@ -1622,291 +1622,421 @@ export const coursesData: CourseDetail[] = [
       {
         "moduleNumber": 1,
         "title": {
-          "en": "MODULE 01: DIGITAL MARKETING & SOCIAL MEDIA MARKETING",
-          "bn": "মডিউল ০১: ডিজিটাল মার্কেটিং ও সোশ্যাল মিডিয়া মার্কেটিং"
+          "en": "Digital Marketing Fundamentals",
+          "bn": "ডিজিটাল মার্কেটিং ফান্ডামেন্টালস"
         },
         "duration": {
-          "en": "Classes 01–11",
-          "bn": "ক্লাস ০১–১১"
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
         },
-        "lessonsCount": 11,
+        "lessonsCount": 4,
         "topics": [
           {
-            "en": "Introduction to Digital Marketing",
+            "en": "Introduction to digital marketing",
             "bn": "ডিজিটাল মার্কেটিং পরিচিতি"
           },
           {
-            "en": "Career Opportunities and Market Scope",
-            "bn": "ক্যারিয়ারের সুযোগ ও বাজার পরিসর"
+            "en": "Career opportunities",
+            "bn": "ক্যারিয়ারের সুযোগ"
           },
           {
-            "en": "Traditional Marketing vs. Digital Marketing",
-            "bn": "ট্র্যাডিশনাল মার্কেটিং বনাম ডিজিটাল মার্কেটিং"
+            "en": "Market scope",
+            "bn": "বাজারের পরিসর"
           },
           {
-            "en": "AI-Driven Marketing Trends",
-            "bn": "এআই-ড্রিভেন মার্কেটিং ট্রেন্ডস"
-          },
-          {
-            "en": "Facebook Page Creation",
-            "bn": "ফেসবুক পেজ তৈরি"
-          },
-          {
-            "en": "Facebook Marketplace",
-            "bn": "ফেসবুক মার্কেটপ্লেস"
-          },
-          {
-            "en": "Logo and Banner Design Using Canva",
-            "bn": "ক্যানভা দিয়ে লোগো ও ব্যানার ডিজাইন"
-          },
-          {
-            "en": "Page Customization",
-            "bn": "পেজ কাস্টমাইজেশন"
-          },
-          {
-            "en": "AI-Assisted Content Ideas",
-            "bn": "এআই-সহায়ক কনটেন্ট আইডিয়া"
-          },
-          {
-            "en": "Facebook Post Boosting",
-            "bn": "ফেসবুক পোস্ট বুস্টিং"
-          },
-          {
-            "en": "Advertising and Promotion",
-            "bn": "বিজ্ঞাপন ও প্রমোশন"
-          },
-          {
-            "en": "Meta Business Suite",
-            "bn": "মেটা বিজনেস স্যুট"
-          },
-          {
-            "en": "AI-Assisted Ad Copy Creation",
-            "bn": "এআই-সহায়ক অ্যাড কপি তৈরি"
-          },
-          {
-            "en": "Business Manager Setup",
-            "bn": "বিজনেস ম্যানেজার সেটআপ"
-          },
-          {
-            "en": "Ad Account Creation",
-            "bn": "অ্যাড অ্যাকাউন্ট তৈরি"
-          },
-          {
-            "en": "Domain Verification",
-            "bn": "ডোমেইন ভেরিফিকেশন"
-          },
-          {
-            "en": "Meta Pixel Setup",
-            "bn": "মেটা পিক্সেল সেটআপ"
-          },
-          {
-            "en": "Tracking Fundamentals",
-            "bn": "ট্র্যাকিং ফান্ডামেন্টালস"
-          },
-          {
-            "en": "Traffic and Awareness Campaigns",
-            "bn": "ট্র্যাফিক ও অ্যাওয়ারনেস ক্যাম্পেইন"
-          },
-          {
-            "en": "Ad Copy Creation",
-            "bn": "অ্যাড কপি তৈরি"
-          },
-          {
-            "en": "Campaign Setup",
-            "bn": "ক্যাম্পেইন সেটআপ"
-          },
-          {
-            "en": "Audience Research",
-            "bn": "অডিয়েন্স রিসার্চ"
-          },
-          {
-            "en": "AI-Powered Campaign Planning",
-            "bn": "এআই-পাওয়ার্ড ক্যাম্পেইন প্ল্যানিং"
-          },
-          {
-            "en": "Multiple Ad Setup",
-            "bn": "মাল্টিপল অ্যাড সেটআপ"
-          },
-          {
-            "en": "Sales Campaigns",
-            "bn": "সেলস ক্যাম্পেইন"
-          },
-          {
-            "en": "Custom and Lookalike Audiences",
-            "bn": "কাস্টম ও লুকঅ্যালাইক অডিয়েন্স"
-          },
-          {
-            "en": "Facebook Marketing Funnels",
-            "bn": "ফেসবুক মার্কেটিং ফানেল"
-          },
-          {
-            "en": "Campaign Optimization",
-            "bn": "ক্যাম্পেইন অপ্টিমাইজেশন"
-          },
-          {
-            "en": "Instagram Account Setup",
-            "bn": "ইনস্টাগ্রাম অ্যাকাউন্ট সেটআপ"
-          },
-          {
-            "en": "Hashtag Research",
-            "bn": "হ্যাশট্যাগ রিসার্চ"
-          },
-          {
-            "en": "Marketing Tools",
-            "bn": "মার্কেটিং টুলস"
-          },
-          {
-            "en": "Engagement Strategies",
-            "bn": "এনগেজমেন্ট স্ট্র্যাটেজি"
-          },
-          {
-            "en": "Practical Campaign Execution",
-            "bn": "প্র্যাকটিক্যাল ক্যাম্পেইন এক্সিকিউশন"
-          },
-          {
-            "en": "Influencer Research",
-            "bn": "ইনফ্লুয়েন্সার রিসার্চ"
-          },
-          {
-            "en": "Audience Analysis",
-            "bn": "অডিয়েন্স অ্যানালাইসিস"
-          },
-          {
-            "en": "Collaboration Strategies",
-            "bn": "কোলাবরেশন স্ট্র্যাটেজি"
-          },
-          {
-            "en": "AI-Assisted Influencer Discovery",
-            "bn": "এআই-সহায়ক ইনফ্লুয়েন্সার ডিসকভারি"
-          },
-          {
-            "en": "Account Setup and Management",
-            "bn": "অ্যাকাউন্ট সেটআপ ও ম্যানেজমেন্ট"
-          },
-          {
-            "en": "Hashtag Research",
-            "bn": "হ্যাশট্যাগ রিসার্চ"
-          },
-          {
-            "en": "Engagement Growth Strategies",
-            "bn": "এনগেজমেন্ট গ্রোথ স্ট্র্যাটেজি"
-          },
-          {
-            "en": "X Ads",
-            "bn": "এক্স অ্যাডস"
-          },
-          {
-            "en": "Business Account Setup",
-            "bn": "বিজনেস অ্যাকাউন্ট সেটআপ"
-          },
-          {
-            "en": "Traffic Generation",
-            "bn": "ট্র্যাফিক জেনারেশন"
-          },
-          {
-            "en": "Pinterest Analytics",
-            "bn": "পিন্টারেস্ট অ্যানালিটিক্স"
-          },
-          {
-            "en": "Pinterest Ads",
-            "bn": "পিন্টারেস্ট অ্যাডস"
-          },
-          {
-            "en": "Visual Content Optimization",
-            "bn": "ভিজ্যুয়াল কনটেন্ট অপ্টিমাইজেশন"
-          },
-          {
-            "en": "Profile Optimization",
-            "bn": "প্রোফাইল অপ্টিমাইজেশন"
-          },
-          {
-            "en": "Lead Generation",
-            "bn": "লিড জেনারেশন"
-          },
-          {
-            "en": "Company Page Setup",
-            "bn": "কোম্পানি পেজ সেটআপ"
-          },
-          {
-            "en": "Professional Networking",
-            "bn": "প্রফেশনাল নেটওয়ার্কিং"
-          },
-          {
-            "en": "Job Search Strategies",
-            "bn": "জব সার্চ স্ট্র্যাটেজি"
+            "en": "Traditional vs. digital marketing and AI-driven marketing trends",
+            "bn": "ট্র্যাডিশনাল বনাম ডিজিটাল মার্কেটিং ও এআই-ড্রিভেন মার্কেটিং ট্রেন্ডস"
           }
         ]
       },
       {
         "moduleNumber": 2,
         "title": {
-          "en": "MODULE 02: LEAD GENERATION, EMAIL MARKETING & FREELANCING",
-          "bn": "মডিউল ০২: লিড জেনারেশন, ইমেইল মার্কেটিং ও ফ্রিল্যান্সিং"
+          "en": "Social Media Marketing",
+          "bn": "সোশ্যাল মিডিয়া মার্কেটিং"
         },
         "duration": {
-          "en": "Classes 12–17",
-          "bn": "ক্লাস ১২–১৭"
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
         },
-        "lessonsCount": 6,
+        "lessonsCount": 4,
         "topics": [
           {
-            "en": "Finding Potential Buyers",
+            "en": "Facebook Page creation",
+            "bn": "ফেসবুক পেজ তৈরি"
+          },
+          {
+            "en": "Marketplace",
+            "bn": "মার্কেটপ্লেস"
+          },
+          {
+            "en": "Logo/banner design using Canva",
+            "bn": "ক্যানভা দিয়ে লোগো/ব্যানার ডিজাইন"
+          },
+          {
+            "en": "Page customization and AI-assisted content ideas",
+            "bn": "পেজ কাস্টমাইজেশন ও এআই-সহায়ক কনটেন্ট আইডিয়া"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 3,
+        "title": {
+          "en": "Facebook Marketing",
+          "bn": "ফেসবুক মার্কেটিং"
+        },
+        "duration": {
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
+        },
+        "lessonsCount": 3,
+        "topics": [
+          {
+            "en": "Post boosting",
+            "bn": "পোস্ট বুস্টিং"
+          },
+          {
+            "en": "Advertising promotion",
+            "bn": "বিজ্ঞাপন প্রমোশন"
+          },
+          {
+            "en": "Meta Business Suite and AI-assisted ad copy creation",
+            "bn": "মেটা বিজনেস স্যুট ও এআই-সহায়ক অ্যাড কপি তৈরি"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 4,
+        "title": {
+          "en": "Facebook Business Manager & Setup",
+          "bn": "ফেসবুক বিজনেস ম্যানেজার ও সেটআপ"
+        },
+        "duration": {
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
+          {
+            "en": "Business Manager setup",
+            "bn": "বিজনেস ম্যানেজার সেটআপ"
+          },
+          {
+            "en": "Ad account creation",
+            "bn": "অ্যাড অ্যাকাউন্ট তৈরি"
+          },
+          {
+            "en": "Domain verification",
+            "bn": "ডোমেইন ভেরিফিকেশন"
+          },
+          {
+            "en": "Meta Pixel setup and tracking fundamentals",
+            "bn": "মেটা পিক্সেল সেটআপ ও ট্র্যাকিং ফান্ডামেন্টালস"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 5,
+        "title": {
+          "en": "Facebook Ads Campaign Management",
+          "bn": "ফেসবুক অ্যাডস ক্যাম্পেইন ম্যানেজমেন্ট"
+        },
+        "duration": {
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
+          {
+            "en": "Traffic and awareness campaigns",
+            "bn": "ট্রাফিক ও অ্যাওয়ারনেস ক্যাম্পেইন"
+          },
+          {
+            "en": "Ad copy creation",
+            "bn": "অ্যাড কপি তৈরি"
+          },
+          {
+            "en": "Campaign setup",
+            "bn": "ক্যাম্পেইন সেটআপ"
+          },
+          {
+            "en": "Audience research and AI-powered campaign planning",
+            "bn": "অডিয়েন্স রিসার্চ ও এআই-পাওয়ার্ড ক্যাম্পেইন প্ল্যানিং"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 6,
+        "title": {
+          "en": "Advanced Facebook Advertising",
+          "bn": "অ্যাডভান্সড ফেসবুক অ্যাডভার্টাইজিং"
+        },
+        "duration": {
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
+          {
+            "en": "Multiple ad setup",
+            "bn": "মাল্টিপল অ্যাড সেটআপ"
+          },
+          {
+            "en": "Sales campaigns",
+            "bn": "সেলস ক্যাম্পেইন"
+          },
+          {
+            "en": "Custom and lookalike audiences",
+            "bn": "কাস্টম ও লুকঅ্যালাইক অডিয়েন্স"
+          },
+          {
+            "en": "Facebook marketing funnels and campaign optimization",
+            "bn": "ফেসবুক মার্কেটিং ফানেল ও ক্যাম্পেইন অপ্টিমাইজেশন"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 7,
+        "title": {
+          "en": "Instagram Marketing",
+          "bn": "ইনস্টাগ্রাম মার্কেটিং"
+        },
+        "duration": {
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
+          {
+            "en": "Account setup",
+            "bn": "অ্যাকাউন্ট সেটআপ"
+          },
+          {
+            "en": "Hashtag research",
+            "bn": "হ্যাশট্যাগ রিসার্চ"
+          },
+          {
+            "en": "Marketing tools",
+            "bn": "মার্কেটিং টুলস"
+          },
+          {
+            "en": "Engagement strategies and practical campaign execution",
+            "bn": "এনগেজমেন্ট স্ট্র্যাটেজি ও প্র্যাকটিক্যাল ক্যাম্পেইন বাস্তবায়ন"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 8,
+        "title": {
+          "en": "Instagram Influencer Marketing",
+          "bn": "ইনস্টাগ্রাম ইনফ্লুয়েন্সার মার্কেটিং"
+        },
+        "duration": {
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
+        },
+        "lessonsCount": 3,
+        "topics": [
+          {
+            "en": "Influencer research",
+            "bn": "ইনফ্লুয়েন্সার রিসার্চ"
+          },
+          {
+            "en": "Audience analysis",
+            "bn": "অডিয়েন্স অ্যানালাইসিস"
+          },
+          {
+            "en": "Collaboration strategies and AI-assisted influencer discovery",
+            "bn": "কোলাবরেশন স্ট্র্যাটেজি ও এআই-সহায়ক ইনফ্লুয়েন্সার ডিসকভারি"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 9,
+        "title": {
+          "en": "X (Twitter) Marketing",
+          "bn": "এক্স (টুইটার) মার্কেটিং"
+        },
+        "duration": {
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
+        },
+        "lessonsCount": 3,
+        "topics": [
+          {
+            "en": "Account setup and management",
+            "bn": "অ্যাকাউন্ট সেটআপ ও ম্যানেজমেন্ট"
+          },
+          {
+            "en": "Hashtag research",
+            "bn": "হ্যাশট্যাগ রিসার্চ"
+          },
+          {
+            "en": "Engagement growth strategies and X Ads",
+            "bn": "এনগেজমেন্ট গ্রোথ স্ট্র্যাটেজি ও এক্স অ্যাডস"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 10,
+        "title": {
+          "en": "Pinterest Marketing",
+          "bn": "পিন্টারেস্ট মার্কেটিং"
+        },
+        "duration": {
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
+          {
+            "en": "Business account setup",
+            "bn": "বিজনেস অ্যাকাউন্ট সেটআপ"
+          },
+          {
+            "en": "Traffic generation",
+            "bn": "ট্রাফিক জেনারেশন"
+          },
+          {
+            "en": "Analytics",
+            "bn": "অ্যানালিটিক্স"
+          },
+          {
+            "en": "Pinterest Ads and visual content optimization",
+            "bn": "পিন্টারেস্ট অ্যাডস ও ভিজ্যুয়াল কনটেন্ট অপ্টিমাইজেশন"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 11,
+        "title": {
+          "en": "LinkedIn Marketing",
+          "bn": "লিংকডইন মার্কেটিং"
+        },
+        "duration": {
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
+          {
+            "en": "Profile optimization",
+            "bn": "প্রোফাইল অপ্টিমাইজেশন"
+          },
+          {
+            "en": "Lead generation",
+            "bn": "লিড জেনারেশন"
+          },
+          {
+            "en": "Company page setup",
+            "bn": "কোম্পানি পেজ সেটআপ"
+          },
+          {
+            "en": "Professional networking and job search strategies",
+            "bn": "প্রফেশনাল নেটওয়ার্কিং ও জব সার্চ স্ট্র্যাটেজি"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 12,
+        "title": {
+          "en": "Out-of-Marketplace Marketing Strategies",
+          "bn": "আউট-অফ-মার্কেটপ্লেস মার্কেটিং স্ট্র্যাটেজিস"
+        },
+        "duration": {
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
+        },
+        "lessonsCount": 3,
+        "topics": [
+          {
+            "en": "Finding potential buyers",
             "bn": "সম্ভাব্য বায়ার খুঁজে বের করা"
           },
           {
-            "en": "Hidden Marketing Techniques",
-            "bn": "হিডেন মার্কেটিং টেকনিক"
+            "en": "Hidden marketing techniques",
+            "bn": "হিডেন মার্কেটিং টেকনিকস"
           },
           {
-            "en": "Client Acquisition Strategies",
-            "bn": "ক্লায়েন্ট অ্যাকুইজিশন স্ট্র্যাটেজি"
-          },
+            "en": "Client acquisition strategies and lead discovery tools",
+            "bn": "ক্লায়েন্ট অ্যাকুইজিশন স্ট্র্যাটেজি ও লিড ডিসকভারি টুলস"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 13,
+        "title": {
+          "en": "Professional Lead Generation",
+          "bn": "প্রফেশনাল লিড জেনারেশন"
+        },
+        "duration": {
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
           {
-            "en": "Lead Discovery Tools",
-            "bn": "লিড ডিসকভারি টুলস"
-          },
-          {
-            "en": "Targeted Lead Acquisition",
+            "en": "Targeted lead acquisition",
             "bn": "টার্গেটেড লিড অ্যাকুইজিশন"
           },
           {
-            "en": "Advanced Search Queries",
-            "bn": "অ্যাডভান্সড সার্চ কোয়েরি"
+            "en": "Advanced search queries",
+            "bn": "অ্যাডভান্সড সার্চ কোয়েরিজ"
           },
           {
-            "en": "CRM Tools",
+            "en": "CRM tools",
             "bn": "সিআরএম টুলস"
           },
           {
-            "en": "Manual Lead Research",
-            "bn": "ম্যানুয়াল লিড রিসার্চ"
-          },
+            "en": "Manual lead research and AI-assisted prospect research",
+            "bn": "ম্যানুয়াল লিড রিসার্চ ও এআই-সহায়ক প্রসপেক্ট রিসার্চ"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 14,
+        "title": {
+          "en": "B2C Email Marketing",
+          "bn": "বিটুসি ইমেইল মার্কেটিং"
+        },
+        "duration": {
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
           {
-            "en": "AI-Assisted Prospect Research",
-            "bn": "এআই-সহায়ক প্রসপেক্ট রিসার্চ"
-          },
-          {
-            "en": "Niche Targeting",
+            "en": "Niche targeting",
             "bn": "নিশ টার্গেটিং"
           },
           {
-            "en": "Email List Creation",
+            "en": "Email list creation",
             "bn": "ইমেইল লিস্ট তৈরি"
           },
           {
-            "en": "Email Marketing Tools",
+            "en": "Email marketing tools",
             "bn": "ইমেইল মার্কেটিং টুলস"
           },
           {
-            "en": "Campaign Strategies",
-            "bn": "ক্যাম্পেইন স্ট্র্যাটেজি"
-          },
+            "en": "Campaign strategies and AI-assisted email writing",
+            "bn": "ক্যাম্পেইন স্ট্র্যাটেজি ও এআই-সহায়ক ইমেইল রাইটিং"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 15,
+        "title": {
+          "en": "B2B Email Marketing",
+          "bn": "বিটুবি ইমেইল মার্কেটিং"
+        },
+        "duration": {
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
           {
-            "en": "AI-Assisted Email Writing",
-            "bn": "এআই-সহায়ক ইমেইল রাইটিং"
-          },
-          {
-            "en": "B2B Lead Generation",
+            "en": "B2B lead generation",
             "bn": "বিটুবি লিড জেনারেশন"
           },
           {
@@ -1914,135 +2044,171 @@ export const coursesData: CourseDetail[] = [
             "bn": "লিংকডইন সেলস নেভিগেটর"
           },
           {
-            "en": "Paid Data Research Tools",
+            "en": "Paid data research tools",
             "bn": "পেইড ডেটা রিসার্চ টুলস"
           },
           {
-            "en": "Prospect Targeting",
-            "bn": "প্রসপেক্ট টার্গেটিং"
-          },
-          {
-            "en": "Personalized Outreach",
-            "bn": "পার্সোনালাইজড আউটরিচ"
-          },
-          {
-            "en": "Marketplace Account Setup",
-            "bn": "মার্কেটপ্লেস অ্যাকাউন্ট সেটআপ"
-          },
-          {
-            "en": "IP and Account Security Considerations",
-            "bn": "আইপি ও অ্যাকাউন্ট সিকিউরিটি"
-          },
-          {
-            "en": "Project Creation",
-            "bn": "প্রজেক্ট তৈরি"
-          },
-          {
-            "en": "Service Marketing",
-            "bn": "সার্ভিস মার্কেটিং"
-          },
-          {
-            "en": "Buyer Engagement",
-            "bn": "বায়ার এনগেজমেন্ট"
-          },
-          {
-            "en": "Domain Analysis",
-            "bn": "ডোমেইন অ্যানালাইসিস"
-          },
-          {
-            "en": "Expired Domain Research",
-            "bn": "এক্সপায়ার্ড ডোমেইন রিসার্চ"
-          },
-          {
-            "en": "Live Projects",
-            "bn": "লাইভ প্রজেক্ট"
-          },
-          {
-            "en": "Practical Use of Free and Paid Tools",
-            "bn": "ফ্রি ও পেইড টুলসের ব্যবহারিক প্রয়োগ"
+            "en": "Prospect targeting and personalized outreach",
+            "bn": "প্রসপেক্ট টার্গেটিং ও পার্সোনালাইজড আউটরিচ"
           }
         ]
       },
       {
-        "moduleNumber": 3,
+        "moduleNumber": 16,
         "title": {
-          "en": "MODULE 03: CMS & WORDPRESS WEBSITE DEVELOPMENT",
-          "bn": "মডিউল ০৩: সিএমএস ও ওয়ার্ডপ্রেস ওয়েবসাইট ডেভেলপমেন্ট"
+          "en": "Freelancing Marketplace Fundamentals",
+          "bn": "ফ্রিল্যান্সিং মার্কেটপ্লেস ফান্ডামেন্টালস"
         },
         "duration": {
-          "en": "Classes 18–20",
-          "bn": "ক্লাস ১৮–২০"
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
+          {
+            "en": "Account setup",
+            "bn": "অ্যাকাউন্ট সেটআপ"
+          },
+          {
+            "en": "IP and account security considerations",
+            "bn": "আইপি ও অ্যাকাউন্ট সিকিউরিটি বিবেচনা"
+          },
+          {
+            "en": "Project creation",
+            "bn": "প্রজেক্ট তৈরি"
+          },
+          {
+            "en": "Service marketing and buyer engagement",
+            "bn": "সার্ভিস মার্কেটিং ও বায়ার এনগেজমেন্ট"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 17,
+        "title": {
+          "en": "Expired Domain Research",
+          "bn": "এক্সপায়ার্ড ডোমেইন রিসার্চ"
+        },
+        "duration": {
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
         },
         "lessonsCount": 3,
         "topics": [
           {
-            "en": "CMS Concepts",
-            "bn": "সিএমএস ধারণা"
+            "en": "Domain analysis",
+            "bn": "ডোমেইন অ্যানালাইসিস"
           },
           {
-            "en": "Domain and Hosting",
-            "bn": "ডোমেইন ও হোস্টিং"
+            "en": "Expired domain research",
+            "bn": "এক্সপায়ার্ড ডোমেইন রিসার্চ"
           },
           {
-            "en": "WordPress Installation",
-            "bn": "ওয়ার্ডপ্রেস ইনস্টলেশন"
-          },
-          {
-            "en": "Website Creation",
-            "bn": "ওয়েবসাইট তৈরি"
-          },
-          {
-            "en": "WordPress Dashboard Introduction",
-            "bn": "ওয়ার্ডপ্রেস ড্যাশবোর্ড পরিচিতি"
-          },
-          {
-            "en": "Website Customization",
-            "bn": "ওয়েবসাইট কাস্টমাইজেশন"
-          },
-          {
-            "en": "Themes and Plugins",
-            "bn": "থিম ও প্লাগইন"
-          },
-          {
-            "en": "Frontend vs. Backend Differences",
-            "bn": "ফ্রন্টএন্ড বনাম ব্যাকএন্ড পার্থক্য"
-          },
-          {
-            "en": "WooCommerce Setup",
-            "bn": "উকমার্স সেটআপ"
-          },
-          {
-            "en": "Product Uploads",
-            "bn": "প্রোডাক্ট আপলোড"
-          },
-          {
-            "en": "Online Store Customization",
-            "bn": "অনলাইন স্টোর কাস্টমাইজেশন"
-          },
-          {
-            "en": "Payment Integration",
-            "bn": "পেমেন্ট ইন্টিগ্রেশন"
+            "en": "Live projects and practical use of free and paid tools",
+            "bn": "লাইভ প্রজেক্ট ও ফ্রি/পেইড টুলসের ব্যবহারিক প্রয়োগ"
           }
         ]
       },
       {
-        "moduleNumber": 4,
+        "moduleNumber": 18,
         "title": {
-          "en": "MODULE 04: SEARCH ENGINE OPTIMIZATION (SEO)",
-          "bn": "মডিউল ০৪: সার্চ ইঞ্জিন অপ্টিমাইজেশন (এসইও)"
+          "en": "CMS & WordPress Fundamentals",
+          "bn": "সিএমএস ও ওয়ার্ডপ্রেস ফান্ডামেন্টালস"
         },
         "duration": {
-          "en": "Classes 21–27",
-          "bn": "ক্লাস ২১–২৭"
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
         },
-        "lessonsCount": 7,
+        "lessonsCount": 3,
         "topics": [
           {
-            "en": "SEO Overview",
+            "en": "CMS concepts",
+            "bn": "সিএমএস ধারণা"
+          },
+          {
+            "en": "Domain and hosting",
+            "bn": "ডোমেইন ও হোস্টিং"
+          },
+          {
+            "en": "WordPress installation and website creation",
+            "bn": "ওয়ার্ডপ্রেস ইনস্টলেশন ও ওয়েবসাইট তৈরি"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 19,
+        "title": {
+          "en": "WordPress Website Design",
+          "bn": "ওয়ার্ডপ্রেস ওয়েবসাইট ডিজাইন"
+        },
+        "duration": {
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
+          {
+            "en": "Dashboard introduction",
+            "bn": "ড্যাশবোর্ড পরিচিতি"
+          },
+          {
+            "en": "Website customization",
+            "bn": "ওয়েবসাইট কাস্টমাইজেশন"
+          },
+          {
+            "en": "Themes",
+            "bn": "থিমস"
+          },
+          {
+            "en": "Plugins and frontend/backend differences",
+            "bn": "প্লাগইন ও ফ্রন্টএন্ড/ব্যাকএন্ড পার্থক্য"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 20,
+        "title": {
+          "en": "WordPress E-Commerce Website Development",
+          "bn": "ওয়ার্ডপ্রেস ই-কমার্স ওয়েবসাইট ডেভেলপমেন্ট"
+        },
+        "duration": {
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
+        },
+        "lessonsCount": 3,
+        "topics": [
+          {
+            "en": "WooCommerce setup",
+            "bn": "উকমার্স সেটআপ"
+          },
+          {
+            "en": "Product uploads",
+            "bn": "প্রোডাক্ট আপলোড"
+          },
+          {
+            "en": "Store customization and payment integration",
+            "bn": "স্টোর কাস্টমাইজেশন ও পেমেন্ট ইন্টিগ্রেশন"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 21,
+        "title": {
+          "en": "SEO Fundamentals",
+          "bn": "এসইও ফান্ডামেন্টালস"
+        },
+        "duration": {
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
+          {
+            "en": "SEO overview",
             "bn": "এসইও ওভারভিউ"
           },
           {
-            "en": "Website Auditing",
+            "en": "Website auditing",
             "bn": "ওয়েবসাইট অডিটিং"
           },
           {
@@ -2050,177 +2216,257 @@ export const coursesData: CourseDetail[] = [
             "bn": "ব্যাকলিংকস"
           },
           {
-            "en": "SEO Analysis",
-            "bn": "এসইও অ্যানালাইসিস"
-          },
+            "en": "SEO analysis and professional auditing tools",
+            "bn": "এসইও অ্যানালাইসিস ও প্রফেশনাল অডিটিং টুলস"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 22,
+        "title": {
+          "en": "Keyword Research & Analysis",
+          "bn": "কিওয়ার্ড রিসার্চ ও অ্যানালাইসিস"
+        },
+        "duration": {
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
+        },
+        "lessonsCount": 3,
+        "topics": [
           {
-            "en": "Professional Auditing Tools",
-            "bn": "প্রফেশনাল অডিটিং টুলস"
-          },
-          {
-            "en": "Step-by-Step Keyword Research",
+            "en": "Step-by-step keyword research",
             "bn": "ধাপে ধাপে কিওয়ার্ড রিসার্চ"
           },
           {
-            "en": "Profitable Keyword Identification",
-            "bn": "লাভজনক কিওয়ার্ড নির্বাচন"
+            "en": "Profitable keyword identification",
+            "bn": "লাভজনক কিওয়ার্ড শনাক্তকরণ"
           },
           {
-            "en": "Search Intent",
-            "bn": "সার্চ ইনটেন্ট"
-          },
+            "en": "Search intent and free and paid tools",
+            "bn": "সার্চ ইন্টেন্ট ও ফ্রি/পেইড টুলস"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 23,
+        "title": {
+          "en": "AI-Powered Content Writing",
+          "bn": "এআই-পাওয়ার্ড কনটেন্ট রাইটিং"
+        },
+        "duration": {
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
+        },
+        "lessonsCount": 5,
+        "topics": [
           {
-            "en": "Free and Paid Keyword Research Tools",
-            "bn": "ফ্রি ও পেইড কিওয়ার্ড রিসার্চ টুলস"
-          },
-          {
-            "en": "AI Content Creation",
+            "en": "AI content creation",
             "bn": "এআই কনটেন্ট তৈরি"
           },
           {
-            "en": "Keyword Optimization",
+            "en": "Keyword optimization",
             "bn": "কিওয়ার্ড অপ্টিমাইজেশন"
           },
           {
-            "en": "ChatGPT and Google Gemini",
-            "bn": "চ্যাটজিপিটি ও গুগল জেমিনি"
+            "en": "ChatGPT",
+            "bn": "চ্যাটজিপিটি"
           },
           {
-            "en": "Content Planning",
-            "bn": "কনটেন্ট প্ল্যানিং"
+            "en": "Gemini",
+            "bn": "জেমিনি"
           },
           {
-            "en": "Practical AI Writing Techniques",
-            "bn": "ব্যবহারিক এআই রাইটিং টেকনিক"
-          },
+            "en": "Content planning and practical AI writing techniques",
+            "bn": "কনটেন্ট প্ল্যানিং ও প্র্যাকটিক্যাল এআই রাইটিং টেকনিকস"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 24,
+        "title": {
+          "en": "On-Page SEO Optimization",
+          "bn": "অন-পেজ এসইও অপ্টিমাইজেশন"
+        },
+        "duration": {
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
+        },
+        "lessonsCount": 5,
+        "topics": [
           {
-            "en": "Title and Meta Tag Optimization",
+            "en": "Title and meta tag optimization",
             "bn": "টাইটেল ও মেটা ট্যাগ অপ্টিমাইজেশন"
           },
           {
-            "en": "Heading Structure",
-            "bn": "হেডিং স্ট্রাকচার"
+            "en": "Headings",
+            "bn": "হেডিংস"
           },
           {
-            "en": "Internal and External Linking",
-            "bn": "ইন্টারনাল ও এক্সটারনাল লিংকিং"
+            "en": "Internal/external links",
+            "bn": "ইন্টারনাল/এক্সটার্নাল লিংকস"
           },
           {
-            "en": "Image Optimization",
+            "en": "Image optimization",
             "bn": "ইমেজ অপ্টিমাইজেশন"
           },
           {
-            "en": "Website Speed Optimization",
-            "bn": "ওয়েবসাইট স্পিড অপ্টিমাইজেশন"
-          },
+            "en": "Website speed and Yoast/Rank Math",
+            "bn": "ওয়েবসাইট স্পিড ও ইয়োস্ট/র‍্যাংক ম্যাথ"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 25,
+        "title": {
+          "en": "Off-Page SEO",
+          "bn": "অফ-পেজ এসইও"
+        },
+        "duration": {
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
           {
-            "en": "Yoast SEO and Rank Math",
-            "bn": "ইয়োস্ট এসইও ও র‍্যাঙ্ক ম্যাথ"
-          },
-          {
-            "en": "Blog Commenting",
+            "en": "Blog commenting",
             "bn": "ব্লগ কমেন্টিং"
           },
           {
-            "en": "Social Bookmarking",
+            "en": "Social bookmarking",
             "bn": "সোশ্যাল বুকমার্কিং"
           },
           {
-            "en": "Forum Posting",
+            "en": "Forum posting",
             "bn": "ফোরাম পোস্টিং"
           },
           {
-            "en": "Backlink Development",
-            "bn": "ব্যাকলিংক ডেভেলপমেন্ট"
-          },
+            "en": "Backlink development and link-building strategies",
+            "bn": "ব্যাকলিংক ডেভেলপমেন্ট ও লিংক-বিল্ডিং স্ট্র্যাটেজি"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 26,
+        "title": {
+          "en": "Advanced Off-Page & Technical SEO",
+          "bn": "অ্যাডভান্সড অফ-পেজ ও টেকনিক্যাল এসইও"
+        },
+        "duration": {
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
+        },
+        "lessonsCount": 3,
+        "topics": [
           {
-            "en": "Link-Building Strategies",
-            "bn": "লিংক-বিল্ডিং স্ট্র্যাটেজি"
-          },
-          {
-            "en": "Profile Backlinks",
+            "en": "Profile backlinks",
             "bn": "প্রোফাইল ব্যাকলিংকস"
           },
           {
-            "en": "Guest Posting",
+            "en": "Guest posting",
             "bn": "গেস্ট পোস্টিং"
           },
           {
-            "en": "Advanced Link-Building",
-            "bn": "অ্যাডভান্সড লিংক-বিল্ডিং"
-          },
-          {
-            "en": "Technical SEO Strategies",
-            "bn": "টেকনিক্যাল এসইও স্ট্র্যাটেজি"
-          },
+            "en": "Advanced link-building and technical SEO strategies",
+            "bn": "অ্যাডভান্সড লিংক-বিল্ডিং ও টেকনিক্যাল এসইও স্ট্র্যাটেজি"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 27,
+        "title": {
+          "en": "Local SEO & Google Business Profile",
+          "bn": "লোকাল এসইও ও গুগল বিজনেস প্রোফাইল"
+        },
+        "duration": {
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
+        },
+        "lessonsCount": 3,
+        "topics": [
           {
             "en": "Google 3-Pack",
             "bn": "গুগল ৩-প্যাক"
           },
           {
-            "en": "Google Business Profile Optimization",
+            "en": "Google Business Profile optimization",
             "bn": "গুগল বিজনেস প্রোফাইল অপ্টিমাইজেশন"
           },
           {
-            "en": "Local Citations",
-            "bn": "লোকাল সাইটেশন"
-          },
-          {
-            "en": "Technical SEO Fundamentals",
-            "bn": "টেকনিক্যাল এসইও ফান্ডামেন্টালস"
+            "en": "Local citations and technical SEO fundamentals",
+            "bn": "লোকাল সাইটেশন ও টেকনিক্যাল এসইও ফান্ডামেন্টালস"
           }
         ]
       },
       {
-        "moduleNumber": 5,
+        "moduleNumber": 28,
         "title": {
-          "en": "MODULE 05: ADVANCED FREELANCING & GOOGLE ADS",
-          "bn": "মডিউল ০৫: অ্যাডভান্সড ফ্রিল্যান্সিং ও গুগল অ্যাডস"
+          "en": "Advanced Freelancing Marketplace",
+          "bn": "অ্যাডভান্সড ফ্রিল্যান্সিং মার্কেটপ্লেস"
         },
         "duration": {
-          "en": "Classes 28–32",
-          "bn": "ক্লাস ২৮–৩২"
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
         },
-        "lessonsCount": 5,
+        "lessonsCount": 4,
         "topics": [
           {
-            "en": "Project Bidding",
+            "en": "Project bidding",
             "bn": "প্রজেক্ট বিডিং"
           },
           {
-            "en": "Service Marketing",
+            "en": "Service marketing",
             "bn": "সার্ভিস মার্কেটিং"
           },
           {
-            "en": "Marketplace Account Management",
+            "en": "Marketplace account management",
             "bn": "মার্কেটপ্লেস অ্যাকাউন্ট ম্যানেজমেন্ট"
           },
           {
-            "en": "Profile Optimization",
-            "bn": "প্রোফাইল অপ্টিমাইজেশন"
-          },
+            "en": "Profile optimization and IP/security considerations",
+            "bn": "প্রোফাইল অপ্টিমাইজেশন ও আইপি/সিকিউরিটি বিবেচনা"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 29,
+        "title": {
+          "en": "Google Ads Fundamentals",
+          "bn": "গুগল অ্যাডস ফান্ডামেন্টালস"
+        },
+        "duration": {
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
+        },
+        "lessonsCount": 3,
+        "topics": [
           {
-            "en": "IP and Security Considerations",
-            "bn": "আইপি ও সিকিউরিটি বিবেচনা"
-          },
-          {
-            "en": "Google Ads Account Setup",
+            "en": "Google Ads account setup",
             "bn": "গুগল অ্যাডস অ্যাকাউন্ট সেটআপ"
           },
           {
-            "en": "Keyword Research",
+            "en": "Keyword research",
             "bn": "কিওয়ার্ড রিসার্চ"
           },
           {
-            "en": "Campaign Structure",
-            "bn": "ক্যাম্পেইন স্ট্রাকচার"
-          },
+            "en": "Campaign structure and advertising fundamentals",
+            "bn": "ক্যাম্পেইন স্ট্রাকচার ও অ্যাডভার্টাইজিং ফান্ডামেন্টালস"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 30,
+        "title": {
+          "en": "Google Ads Search Campaigns",
+          "bn": "গুগল অ্যাডস সার্চ ক্যাম্পেইনস"
+        },
+        "duration": {
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
+        },
+        "lessonsCount": 4,
+        "topics": [
           {
-            "en": "Advertising Fundamentals",
-            "bn": "অ্যাডভার্টাইজিং ফান্ডামেন্টালস"
-          },
-          {
-            "en": "Search Campaign Setup",
+            "en": "Search campaign setup",
             "bn": "সার্চ ক্যাম্পেইন সেটআপ"
           },
           {
@@ -2232,159 +2478,191 @@ export const coursesData: CourseDetail[] = [
             "bn": "হেডলাইনস"
           },
           {
-            "en": "Ad Copy Creation",
-            "bn": "অ্যাড কপি তৈরি"
-          },
+            "en": "Ad copy creation and practical campaign management",
+            "bn": "অ্যাড কপি তৈরি ও প্র্যাকটিক্যাল ক্যাম্পেইন ম্যানেজমেন্ট"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 31,
+        "title": {
+          "en": "Advanced Google Ads",
+          "bn": "অ্যাডভান্সড গুগল অ্যাডস"
+        },
+        "duration": {
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
+        },
+        "lessonsCount": 3,
+        "topics": [
           {
-            "en": "Practical Campaign Management",
-            "bn": "প্র্যাকটিক্যাল ক্যাম্পেইন ম্যানেজমেন্ট"
-          },
-          {
-            "en": "Keyword Match Types",
+            "en": "Keyword match types",
             "bn": "কিওয়ার্ড ম্যাচ টাইপস"
           },
           {
-            "en": "Display Advertising",
+            "en": "Display advertising",
             "bn": "ডিসপ্লে অ্যাডভার্টাইজিং"
           },
           {
-            "en": "Image Ad Creation",
-            "bn": "ইমেজ অ্যাড তৈরি"
-          },
+            "en": "Image ad creation and campaign execution",
+            "bn": "ইমেজ অ্যাড তৈরি ও ক্যাম্পেইন বাস্তবায়ন"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 32,
+        "title": {
+          "en": "Advanced Google Ads & Conversion Tracking",
+          "bn": "অ্যাডভান্সড গুগল অ্যাডস ও কনভার্সন ট্র্যাকিং"
+        },
+        "duration": {
+          "en": "3 Sessions",
+          "bn": "৩টি সেশন"
+        },
+        "lessonsCount": 3,
+        "topics": [
           {
-            "en": "Campaign Execution",
-            "bn": "ক্যাম্পেইন এক্সিকিউশন"
-          },
-          {
-            "en": "Discovery and Demand Gen Advertising",
+            "en": "Discovery and Demand Gen advertising",
             "bn": "ডিসকভারি ও ডিমান্ড জেন অ্যাডভার্টাইজিং"
           },
           {
-            "en": "Conversion Tracking",
+            "en": "Conversion tracking",
             "bn": "কনভার্সন ট্র্যাকিং"
           },
           {
-            "en": "Carousel Ads",
-            "bn": "ক্যারোসেল অ্যাডস"
-          },
-          {
-            "en": "Live Campaign Projects",
-            "bn": "লাইভ ক্যাম্পেইন প্রজেক্ট"
+            "en": "Carousel ads and live campaign projects",
+            "bn": "ক্যারোসেল অ্যাডস ও লাইভ ক্যাম্পেইন প্রজেক্ট"
           }
         ]
       },
       {
-        "moduleNumber": 6,
+        "moduleNumber": 33,
         "title": {
-          "en": "MODULE 06: YOUTUBE MARKETING & GOOGLE ANALYTICS TOOLS",
-          "bn": "মডিউল ০৬: ইউটিউব মার্কেটিং ও গুগল অ্যানালিটিক্স টুলস"
+          "en": "YouTube Marketing",
+          "bn": "ইউটিউব মার্কেটিং"
         },
         "duration": {
-          "en": "Classes 33–34",
-          "bn": "ক্লাস ৩৩–৩৪"
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
         },
-        "lessonsCount": 2,
+        "lessonsCount": 4,
         "topics": [
           {
-            "en": "YouTube Channel Setup",
-            "bn": "ইউটিউব চ্যানেল সেটআপ"
+            "en": "Channel setup",
+            "bn": "চ্যানেল সেটআপ"
           },
           {
-            "en": "Video Uploading",
+            "en": "Video uploading",
             "bn": "ভিডিও আপলোডিং"
           },
           {
-            "en": "Video Marketing Strategies",
+            "en": "Video marketing strategies",
             "bn": "ভিডিও মার্কেটিং স্ট্র্যাটেজি"
           },
           {
-            "en": "Paid Tools",
-            "bn": "পেইড টুলস"
-          },
-          {
-            "en": "YouTube Ads",
-            "bn": "ইউটিউব অ্যাডস"
-          },
-          {
-            "en": "Website Indexing",
-            "bn": "ওয়েবসাইট ইনডেক্সিং"
-          },
-          {
-            "en": "Site Performance",
-            "bn": "সাইট পারফরম্যান্স"
-          },
-          {
-            "en": "robots.txt",
-            "bn": "robots.txt"
-          },
-          {
-            "en": "Sitemap Submission",
-            "bn": "সাইটম্যাপ সাবমিশন"
-          },
-          {
-            "en": "Search Performance Monitoring",
-            "bn": "সার্চ পারফরম্যান্স মনিটরিং"
+            "en": "Paid tools and YouTube Ads",
+            "bn": "পেইড টুলস ও ইউটিউব অ্যাডস"
           }
         ]
       },
       {
-        "moduleNumber": 7,
+        "moduleNumber": 34,
         "title": {
-          "en": "MODULE 07: PROFESSIONAL FREELANCING & FINAL ASSESSMENT",
-          "bn": "মডিউল ০৭: প্রফেশনাল ফ্রিল্যান্সিং ও চূড়ান্ত মূল্যায়ন"
+          "en": "Google Search Console & Website Performance",
+          "bn": "গুগল সার্চ কনসোল ও ওয়েবসাইট পারফরম্যান্স"
         },
         "duration": {
-          "en": "Classes 35–36",
-          "bn": "ক্লাস ৩৫–৩৬"
+          "en": "4 Sessions",
+          "bn": "৪টি সেশন"
         },
-        "lessonsCount": 2,
+        "lessonsCount": 4,
         "topics": [
           {
-            "en": "Marketplace Account Setup",
+            "en": "Website indexing",
+            "bn": "ওয়েবসাইট ইনডেক্সিং"
+          },
+          {
+            "en": "Site performance",
+            "bn": "সাইট পারফরম্যান্স"
+          },
+          {
+            "en": "Robots.txt",
+            "bn": "Robots.txt"
+          },
+          {
+            "en": "Sitemap submission and search performance monitoring",
+            "bn": "সাইটম্যাপ সাবমিশন ও সার্চ পারফরম্যান্স মনিটরিং"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 35,
+        "title": {
+          "en": "Advanced Freelancing & Client Acquisition",
+          "bn": "অ্যাডভান্সড ফ্রিল্যান্সিং ও ক্লায়েন্ট অ্যাকুইজিশন"
+        },
+        "duration": {
+          "en": "5 Sessions",
+          "bn": "৫টি সেশন"
+        },
+        "lessonsCount": 5,
+        "topics": [
+          {
+            "en": "Marketplace account setup",
             "bn": "মার্কেটপ্লেস অ্যাকাউন্ট সেটআপ"
           },
           {
-            "en": "Project Bidding",
+            "en": "Project bidding",
             "bn": "প্রজেক্ট বিডিং"
           },
           {
-            "en": "Project Marketing",
+            "en": "Project marketing",
             "bn": "প্রজেক্ট মার্কেটিং"
           },
           {
-            "en": "IP Management",
+            "en": "IP management",
             "bn": "আইপি ম্যানেজমেন্ট"
           },
           {
-            "en": "Client Communication",
-            "bn": "ক্লায়েন্ট কমিউনিকেশন"
-          },
-          {
-            "en": "AI-Assisted Proposals",
-            "bn": "এআই-সহায়ক প্রপোজাল"
-          },
+            "en": "Client communication and AI-assisted proposals",
+            "bn": "ক্লায়েন্ট কমিউনিকেশন ও এআই-সহায়ক প্রপোজাল"
+          }
+        ]
+      },
+      {
+        "moduleNumber": 36,
+        "title": {
+          "en": "Problem-Solving & Final Assessment",
+          "bn": "প্রবলেম-সলভিং ও ফাইনাল অ্যাসেসমেন্ট"
+        },
+        "duration": {
+          "en": "6 Sessions",
+          "bn": "৬টি সেশন"
+        },
+        "lessonsCount": 6,
+        "topics": [
           {
             "en": "Open Q&A",
-            "bn": "ওপেন প্রশ্নোত্তর"
+            "bn": "ওপেন প্রশ্নোত্তর (Q&A)"
           },
           {
-            "en": "Live Troubleshooting",
+            "en": "Live troubleshooting",
             "bn": "লাইভ ট্রাবলশুটিং"
           },
           {
-            "en": "Course Recap",
+            "en": "Course recap",
             "bn": "কোর্স রিক্যাপ"
           },
           {
-            "en": "Practical Examination",
+            "en": "Practical examination",
             "bn": "প্র্যাকটিক্যাল পরীক্ষা"
           },
           {
-            "en": "Final Project Submission",
+            "en": "Final project submission",
             "bn": "ফাইনাল প্রজেক্ট সাবমিশন"
           },
           {
-            "en": "Performance Evaluation",
+            "en": "Performance evaluation",
             "bn": "পারফরম্যান্স মূল্যায়ন"
           }
         ]

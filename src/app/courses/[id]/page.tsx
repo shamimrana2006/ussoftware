@@ -20,6 +20,10 @@ import {
   ChevronDown,
   MessageCircle,
   Check,
+  Search,
+  X,
+  Layers,
+  ListChecks,
   User
 } from "lucide-react";
 
@@ -30,6 +34,7 @@ export default function CourseDetailsPage({ params }: { params: Promise<{ id: st
 
   const course: CourseDetail = getCourseById(id);
   const [activeTab, setActiveTab] = useState<"overview" | "curriculum" | "instructor">("overview");
+  const [moduleSearch, setModuleSearch] = useState("");
   const [expandedModules, setExpandedModules] = useState<number[]>(() =>
     course.curriculum.length > 0 ? [course.curriculum[0].moduleNumber] : []
   );
@@ -172,45 +177,46 @@ export default function CourseDetailsPage({ params }: { params: Promise<{ id: st
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             
             {/* LEFT COLUMN: TABS & DETAILS (8 COLS ON LG) */}
-            <div className="lg:col-span-8 space-y-6">
+            <div className="lg:col-span-8 min-w-0 space-y-6">
               
               {/* TABS NAVIGATION BAR */}
-              <div className="bg-white border border-slate-200/80 rounded-2xl p-1.5 flex items-center space-x-1 shadow-2xs">
+              <div className="bg-white border border-slate-200/80 rounded-2xl p-1 sm:p-1.5 grid grid-cols-3 gap-1 sm:gap-1.5 shadow-2xs">
                 
                 <button
                   onClick={() => setActiveTab("overview")}
-                  className={`flex-1 flex items-center justify-center space-x-2 py-3 px-4 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer ${
+                  className={`flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 py-2.5 sm:py-3 px-1.5 sm:px-4 rounded-xl text-[11px] sm:text-sm font-bold transition-all cursor-pointer min-w-0 leading-tight text-center ${
                     activeTab === "overview"
                       ? "bg-[#008744] text-white shadow-md shadow-emerald-700/20"
                       : "text-slate-600 hover:text-slate-900 hover:bg-slate-50"
                   }`}
                 >
-                  <LayoutGrid size={16} />
-                  <span>{isEn ? "Course Overview" : "কোর্স ওভারভিউ"}</span>
+                  <LayoutGrid size={16} className="flex-shrink-0" />
+                  <span className="sm:hidden truncate max-w-full">{isEn ? "Overview" : "ওভারভিউ"}</span>
+                  <span className="hidden sm:inline">{isEn ? "Course Overview" : "কোর্স ওভারভিউ"}</span>
                 </button>
 
                 <button
                   onClick={() => setActiveTab("curriculum")}
-                  className={`flex-1 flex items-center justify-center space-x-2 py-3 px-4 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer ${
+                  className={`flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 py-2.5 sm:py-3 px-1.5 sm:px-4 rounded-xl text-[11px] sm:text-sm font-bold transition-all cursor-pointer min-w-0 leading-tight text-center ${
                     activeTab === "curriculum"
                       ? "bg-[#008744] text-white shadow-md shadow-emerald-700/20"
                       : "text-slate-600 hover:text-slate-900 hover:bg-slate-50"
                   }`}
                 >
-                  <BookOpen size={16} />
-                  <span>{isEn ? "Curriculum" : "কারিকুলাম"}</span>
+                  <BookOpen size={16} className="flex-shrink-0" />
+                  <span className="truncate max-w-full">{isEn ? "Curriculum" : "কারিকুলাম"}</span>
                 </button>
 
                 <button
                   onClick={() => setActiveTab("instructor")}
-                  className={`flex-1 flex items-center justify-center space-x-2 py-3 px-4 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer ${
+                  className={`flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 py-2.5 sm:py-3 px-1.5 sm:px-4 rounded-xl text-[11px] sm:text-sm font-bold transition-all cursor-pointer min-w-0 leading-tight text-center ${
                     activeTab === "instructor"
                       ? "bg-[#008744] text-white shadow-md shadow-emerald-700/20"
                       : "text-slate-600 hover:text-slate-900 hover:bg-slate-50"
                   }`}
                 >
-                  <UserCheck size={16} />
-                  <span>{isEn ? "Instructor" : "ইনস্ট্রাক্টর"}</span>
+                  <UserCheck size={16} className="flex-shrink-0" />
+                  <span className="truncate max-w-full">{isEn ? "Instructor" : "ইনস্ট্রাক্টর"}</span>
                 </button>
 
               </div>
@@ -390,99 +396,214 @@ export default function CourseDetailsPage({ params }: { params: Promise<{ id: st
               {/* TAB CONTENT 2: CURRICULUM */}
               {activeTab === "curriculum" && (() => {
                 const showSubList = course.slug === "digital-marketing-with-seo";
+                const totalSessions = course.curriculum.reduce(
+                  (sum, m) => sum + (m.topics?.length || 0),
+                  0
+                );
+                const query = moduleSearch.trim().toLowerCase();
+                const filteredModules = showSubList && query
+                  ? course.curriculum.filter((mod) => {
+                      const inTitle =
+                        mod.title.en.toLowerCase().includes(query) ||
+                        mod.title.bn.toLowerCase().includes(query) ||
+                        `module ${mod.moduleNumber}`.includes(query);
+                      const inTopics = (mod.topics || []).some(
+                        (t) =>
+                          t.en.toLowerCase().includes(query) ||
+                          t.bn.toLowerCase().includes(query)
+                      );
+                      return inTitle || inTopics;
+                    })
+                  : course.curriculum;
+
+                const bnDigits = (n: number) =>
+                  String(n).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[Number(d)]);
+
                 return (
                   <motion.div
                     initial={{ opacity: 0, y: 10 }}
                     animate={{ opacity: 1, y: 0 }}
-                    className="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-8 shadow-2xs space-y-6"
+                    className="bg-white rounded-2xl border border-slate-200/80 p-5 sm:p-8 shadow-2xs space-y-6"
                   >
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-5">
                       <div>
                         <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
                           {isEn ? "Course Modules" : "কোর্স মডিউলসমূহ"}
                         </h2>
                         <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                          {course.curriculum.length} {isEn ? "Comprehensive Modules" : "টি বিস্তৃত মডিউল"} • {course.classesCount[isEn ? "en" : "bn"]}
+                          {showSubList
+                            ? isEn
+                              ? `Structured into ${course.curriculum.length} modules & ${totalSessions} hands-on sessions`
+                              : `${bnDigits(course.curriculum.length)}টি মডিউল ও ${bnDigits(totalSessions)}টি প্র্যাকটিক্যাল সেশনে সাজানো`
+                            : `${course.curriculum.length} ${isEn ? "Comprehensive Modules" : "টি বিস্তৃত মডিউল"} • ${course.classesCount[isEn ? "en" : "bn"]}`}
                         </p>
                       </div>
 
                       {showSubList && (
-                        <button
-                          type="button"
-                          onClick={toggleAllModules}
-                          className="text-xs font-bold text-[#008744] hover:text-[#007038] bg-emerald-50 hover:bg-emerald-100/80 border border-emerald-200/80 px-3.5 py-2 rounded-xl transition-colors cursor-pointer"
-                        >
-                          {allExpanded
-                            ? (isEn ? "Collapse All" : "সব বন্ধ করুন")
-                            : (isEn ? "Expand All" : "সব খুলুন")}
-                        </button>
+                        <div className="flex flex-wrap items-center gap-2">
+                          <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700 bg-slate-100 px-3 py-1.5 rounded-lg">
+                            <Layers size={14} className="text-[#008744]" />
+                            {isEn ? `${course.curriculum.length} Modules` : `${bnDigits(course.curriculum.length)}টি মডিউল`}
+                          </span>
+                          <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700 bg-slate-100 px-3 py-1.5 rounded-lg">
+                            <ListChecks size={14} className="text-[#008744]" />
+                            {isEn ? `${totalSessions} Sessions` : `${bnDigits(totalSessions)}টি সেশন`}
+                          </span>
+                          <button
+                            type="button"
+                            onClick={toggleAllModules}
+                            className="text-xs font-bold text-[#008744] hover:text-[#007038] bg-emerald-50 hover:bg-emerald-100/80 border border-emerald-200/80 px-3.5 py-1.5 rounded-lg transition-colors cursor-pointer"
+                          >
+                            {allExpanded
+                              ? (isEn ? "Collapse All" : "সব বন্ধ করুন")
+                              : (isEn ? "Expand All" : "সব খুলুন")}
+                          </button>
+                        </div>
                       )}
                     </div>
 
                     {showSubList ? (
-                      <div className="grid grid-cols-1 gap-4">
-                        {course.curriculum.map((mod) => {
-                          const isExpanded = expandedModules.includes(mod.moduleNumber);
-                          const hasTopics = mod.topics && mod.topics.length > 0;
-
-                          return (
-                            <div
-                              key={mod.moduleNumber}
-                              className="border border-slate-200/80 rounded-2xl overflow-hidden bg-white shadow-2xs transition-colors"
+                      <div className="space-y-4">
+                        {/* Search bar for quick module/session lookup */}
+                        <div className="relative">
+                          <Search
+                            size={16}
+                            className="text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+                          />
+                          <input
+                            type="text"
+                            value={moduleSearch}
+                            onChange={(e) => setModuleSearch(e.target.value)}
+                            placeholder={
+                              isEn
+                                ? "Search modules or sessions (e.g. SEO, Facebook Ads, WordPress)..."
+                                : "মডিউল বা সেশন খুঁজুন (যেমন: SEO, ফেসবুক অ্যাডস, ওয়ার্ডপ্রেস)..."
+                            }
+                            className="w-full pl-10 pr-9 py-2.5 text-xs sm:text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:bg-white focus:border-[#008744] focus:ring-2 focus:ring-emerald-100 transition-all text-slate-800 placeholder:text-slate-400"
+                          />
+                          {moduleSearch && (
+                            <button
+                              type="button"
+                              onClick={() => setModuleSearch("")}
+                              aria-label={isEn ? "Clear search" : "সার্চ মুছুন"}
+                              className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-md text-slate-400 hover:text-slate-700 hover:bg-slate-200/70 transition-colors cursor-pointer"
                             >
-                              <button
-                                type="button"
-                                onClick={() => toggleModule(mod.moduleNumber)}
-                                className="w-full group flex items-center justify-between p-4 sm:p-5 bg-slate-50/80 hover:bg-emerald-50/40 text-left transition-colors cursor-pointer"
-                                aria-expanded={isExpanded}
-                              >
-                                <div className="flex items-center space-x-3.5 sm:space-x-4 pr-3 min-w-0">
-                                  <span
-                                    className={`w-9 h-9 sm:w-10 sm:h-10 rounded-xl text-xs sm:text-sm font-black flex items-center justify-center flex-shrink-0 transition-colors duration-200 shadow-2xs ${
-                                      isExpanded
-                                        ? "bg-[#008744] text-white"
-                                        : "bg-[#008744]/10 text-[#008744] group-hover:bg-[#008744] group-hover:text-white"
-                                    }`}
-                                  >
-                                    {String(mod.moduleNumber).padStart(2, "0")}
-                                  </span>
-                                  <div className="min-w-0">
-                                    <h3 className={`font-bold text-sm sm:text-base transition-colors ${isExpanded ? "text-[#008744]" : "text-slate-900 group-hover:text-[#008744]"}`}>
-                                      {mod.title[isEn ? "en" : "bn"]}
-                                    </h3>
-                                    <p className="text-[11px] sm:text-xs text-slate-500 mt-0.5 font-medium">
-                                      {mod.duration[isEn ? "en" : "bn"]}
-                                      {hasTopics ? ` • ${mod.topics.length} ${isEn ? "Topics" : "টি টপিক"}` : ""}
-                                    </p>
-                                  </div>
-                                </div>
+                              <X size={14} />
+                            </button>
+                          )}
+                        </div>
 
-                                <ChevronDown
-                                  size={18}
-                                  className={`text-slate-400 flex-shrink-0 transition-transform duration-200 ${
-                                    isExpanded ? "rotate-180 text-[#008744]" : ""
+                        {filteredModules.length === 0 ? (
+                          <div className="text-center py-10 px-4 bg-slate-50 rounded-2xl border border-dashed border-slate-200">
+                            <p className="text-sm font-medium text-slate-600">
+                              {isEn
+                                ? `No modules or sessions found for "${moduleSearch}"`
+                                : `"${moduleSearch}" এর জন্য কোনো মডিউল বা সেশন পাওয়া যায়নি`}
+                            </p>
+                          </div>
+                        ) : (
+                          <div className="grid grid-cols-1 gap-3">
+                            {filteredModules.map((mod) => {
+                              const isExpanded =
+                                Boolean(query) || expandedModules.includes(mod.moduleNumber);
+                              const hasTopics = mod.topics && mod.topics.length > 0;
+
+                              return (
+                                <div
+                                  key={mod.moduleNumber}
+                                  className={`rounded-2xl overflow-hidden bg-white transition-all duration-200 border ${
+                                    isExpanded
+                                      ? "border-emerald-300/90 shadow-sm ring-1 ring-emerald-100/80"
+                                      : "border-slate-200/80 hover:border-emerald-200 shadow-2xs"
                                   }`}
-                                />
-                              </button>
-
-                              {isExpanded && hasTopics && (
-                                <div className="p-4 sm:p-5 bg-white border-t border-slate-100">
-                                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2.5">
-                                    {mod.topics.map((topic, tIdx) => (
-                                      <li
-                                        key={tIdx}
-                                        className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700 leading-relaxed"
+                                >
+                                  <button
+                                    type="button"
+                                    onClick={() => toggleModule(mod.moduleNumber)}
+                                    className={`w-full group flex items-center justify-between gap-3 p-4 sm:px-5 sm:py-4 text-left transition-colors cursor-pointer ${
+                                      isExpanded
+                                        ? "bg-gradient-to-r from-emerald-50/80 via-emerald-50/40 to-white"
+                                        : "bg-slate-50/70 hover:bg-emerald-50/30"
+                                    }`}
+                                    aria-expanded={isExpanded}
+                                  >
+                                    <div className="flex items-center gap-3.5 sm:gap-4 min-w-0">
+                                      <span
+                                        className={`w-10 h-10 rounded-xl text-xs sm:text-sm font-black flex items-center justify-center flex-shrink-0 transition-all duration-200 ${
+                                          isExpanded
+                                            ? "bg-[#008744] text-white shadow-sm shadow-emerald-900/20"
+                                            : "bg-[#008744]/10 text-[#008744] group-hover:bg-[#008744] group-hover:text-white"
+                                        }`}
                                       >
-                                        <Check size={15} className="text-[#008744] mt-0.5 flex-shrink-0" />
-                                        <span>{topic[isEn ? "en" : "bn"]}</span>
-                                      </li>
-                                    ))}
-                                  </ul>
+                                        {String(mod.moduleNumber).padStart(2, "0")}
+                                      </span>
+                                      <div className="min-w-0">
+                                        <span className="block text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-[#008744]/90">
+                                          {isEn
+                                            ? `Module ${mod.moduleNumber}`
+                                            : `মডিউল ${bnDigits(mod.moduleNumber)}`}
+                                        </span>
+                                        <h3
+                                          className={`font-bold text-sm sm:text-base leading-snug transition-colors ${
+                                            isExpanded
+                                              ? "text-slate-900"
+                                              : "text-slate-800 group-hover:text-[#008744]"
+                                          }`}
+                                        >
+                                          {mod.title[isEn ? "en" : "bn"]}
+                                        </h3>
+                                      </div>
+                                    </div>
+
+                                    <div className="flex items-center gap-2.5 flex-shrink-0">
+                                      {hasTopics && (
+                                        <span
+                                          className={`hidden sm:inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-semibold transition-colors ${
+                                            isExpanded
+                                              ? "bg-[#008744]/10 text-[#008744]"
+                                              : "bg-white border border-slate-200/80 text-slate-600"
+                                          }`}
+                                        >
+                                          {mod.duration[isEn ? "en" : "bn"]}
+                                        </span>
+                                      )}
+                                      <ChevronDown
+                                        size={18}
+                                        className={`transition-transform duration-200 ${
+                                          isExpanded
+                                            ? "rotate-180 text-[#008744]"
+                                            : "text-slate-400 group-hover:text-[#008744]"
+                                        }`}
+                                      />
+                                    </div>
+                                  </button>
+
+                                  {isExpanded && hasTopics && (
+                                    <div className="p-4 sm:p-5 bg-white border-t border-emerald-100/80">
+                                      <ul className="grid grid-cols-1 gap-2.5">
+                                        {mod.topics.map((topic, tIdx) => (
+                                          <li
+                                            key={tIdx}
+                                            className="flex items-start gap-2.5 rounded-xl bg-slate-50/80 hover:bg-emerald-50/40 border border-slate-200/60 hover:border-emerald-200/70 px-3.5 py-2.5 transition-colors"
+                                          >
+                                            <span className="inline-flex items-center justify-center px-2 py-0.5 rounded-md text-[10px] font-bold bg-[#008744]/10 text-[#008744] whitespace-nowrap flex-shrink-0 mt-0.5">
+                                              {isEn
+                                                ? `Session ${tIdx + 1}`
+                                                : `সেশন ${bnDigits(tIdx + 1)}`}
+                                            </span>
+                                            <span className="text-xs sm:text-sm text-slate-700 leading-snug font-medium">
+                                              {topic[isEn ? "en" : "bn"]}
+                                            </span>
+                                          </li>
+                                        ))}
+                                      </ul>
+                                    </div>
+                                  )}
                                 </div>
-                              )}
-                            </div>
-                          );
-                        })}
+                              );
+                            })}
+                          </div>
+                        )}
                       </div>
                     ) : (
                       <div className="grid grid-cols-1 gap-3">
