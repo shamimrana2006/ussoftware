@@ -725,12 +725,12 @@ export default function CourseDetailsPage({ params }: { params: Promise<{ id: st
             </div>
 
             {/* RIGHT COLUMN: STICKY SIDEBAR CARD (4 COLS ON LG) */}
-            <div className="lg:col-span-4 sticky top-24 space-y-6">
+            <div className="lg:col-span-4 lg:sticky lg:top-24">
               
-              <div className="bg-white rounded-3xl border border-slate-200/90 shadow-xl overflow-hidden">
+              <div className="bg-white rounded-3xl border border-slate-200/90 shadow-xl overflow-hidden lg:max-h-[calc(100vh-7rem)] lg:flex lg:flex-col">
                 
                 {/* Media Banner Thumbnail */}
-                <div className="relative aspect-[16/9] bg-slate-900 overflow-hidden group">
+                <div className="relative aspect-[16/9] max-h-48 w-full bg-slate-900 overflow-hidden group flex-shrink-0">
                   <img
                     src={course.image}
                     alt={course.title[isEn ? "en" : "bn"]}
@@ -739,11 +739,14 @@ export default function CourseDetailsPage({ params }: { params: Promise<{ id: st
                 </div>
 
                 {/* Price & CTA Section */}
-                <div className="p-6 space-y-6">
+                <div
+                  data-lenis-prevent
+                  className="p-5 sm:p-6 space-y-4 lg:flex-1 lg:min-h-0 lg:overflow-y-auto lg:overscroll-contain"
+                >
                   
                   {/* Price Row */}
                   <div className="flex items-baseline space-x-3">
-                    <span className="text-3xl sm:text-4xl font-black text-slate-900">
+                    <span className="text-3xl font-black text-slate-900">
                       {course.fee}
                     </span>
                     {course.originalFee && (
@@ -758,7 +761,7 @@ export default function CourseDetailsPage({ params }: { params: Promise<{ id: st
                     href={course.whatsappLink || `https://wa.me/8801995852964?text=${encodeURIComponent(isEn ? `Hello, I want to enroll in "${course.title.en}" course.` : `হ্যালো, আমি "${course.title.bn}" কোর্সে ভর্তি হতে চাই।`)}`}
                     target="_blank"
                     rel="noreferrer"
-                    className="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-[#008744] via-emerald-600 to-[#056839] hover:from-[#007038] hover:to-[#04522d] text-white font-extrabold text-sm sm:text-base shadow-lg shadow-emerald-700/25 hover:shadow-xl hover:shadow-emerald-700/35 transition-all flex items-center justify-center space-x-2.5 cursor-pointer group"
+                    className="w-full py-3.5 px-5 rounded-2xl bg-gradient-to-r from-[#008744] via-emerald-600 to-[#056839] hover:from-[#007038] hover:to-[#04522d] text-white font-extrabold text-sm sm:text-base shadow-lg shadow-emerald-700/25 hover:shadow-xl hover:shadow-emerald-700/35 transition-all flex items-center justify-center space-x-2.5 cursor-pointer group"
                   >
                     <MessageCircle size={20} className="text-white fill-white/20 group-hover:scale-110 transition-transform" />
                     <span>{isEn ? "Enroll via WhatsApp" : "এই কোর্সে ভর্তি হন (WhatsApp)"}</span>
@@ -770,15 +773,15 @@ export default function CourseDetailsPage({ params }: { params: Promise<{ id: st
                   </p>
 
                   {/* Included Items Checklist */}
-                  <div className="border-t border-slate-100 pt-5 space-y-3.5">
+                  <div className="border-t border-slate-100 pt-4 space-y-3">
                     <h3 className="text-xs font-black uppercase text-slate-400 tracking-wider">
                       {isEn ? "What is Included:" : "কোর্সের সাথে যা যা পাবেন:"}
                     </h3>
 
-                    <ul className="space-y-3 text-xs sm:text-sm font-semibold text-slate-700">
+                    <ul className="space-y-2.5 text-xs sm:text-sm font-semibold text-slate-700">
                       {course.includedItems.map((item, idx) => (
-                        <li key={idx} className="flex items-center space-x-3">
-                          <CheckCircle2 size={16} className="text-[#008744] flex-shrink-0" />
+                        <li key={idx} className="flex items-start space-x-2.5">
+                          <CheckCircle2 size={16} className="text-[#008744] flex-shrink-0 mt-0.5" />
                           <span>{item[isEn ? "en" : "bn"]}</span>
                         </li>
                       ))}
